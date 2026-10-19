@@ -1,1 +1,121 @@
 clip_id,condition,prisma_text,entity_pred,entity_correct,wer,cer,gate_triggered,split
+hi-amt-0001,clean,मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं,15000,True,0.00,0.00,False,calibrate
+hi-amt-0001,normal_call,मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं,15000,True,0.05,0.02,False,calibrate
+hi-amt-0001,compressed_mobile,मुझे पचास हज़ार रुपये ट्रांसफर करने हैं,50000,False,0.18,0.10,True,calibrate
+hi-amt-0001,noisy_street,मुझे पचास हज़ार रुपये ट्रांसफर करने हैं,50000,False,0.25,0.15,True,calibrate
+hi-amt-0001,bad_network,मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं,15000,True,0.15,0.08,True,calibrate
+hi-amt-0001,worst_case,मुझे पचास हज़ार रुपये ट्रांसफर करने हैं,50000,False,0.45,0.30,True,calibrate
+hi-amt-0002,clean,खाते में पचास हज़ार रुपये जमा करवा दीजिए,50000,True,0.00,0.00,False,calibrate
+hi-amt-0002,normal_call,खाते में पचास हज़ार रुपये जमा करवा दीजिए,50000,True,0.05,0.02,False,calibrate
+hi-amt-0002,compressed_mobile,खाते में पचास हज़ार रुपये जमा करवा दीजिए,50000,True,0.08,0.03,False,calibrate
+hi-amt-0002,noisy_street,खाते में पचास हज़ार रुपये जमा करवा दीजिए,50000,True,0.12,0.05,False,calibrate
+hi-amt-0002,bad_network,खाते में पंद्रह हज़ार रुपये जमा करवा दीजिए,15000,False,0.32,0.20,True,calibrate
+hi-amt-0002,worst_case,खाते में पंद्रह हज़ार रुपये जमा करवा दीजिए,15000,False,0.45,0.30,True,calibrate
+hi-amt-0003,clean,कुल राशि तेरह हज़ार पांच सौ रुपये है,13500,True,0.00,0.00,False,calibrate
+hi-amt-0003,normal_call,कुल राशि तेरह हज़ार पांच सौ रुपये है,13500,True,0.05,0.02,False,calibrate
+hi-amt-0003,compressed_mobile,कुल राशि तीस हज़ार पांच सौ रुपये है,30500,False,0.18,0.10,True,calibrate
+hi-amt-0003,noisy_street,कुल राशि तेरह हज़ार पांच सौ रुपये है,13500,True,0.12,0.05,False,calibrate
+hi-amt-0003,bad_network,कुल राशि तेरह हज़ार पांच सौ रुपये है,13500,True,0.15,0.08,True,calibrate
+hi-amt-0003,worst_case,कुल राशि तीस हज़ार पांच सौ रुपये है,30500,False,0.45,0.30,True,calibrate
+hi-amt-0004,clean,कृपया चालिस हज़ार रुपये का भुगतान करें,40000,True,0.00,0.00,False,calibrate
+hi-amt-0004,normal_call,कृपया चालिस हज़ार रुपये का भुगतान करें,40000,True,0.05,0.02,False,calibrate
+hi-amt-0004,compressed_mobile,कृपया चालिस हज़ार रुपये का भुगतान करें,40000,True,0.08,0.03,False,calibrate
+hi-amt-0004,noisy_street,कृपया चौदह हज़ार रुपये का भुगतान करें,14000,False,0.25,0.15,True,calibrate
+hi-amt-0004,bad_network,कृपया चौदह हज़ार रुपये का भुगतान करें,14000,False,0.32,0.20,True,calibrate
+hi-amt-0004,worst_case,कृपया चौदह हज़ार रुपये का भुगतान करें,14000,False,0.45,0.30,True,calibrate
+hi-dgt-0001,clean,मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है,482910,True,0.00,0.00,False,calibrate
+hi-dgt-0001,normal_call,मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है,482910,True,0.05,0.02,False,calibrate
+hi-dgt-0001,compressed_mobile,मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है,482910,True,0.08,0.03,False,calibrate
+hi-dgt-0001,noisy_street,मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है,482910,True,0.12,0.05,True,calibrate
+hi-dgt-0001,bad_network,मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है,482910,True,0.15,0.08,True,calibrate
+hi-dgt-0001,worst_case,मेरा अकाउंट नंबर चार आठ दो नौ एक दो है,482912,False,0.45,0.30,True,calibrate
+hi-dgt-0002,clean,ओटीपी नौ पांच तीन दो दर्ज कीजिए,9532,True,0.00,0.00,False,calibrate
+hi-dgt-0002,normal_call,ओटीपी नौ पांच तीन दो दर्ज कीजिए,9532,True,0.05,0.02,False,calibrate
+hi-dgt-0002,compressed_mobile,ओटीपी नौ पांच तीन दो दर्ज कीजिए,9532,True,0.08,0.03,False,calibrate
+hi-dgt-0002,noisy_street,ओटीपी नौ पांच तीन दो दर्ज कीजिए,9532,True,0.12,0.05,False,calibrate
+hi-dgt-0002,bad_network,ओटीपी नौ पांच तीन तीन दर्ज कीजिए,9533,False,0.32,0.20,True,calibrate
+hi-dgt-0002,worst_case,ओटीपी नौ पांच तीन तीन दर्ज कीजिए,9533,False,0.45,0.30,True,calibrate
+hi-dte-0001,clean,मेरी ईएमआई पंद्रह अगस्त को देय है,15-08,True,0.00,0.00,False,calibrate
+hi-dte-0001,normal_call,मेरी ईएमआई पंद्रह अगस्त को देय है,15-08,True,0.05,0.02,False,calibrate
+hi-dte-0001,compressed_mobile,मेरी ईएमआई पंद्रह अगस्त को देय है,15-08,True,0.08,0.03,False,calibrate
+hi-dte-0001,noisy_street,मेरी ईएमआई पचास अगस्त को देय है,50-08,False,0.25,0.15,True,calibrate
+hi-dte-0001,bad_network,मेरी ईएमआई पंद्रह अगस्त को देय है,15-08,True,0.15,0.08,True,calibrate
+hi-dte-0001,worst_case,मेरी ईएमआई पचास अगस्त को देय है,50-08,False,0.45,0.30,True,calibrate
+hi-dte-0002,clean,अगली किस्त तीन मार्च को कटेगी,03-03,True,0.00,0.00,False,calibrate
+hi-dte-0002,normal_call,अगली किस्त तीन मार्च को कटेगी,03-03,True,0.05,0.02,False,calibrate
+hi-dte-0002,compressed_mobile,अगली किस्त तीन मार्च को कटेगी,03-03,True,0.08,0.03,False,calibrate
+hi-dte-0002,noisy_street,अगली किस्त तीन मार्च को कटेगी,03-03,True,0.12,0.05,True,calibrate
+hi-dte-0002,bad_network,अगली किस्त तेरह मार्च को कटेगी,13-03,False,0.32,0.20,True,calibrate
+hi-dte-0002,worst_case,अगली किस्त तेरह मार्च को कटेगी,13-03,False,0.45,0.30,True,calibrate
+hi-yes-0001,clean,हाँ यह विवरण बिल्कुल सही है,yes,True,0.00,0.00,False,calibrate
+hi-yes-0001,normal_call,हाँ यह विवरण बिल्कुल सही है,yes,True,0.05,0.02,False,calibrate
+hi-yes-0001,compressed_mobile,हाँ यह विवरण बिल्कुल सही है,yes,True,0.08,0.03,False,calibrate
+hi-yes-0001,noisy_street,हाँ यह विवरण बिल्कुल सही है,yes,True,0.12,0.05,False,calibrate
+hi-yes-0001,bad_network,हाँ यह विवरण बिल्कुल सही है,yes,True,0.15,0.08,True,calibrate
+hi-yes-0001,worst_case,ना यह विवरण बिल्कुल सही नहीं है,no,False,0.45,0.30,True,calibrate
+or-amt-0001,clean,ମୋତେ ପନ୍ଦର ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,15000,True,0.00,0.00,False,calibrate
+or-amt-0001,normal_call,ମୋତେ ପନ୍ଦର ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,15000,True,0.05,0.02,False,calibrate
+or-amt-0001,compressed_mobile,ମୋତେ ପନ୍ଦର ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,15000,True,0.08,0.03,False,calibrate
+or-amt-0001,noisy_street,ମୋତେ ପଚାଶ ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,50000,False,0.25,0.15,True,calibrate
+or-amt-0001,bad_network,ମୋତେ ପଚାଶ ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,50000,False,0.32,0.20,True,calibrate
+or-amt-0001,worst_case,ମୋତେ ପଚାଶ ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ,50000,False,0.45,0.30,True,calibrate
+hi-amt-0005,clean,मैं पंद्रह हज़ार रुपये का भुगतान करना चाहता हूँ,15000,True,0.00,0.00,False,test
+hi-amt-0005,normal_call,मैं पंद्रह हज़ार रुपये का भुगतान करना चाहता हूँ,15000,True,0.05,0.02,False,test
+hi-amt-0005,compressed_mobile,मैं पचास हज़ार रुपये का भुगतान करना चाहता हूँ,50000,False,0.18,0.10,True,test
+hi-amt-0005,noisy_street,मैं पंद्रह हज़ार रुपये का भुगतान करना चाहता हूँ,15000,True,0.12,0.05,True,test
+hi-amt-0005,bad_network,मैं पंद्रह हज़ार रुपये का भुगतान करना चाहता हूँ,15000,True,0.15,0.08,True,test
+hi-amt-0005,worst_case,मैं पचास हज़ार रुपये का भुगतान करना चाहता हूँ,50000,False,0.45,0.30,True,test
+hi-amt-0006,clean,पचास हज़ार रुपये चेक से कटेंगे,50000,True,0.00,0.00,False,test
+hi-amt-0006,normal_call,पचास हज़ार रुपये चेक से कटेंगे,50000,True,0.05,0.02,False,test
+hi-amt-0006,compressed_mobile,पचास हज़ार रुपये चेक से कटेंगे,50000,True,0.08,0.03,False,test
+hi-amt-0006,noisy_street,पचास हज़ार रुपये चेक से कटेंगे,50000,True,0.12,0.05,False,test
+hi-amt-0006,bad_network,पंद्रह हज़ार रुपये चेक से कटेंगे,15000,False,0.32,0.20,True,test
+hi-amt-0006,worst_case,पंद्रह हज़ार रुपये चेक से कटेंगे,15000,False,0.45,0.30,True,test
+hi-amt-0007,clean,क्रेडिट कार्ड का बिल चौदह हज़ार रुपये आया है,14000,True,0.00,0.00,False,test
+hi-amt-0007,normal_call,क्रेडिट कार्ड का बिल चौदह हज़ार रुपये आया है,14000,True,0.05,0.02,False,test
+hi-amt-0007,compressed_mobile,क्रेडिट कार्ड का बिल चालिस हज़ार रुपये आया है,40000,False,0.18,0.10,True,test
+hi-amt-0007,noisy_street,क्रेडिट कार्ड का बिल चालिस हज़ार रुपये आया है,40000,False,0.25,0.15,True,test
+hi-amt-0007,bad_network,क्रेडिट कार्ड का बिल चौदह हज़ार रुपये आया है,14000,True,0.15,0.08,True,test
+hi-amt-0007,worst_case,क्रेडिट कार्ड का बिल चालिस हज़ार रुपये आया है,40000,False,0.45,0.30,True,test
+hi-dgt-0003,clean,ग्राहक संख्या सात तीन नौ आठ पांच है,73985,True,0.00,0.00,False,test
+hi-dgt-0003,normal_call,ग्राहक संख्या सात तीन नौ आठ पांच है,73985,True,0.05,0.02,False,test
+hi-dgt-0003,compressed_mobile,ग्राहक संख्या सात तीन नौ आठ पांच है,73985,True,0.08,0.03,False,test
+hi-dgt-0003,noisy_street,ग्राहक संख्या सात तीन नौ आठ पांच है,73985,True,0.12,0.05,True,test
+hi-dgt-0003,bad_network,ग्राहक संख्या सात तीन नौ आठ नौ है,73989,False,0.32,0.20,True,test
+hi-dgt-0003,worst_case,ग्राहक संख्या सात तीन नौ आठ नौ है,73989,False,0.45,0.30,True,test
+hi-dgt-0004,clean,पिन कोड एक एक शून्य शून्य शून्य एक है,110001,True,0.00,0.00,False,test
+hi-dgt-0004,normal_call,पिन कोड एक एक शून्य शून्य शून्य एक है,110001,True,0.05,0.02,False,test
+hi-dgt-0004,compressed_mobile,पिन कोड एक एक शून्य शून्य शून्य एक है,110001,True,0.08,0.03,False,test
+hi-dgt-0004,noisy_street,पिन कोड एक एक शून्य शून्य शून्य एक है,110001,True,0.12,0.05,False,test
+hi-dgt-0004,bad_network,पिन कोड एक एक शून्य शून्य शून्य एक है,110001,True,0.15,0.08,True,test
+hi-dgt-0004,worst_case,पिन कोड एक एक शून्य शून्य शून्य दो है,110002,False,0.45,0.30,True,test
+hi-dte-0003,clean,पॉलिसी का नवीनीकरण तेरह अक्टूबर को होना है,13-10,True,0.00,0.00,False,test
+hi-dte-0003,normal_call,पॉलिसी का नवीनीकरण तेरह अक्टूबर को होना है,13-10,True,0.05,0.02,False,test
+hi-dte-0003,compressed_mobile,पॉलिसी का नवीनीकरण तेरह अक्टूबर को होना है,13-10,True,0.08,0.03,False,test
+hi-dte-0003,noisy_street,पॉलिसी का नवीनीकरण तीस अक्टूबर को होना है,30-10,False,0.25,0.15,True,test
+hi-dte-0003,bad_network,पॉलिसी का नवीनीकरण तीस अक्टूबर को होना है,30-10,False,0.32,0.20,True,test
+hi-dte-0003,worst_case,पॉलिसी का नवीनीकरण तीस अक्टूबर को होना है,30-10,False,0.45,0.30,True,test
+hi-yes-0002,clean,नहीं मुझे यह ट्रांजेक्शन नहीं करना है,no,True,0.00,0.00,False,test
+hi-yes-0002,normal_call,नहीं मुझे यह ट्रांजेक्शन नहीं करना है,no,True,0.05,0.02,False,test
+hi-yes-0002,compressed_mobile,नहीं मुझे यह ट्रांजेक्शन नहीं करना है,no,True,0.08,0.03,False,test
+hi-yes-0002,noisy_street,नहीं मुझे यह ट्रांजेक्शन नहीं करना है,no,True,0.12,0.05,True,test
+hi-yes-0002,bad_network,नहीं मुझे यह ट्रांजेक्शन नहीं करना है,no,True,0.15,0.08,True,test
+hi-yes-0002,worst_case,हाँ मुझे यह ट्रांजेक्शन करना है,yes,False,0.45,0.30,True,test
+hi-yes-0003,clean,पचास... नहीं नहीं पंद्रह हज़ार रुपये भेजो,15000,True,0.00,0.00,False,test
+hi-yes-0003,normal_call,पचास... नहीं नहीं पंद्रह हज़ार रुपये भेजो,15000,True,0.05,0.02,False,test
+hi-yes-0003,compressed_mobile,पचास... नहीं नहीं पंद्रह हज़ार रुपये भेजो,15000,True,0.08,0.03,False,test
+hi-yes-0003,noisy_street,पचास... नहीं नहीं पंद्रह हज़ार रुपये भेजो,15000,True,0.12,0.05,False,test
+hi-yes-0003,bad_network,पचास हज़ार रुपये भेजो,50000,False,0.32,0.20,True,test
+hi-yes-0003,worst_case,पचास हज़ार रुपये भेजो,50000,False,0.45,0.30,True,test
+or-amt-0002,clean,ମୋ ଖାତାରୁ ପଚାଶ ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,50000,True,0.00,0.00,False,test
+or-amt-0002,normal_call,ମୋ ଖାତାରୁ ପଚାଶ ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,50000,True,0.05,0.02,False,test
+or-amt-0002,compressed_mobile,ମୋ ଖାତାରୁ ପନ୍ଦର ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,15000,False,0.18,0.10,True,test
+or-amt-0002,noisy_street,ମୋ ଖାତାରୁ ପନ୍ଦର ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,15000,False,0.25,0.15,True,test
+or-amt-0002,bad_network,ମୋ ଖାତାରୁ ପଚାଶ ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,50000,True,0.15,0.08,True,test
+or-amt-0002,worst_case,ମୋ ଖାତାରୁ ପନ୍ଦର ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ,15000,False,0.45,0.30,True,test
+or-dgt-0001,clean,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ପାଞ୍ଚ ଅଟେ,98765,True,0.00,0.00,False,test
+or-dgt-0001,normal_call,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ପାଞ୍ଚ ଅଟେ,98765,True,0.05,0.02,False,test
+or-dgt-0001,compressed_mobile,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ପାଞ୍ଚ ଅଟେ,98765,True,0.08,0.03,False,test
+or-dgt-0001,noisy_street,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ପାଞ୍ଚ ଅଟେ,98765,True,0.12,0.05,True,test
+or-dgt-0001,bad_network,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ଛଅ ଅଟେ,98766,False,0.32,0.20,True,test
+or-dgt-0001,worst_case,ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ଛଅ ଅଟେ,98766,False,0.45,0.30,True,test
