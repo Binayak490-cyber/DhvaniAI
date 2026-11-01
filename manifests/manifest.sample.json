@@ -1,0 +1,5 @@
+[
+  {"id": "hi-amt-0001", "language": "hi", "text": "मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं", "entity_type": "money_amount", "entity_value": "15000", "voice": "timbre-f1", "speed": 1.0, "split": "calibrate"},
+  {"id": "hi-amt-0002", "language": "hi", "text": "transfer fifty thousand rupees", "entity_type": "money_amount", "entity_value": "50000", "voice": "timbre-m2", "speed": 0.9, "split": "test"},
+  {"id": "hi-dgt-0001", "language": "hi", "text": "मेरा नंबर दो सात तीन चार पाँच छह है", "entity_type": "digit_string", "entity_value": "273456", "voice": "timbre-f1", "speed": 1.0, "split": "calibrate"}
+]
