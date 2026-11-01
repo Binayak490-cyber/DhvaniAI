@@ -2,6 +2,18 @@
 __pycache__/
 *.py[cod]
 *$py.class
+*.so
+.env
+venv/
+.venv/
+
+# Audio Data (generate locally via scripts/generate_fake_data.py or Timbre)
+*.wav
+*.mp3
+*.flac
+*.ogg
+!data/clean/.gitkeep
+!data/degraded/.gitkeep
 
 # OS
 .DS_Store

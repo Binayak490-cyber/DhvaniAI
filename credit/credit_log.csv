@@ -1,1 +1,3 @@
 timestamp,who,endpoint,units,credits_used,note
+2026-10-18T10:15:00Z,chaithanya,timbre_tts,2.0,12.0,Pilot Hindi 2-minute synthesis test
+2026-10-18T10:30:00Z,binayak,prisma_stt,2.0,18.0,Pilot Hindi 2-minute transcription test

@@ -1,0 +1,202 @@
+[
+  {
+    "id": "hi-amt-0001",
+    "language": "hi",
+    "text": "मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं",
+    "entity_type": "money_amount",
+    "entity_value": "15000",
+    "voice": "timbre-f1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-amt-0002",
+    "language": "hi",
+    "text": "खाते में पचास हज़ार रुपये जमा करवा दीजिए",
+    "entity_type": "money_amount",
+    "entity_value": "50000",
+    "voice": "timbre-m1",
+    "speed": 0.95,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-amt-0003",
+    "language": "hi",
+    "text": "कुल राशि तेरह हज़ार पांच सौ रुपये है",
+    "entity_type": "money_amount",
+    "entity_value": "13500",
+    "voice": "timbre-f1",
+    "speed": 1.05,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-amt-0004",
+    "language": "hi",
+    "text": "कृपया चालिस हज़ार रुपये का भुगतान करें",
+    "entity_type": "money_amount",
+    "entity_value": "40000",
+    "voice": "timbre-m1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-dgt-0001",
+    "language": "hi",
+    "text": "मेरा अकाउंट नंबर चार आठ दो नौ एक शून्य है",
+    "entity_type": "digit_string",
+    "entity_value": "482910",
+    "voice": "timbre-f1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-dgt-0002",
+    "language": "hi",
+    "text": "ओटीपी नौ पांच तीन दो दर्ज कीजिए",
+    "entity_type": "digit_string",
+    "entity_value": "9532",
+    "voice": "timbre-m1",
+    "speed": 0.9,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-dte-0001",
+    "language": "hi",
+    "text": "मेरी ईएमआई पंद्रह अगस्त को देय है",
+    "entity_type": "date",
+    "entity_value": "15-08",
+    "voice": "timbre-f1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-dte-0002",
+    "language": "hi",
+    "text": "अगली किस्त तीन मार्च को कटेगी",
+    "entity_type": "date",
+    "entity_value": "03-03",
+    "voice": "timbre-m1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-yes-0001",
+    "language": "hi",
+    "text": "हाँ यह विवरण बिल्कुल सही है",
+    "entity_type": "yes_no",
+    "entity_value": "yes",
+    "voice": "timbre-f1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "or-amt-0001",
+    "language": "or",
+    "text": "ମୋତେ ପନ୍ଦର ହଜାର ଟଙ୍କା ପଠାଇବାକୁ ହେବ",
+    "entity_type": "money_amount",
+    "entity_value": "15000",
+    "voice": "timbre-m1",
+    "speed": 1.0,
+    "split": "calibrate"
+  },
+  {
+    "id": "hi-amt-0005",
+    "language": "hi",
+    "text": "मैं पंद्रह हज़ार रुपये का भुगतान करना चाहता हूँ",
+    "entity_type": "money_amount",
+    "entity_value": "15000",
+    "voice": "timbre-f2",
+    "speed": 1.0,
+    "split": "test"
+  },
+  {
+    "id": "hi-amt-0006",
+    "language": "hi",
+    "text": "पचास हज़ार रुपये चेक से कटेंगे",
+    "entity_type": "money_amount",
+    "entity_value": "50000",
+    "voice": "timbre-m2",
+    "speed": 1.1,
+    "split": "test"
+  },
+  {
+    "id": "hi-amt-0007",
+    "language": "hi",
+    "text": "क्रेडिट कार्ड का बिल चौदह हज़ार रुपये आया है",
+    "entity_type": "money_amount",
+    "entity_value": "14000",
+    "voice": "timbre-f2",
+    "speed": 0.95,
+    "split": "test"
+  },
+  {
+    "id": "hi-dgt-0003",
+    "language": "hi",
+    "text": "ग्राहक संख्या सात तीन नौ आठ पांच है",
+    "entity_type": "digit_string",
+    "entity_value": "73985",
+    "voice": "timbre-m2",
+    "speed": 1.0,
+    "split": "test"
+  },
+  {
+    "id": "hi-dgt-0004",
+    "language": "hi",
+    "text": "पिन कोड एक एक शून्य शून्य शून्य एक है",
+    "entity_type": "digit_string",
+    "entity_value": "110001",
+    "voice": "timbre-f2",
+    "speed": 1.0,
+    "split": "test"
+  },
+  {
+    "id": "hi-dte-0003",
+    "language": "hi",
+    "text": "पॉलिसी का नवीनीकरण तेरह अक्टूबर को होना है",
+    "entity_type": "date",
+    "entity_value": "13-10",
+    "voice": "timbre-m2",
+    "speed": 1.0,
+    "split": "test"
+  },
+  {
+    "id": "hi-yes-0002",
+    "language": "hi",
+    "text": "नहीं मुझे यह ट्रांजेक्शन नहीं करना है",
+    "entity_type": "yes_no",
+    "entity_value": "no",
+    "voice": "timbre-f2",
+    "speed": 1.05,
+    "split": "test"
+  },
+  {
+    "id": "hi-yes-0003",
+    "language": "hi",
+    "text": "पचास... नहीं नहीं पंद्रह हज़ार रुपये भेजो",
+    "entity_type": "money_amount",
+    "entity_value": "15000",
+    "voice": "timbre-m2",
+    "speed": 1.0,
+    "split": "test"
+  },
+  {
+    "id": "or-amt-0002",
+    "language": "or",
+    "text": "ମୋ ଖାତାରୁ ପଚାଶ ହଜାର ଟଙ୍କା କାଟି ନିଅନ୍ତୁ",
+    "entity_type": "money_amount",
+    "entity_value": "50000",
+    "voice": "timbre-f2",
+    "speed": 0.95,
+    "split": "test"
+  },
+  {
+    "id": "or-dgt-0001",
+    "language": "or",
+    "text": "ମୋ ମୋବାଇଲ ନମ୍ବର ନଅ ଆଠ ସାତ ଛଅ ପାଞ୍ଚ ଅଟେ",
+    "entity_type": "digit_string",
+    "entity_value": "98765",
+    "voice": "timbre-m2",
+    "speed": 1.0,
+    "split": "test"
+  }
+]
