@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0035__compressed_mobile",
+ "transcript": "मेरे खाते में नब्बे हजार रुपये जमा करवा दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09727597236633301,
+ "end_to_end_latency": 0.098297119140625,
+ "_meta": {
+  "clip_id": "hi-amt-0035",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 4.32,
+  "text": "मेरे खाते में नब्बे हज़ार रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

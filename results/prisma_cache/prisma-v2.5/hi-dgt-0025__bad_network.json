@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0025__bad_network",
+ "transcript": "मेरा पिन कोड एक तीन तीन शून्य एक सात है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15079045295715332,
+ "end_to_end_latency": 0.15206241607666016,
+ "_meta": {
+  "clip_id": "hi-dgt-0025",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.68,
+  "text": "मेरा पिन कोड एक तीन तीन शून्य एक सात है",
+  "model": "prisma-v2.5"
+ }
+}

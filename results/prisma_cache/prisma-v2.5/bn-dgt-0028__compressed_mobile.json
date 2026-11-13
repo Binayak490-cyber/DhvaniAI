@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0028__compressed_mobile",
+ "transcript": "আমার অ্যাকাউন্ট নম্বর দুই নয় নয় তিন দুই এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1101980209350586,
+ "end_to_end_latency": 0.11133146286010742,
+ "_meta": {
+  "clip_id": "bn-dgt-0028",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "আমার অ্যাকাউন্ট নম্বর দুই নয় নয় তিন দুই এক",
+  "model": "prisma-v2.5"
+ }
+}

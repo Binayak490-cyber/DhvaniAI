@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0049__snr0",
+ "transcript": "इस महीने की चालीस",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10191035270690918,
+ "end_to_end_latency": 0.10323214530944824,
+ "_meta": {
+  "clip_id": "hi-amt-0049",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "इस महीने की किस्त चालीस हज़ार रुपये है",
+  "model": "prisma-v2.5"
+ }
+}

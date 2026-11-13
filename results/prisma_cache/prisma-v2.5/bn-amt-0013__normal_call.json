@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0013__normal_call",
+ "transcript": "দয়া করে ষোলো হাজার পাঁচশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13146328926086426,
+ "end_to_end_latency": 0.13251066207885742,
+ "_meta": {
+  "clip_id": "bn-amt-0013",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 3.92,
+  "text": "দয়া করে ষোলো হাজার পাঁচশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

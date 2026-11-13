@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0035__noisy_street",
+ "transcript": "मेरा ओ टी पी नौ तीन दो शून्य है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11841893196105957,
+ "end_to_end_latency": 0.11949849128723145,
+ "_meta": {
+  "clip_id": "hi-dgt-0035",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.96,
+  "text": "मेरा ओटीपी नौ तीन दो शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

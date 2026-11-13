@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0025__bad_network",
+ "transcript": "आठ जनवरी को अपॉइंटमेंट चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11391711235046387,
+ "end_to_end_latency": 0.11510348320007324,
+ "_meta": {
+  "clip_id": "hi-dte-0025",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मुझे आठ जनवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

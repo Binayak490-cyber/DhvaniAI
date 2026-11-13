@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0031__compressed_mobile",
+ "transcript": "আমার ওটিপি তিন শূন্য সাত তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.19666433334350586,
+ "end_to_end_latency": 0.19795823097229004,
+ "_meta": {
+  "clip_id": "bn-dgt-0031",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.36,
+  "text": "আমার ওটিপি তিন শূন্য সাত তিন",
+  "model": "prisma-v2.5"
+ }
+}

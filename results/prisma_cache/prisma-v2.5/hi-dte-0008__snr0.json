@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0008__snr0",
+ "transcript": "मेरी सैलरी चौदह सौ रुपए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13881969451904297,
+ "end_to_end_latency": 0.13982176780700684,
+ "_meta": {
+  "clip_id": "hi-dte-0008",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "मेरी सैलरी चौदह फरवरी को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

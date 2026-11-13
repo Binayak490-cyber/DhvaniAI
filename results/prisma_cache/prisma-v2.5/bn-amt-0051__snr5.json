@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0051__snr5",
+ "transcript": "উ আমাকে ষোলো হাজার পাঁচশো টাকা পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1989574432373047,
+ "end_to_end_latency": 0.2002849578857422,
+ "_meta": {
+  "clip_id": "bn-amt-0051",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "উম... আমাকে ষোলো হাজার পাঁচশো টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

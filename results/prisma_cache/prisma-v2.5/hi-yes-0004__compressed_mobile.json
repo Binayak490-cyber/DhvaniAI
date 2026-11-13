@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0004__compressed_mobile",
+ "transcript": "जी हाँ बिल्कुल।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06225442886352539,
+ "end_to_end_latency": 0.06331491470336914,
+ "_meta": {
+  "clip_id": "hi-yes-0004",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.68,
+  "text": "जी हाँ, बिल्कुल",
+  "model": "prisma-v2.5"
+ }
+}

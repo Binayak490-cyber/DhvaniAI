@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0035__snr10",
+ "transcript": "मुझे छह मई को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11744570732116699,
+ "end_to_end_latency": 0.11867499351501465,
+ "_meta": {
+  "clip_id": "hi-dte-0035",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मुझे छह मई को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

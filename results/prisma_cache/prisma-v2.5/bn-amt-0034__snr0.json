@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0034__snr0",
+ "transcript": "বিদ্যুতের বিল পাঁচ লাখ টাকা এসেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12601876258850098,
+ "end_to_end_latency": 0.12723708152770996,
+ "_meta": {
+  "clip_id": "bn-amt-0034",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.48,
+  "text": "বিদ্যুতের বিল পাঁচ লাখ টাকা এসেছে",
+  "model": "prisma-v2.5"
+ }
+}

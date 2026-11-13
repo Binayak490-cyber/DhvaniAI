@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0005__snr20",
+ "transcript": "আমার কাস্টমার আইডির সেই সংখ্যাগুলো দুই দুই নয় শূন্য শূন্য চার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1729271411895752,
+ "end_to_end_latency": 0.17392468452453613,
+ "_meta": {
+  "clip_id": "bn-dgt-0005",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 5.12,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো দুই দুই নয় শূন্য শূন্য চার",
+  "model": "prisma-v2.5"
+ }
+}

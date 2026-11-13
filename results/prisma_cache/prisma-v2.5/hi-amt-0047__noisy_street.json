@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0047__noisy_street",
+ "transcript": "प्लीज मेरे अकाउंट में चालीस हजार रुपये ट्रांसफर कर दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.060647010803222656,
+ "end_to_end_latency": 0.06194806098937988,
+ "_meta": {
+  "clip_id": "hi-amt-0047",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "प्लीज़ मेरे अकाउंट में चालीस हज़ार रुपये ट्रांसफर कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

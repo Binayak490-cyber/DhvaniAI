@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0041__bad_network",
+ "transcript": "আমার অ্যাকাউন্ট থেকে ত্রিশ হাজার টাকা কেটে গেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06465339660644531,
+ "end_to_end_latency": 0.0659339427947998,
+ "_meta": {
+  "clip_id": "bn-amt-0041",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "আমার অ্যাকাউন্ট থেকে ত্রিশ হাজার টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}

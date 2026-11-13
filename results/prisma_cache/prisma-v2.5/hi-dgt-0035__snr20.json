@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0035__snr20",
+ "transcript": "मेरा ओ टी पी नौ तीन दो शून्य है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12933945655822754,
+ "end_to_end_latency": 0.13055014610290527,
+ "_meta": {
+  "clip_id": "hi-dgt-0035",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.96,
+  "text": "मेरा ओटीपी नौ तीन दो शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

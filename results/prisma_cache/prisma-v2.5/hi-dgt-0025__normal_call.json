@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0025__normal_call",
+ "transcript": "मेरा पिनकोड एक तीन तीन शून्य एक सात है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10539698600769043,
+ "end_to_end_latency": 0.10662221908569336,
+ "_meta": {
+  "clip_id": "hi-dgt-0025",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 3.68,
+  "text": "मेरा पिन कोड एक तीन तीन शून्य एक सात है",
+  "model": "prisma-v2.5"
+ }
+}

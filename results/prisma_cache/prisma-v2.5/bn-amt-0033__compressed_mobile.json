@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0033__compressed_mobile",
+ "transcript": "আমার অ্যাকাউন্ট থেকে চোদ্দোশো টাকা কেটে গেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12395286560058594,
+ "end_to_end_latency": 0.12500786781311035,
+ "_meta": {
+  "clip_id": "bn-amt-0033",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার অ্যাকাউন্ট থেকে চোদ্দশো টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}

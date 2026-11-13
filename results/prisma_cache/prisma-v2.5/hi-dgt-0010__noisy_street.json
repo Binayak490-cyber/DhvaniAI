@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0010__noisy_street",
+ "transcript": "मेरा ओ टी पी सात पाँच तीन छह है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12915396690368652,
+ "end_to_end_latency": 0.13034582138061523,
+ "_meta": {
+  "clip_id": "hi-dgt-0010",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "मेरा ओटीपी सात पांच तीन छह है",
+  "model": "prisma-v2.5"
+ }
+}

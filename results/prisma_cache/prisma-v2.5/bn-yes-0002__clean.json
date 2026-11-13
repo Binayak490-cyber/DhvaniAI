@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0002__clean",
+ "transcript": "হ্যাঁ এগিয়ে যান",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11841082572937012,
+ "end_to_end_latency": 0.11946988105773926,
+ "_meta": {
+  "clip_id": "bn-yes-0002",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "হ্যাঁ, এগিয়ে যান",
+  "model": "prisma-v2.5"
+ }
+}

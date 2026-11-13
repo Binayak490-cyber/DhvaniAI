@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0029__snr10",
+ "transcript": "আমার অ্যাকাউন্ট নাম্বার পাঁচ সাত নয় পাঁচ এক এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10185432434082031,
+ "end_to_end_latency": 0.10298371315002441,
+ "_meta": {
+  "clip_id": "bn-dgt-0029",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 5.28,
+  "text": "আমার অ্যাকাউন্ট নম্বর পাঁচ সাত নয় পাঁচ এক এক",
+  "model": "prisma-v2.5"
+ }
+}

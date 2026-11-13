@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0010__compressed_mobile",
+ "transcript": "আমার পরের কিস্তি নয়ই জুলাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11976885795593262,
+ "end_to_end_latency": 0.1208643913269043,
+ "_meta": {
+  "clip_id": "bn-dte-0010",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার পরের কিস্তি নয়ই জুলাই",
+  "model": "prisma-v2.5"
+ }
+}

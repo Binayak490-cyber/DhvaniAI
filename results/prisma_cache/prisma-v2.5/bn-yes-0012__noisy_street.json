@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0012__noisy_street",
+ "transcript": "হ্যাঁ এটা ঠিক আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10718870162963867,
+ "end_to_end_latency": 0.10825037956237793,
+ "_meta": {
+  "clip_id": "bn-yes-0012",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 1.6,
+  "text": "হ্যাঁ, এটা ঠিক আছে",
+  "model": "prisma-v2.5"
+ }
+}

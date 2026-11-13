@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0010__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10241436958312988,
+ "end_to_end_latency": 0.10348224639892578,
+ "_meta": {
+  "clip_id": "hi-dte-0010",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 3.6,
+  "text": "मेरी अगली किस्त दो जनवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

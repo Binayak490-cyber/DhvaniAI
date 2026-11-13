@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0044__compressed_mobile",
+ "transcript": "मुझे सत्तर हज़ार रुपये भेजने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08124089241027832,
+ "end_to_end_latency": 0.08252573013305664,
+ "_meta": {
+  "clip_id": "hi-amt-0044",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "उम्म... मुझे सत्तर हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

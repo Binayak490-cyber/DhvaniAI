@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0075__snr5",
+ "transcript": "मुझे अठारह हज़ार नहीं अस्सी हज़ार रुपये भेजने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12710213661193848,
+ "end_to_end_latency": 0.12832379341125488,
+ "_meta": {
+  "clip_id": "hi-amt-0075",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 5.36,
+  "text": "मुझे अठारह हज़ार... नहीं नहीं, अस्सी हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

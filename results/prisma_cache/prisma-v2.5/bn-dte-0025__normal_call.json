@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0025__normal_call",
+ "transcript": "আমার বেতন এগারোই জুলাই আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06261634826660156,
+ "end_to_end_latency": 0.06364083290100098,
+ "_meta": {
+  "clip_id": "bn-dte-0025",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.48,
+  "text": "আমার বেতন এগারোই জুলাই আসবে",
+  "model": "prisma-v2.5"
+ }
+}

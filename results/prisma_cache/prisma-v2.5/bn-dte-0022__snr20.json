@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0022__snr20",
+ "transcript": "আমার বেতন ত্রিশে মার্চ আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0672612190246582,
+ "end_to_end_latency": 0.06841564178466797,
+ "_meta": {
+  "clip_id": "bn-dte-0022",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার বেতন ত্রিশে মার্চ আসবে",
+  "model": "prisma-v2.5"
+ }
+}

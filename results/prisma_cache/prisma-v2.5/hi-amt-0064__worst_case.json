@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0064__worst_case",
+ "transcript": "इस पचास हजार पेड़",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12267518043518066,
+ "end_to_end_latency": 0.12378716468811035,
+ "_meta": {
+  "clip_id": "hi-amt-0064",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "इस महीने की किस्त पचास हज़ार रुपये है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0006__snr0",
+ "transcript": "सोलह हज़ार अरे नहीं साठ हज़ार रुपए जमा करना",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17791175842285156,
+ "end_to_end_latency": 0.17901372909545898,
+ "_meta": {
+  "clip_id": "hi-amt-0006",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 4.64,
+  "text": "सोलह हज़ार, अरे नहीं, साठ हज़ार रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

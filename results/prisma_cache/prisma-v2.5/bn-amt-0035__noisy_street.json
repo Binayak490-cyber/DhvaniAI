@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0035__noisy_street",
+ "transcript": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা ট্রান্সফার করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15311241149902344,
+ "end_to_end_latency": 0.1542060375213623,
+ "_meta": {
+  "clip_id": "bn-amt-0035",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা ট্রান্সফার করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

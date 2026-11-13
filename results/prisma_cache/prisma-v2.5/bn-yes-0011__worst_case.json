@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0011__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06174159049987793,
+ "end_to_end_latency": 0.06272745132446289,
+ "_meta": {
+  "clip_id": "bn-yes-0011",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "না, বাতিল করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

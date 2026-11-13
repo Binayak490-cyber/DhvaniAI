@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0008__normal_call",
+ "transcript": "আমার পরের কিস্তি তেসরা মার্চ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10013008117675781,
+ "end_to_end_latency": 0.10117220878601074,
+ "_meta": {
+  "clip_id": "bn-dte-0008",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "আমার পরের কিস্তি তেসরা মার্চ",
+  "model": "prisma-v2.5"
+ }
+}

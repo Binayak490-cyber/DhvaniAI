@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0001__clean",
+ "transcript": "আমার ষোল হাজার টাকার লোন দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10687518119812012,
+ "end_to_end_latency": 0.10798859596252441,
+ "_meta": {
+  "clip_id": "bn-amt-0001",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার ষোলো হাজার টাকার লোন দরকার",
+  "model": "prisma-v2.5"
+ }
+}

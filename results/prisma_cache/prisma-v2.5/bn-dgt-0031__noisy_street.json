@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0031__noisy_street",
+ "transcript": "আমার ওটিপি তিন শূন্য সাত তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08274388313293457,
+ "end_to_end_latency": 0.08381891250610352,
+ "_meta": {
+  "clip_id": "bn-dgt-0031",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.36,
+  "text": "আমার ওটিপি তিন শূন্য সাত তিন",
+  "model": "prisma-v2.5"
+ }
+}

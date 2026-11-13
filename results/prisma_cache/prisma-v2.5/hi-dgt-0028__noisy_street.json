@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0028__noisy_street",
+ "transcript": "मेरा पिन कोड छह शून्य तीन दो शून्य आठ है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08013534545898438,
+ "end_to_end_latency": 0.08139729499816895,
+ "_meta": {
+  "clip_id": "hi-dgt-0028",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.28,
+  "text": "मेरा पिन कोड छह शून्य तीन दो शून्य आठ है",
+  "model": "prisma-v2.5"
+ }
+}

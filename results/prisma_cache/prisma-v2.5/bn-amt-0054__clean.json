@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0054__clean",
+ "transcript": "আমার অ্যাকাউন্টে চল্লিশ হাজার টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11661505699157715,
+ "end_to_end_latency": 0.11788797378540039,
+ "_meta": {
+  "clip_id": "bn-amt-0054",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "আমার অ্যাকাউন্টে চল্লিশ হাজার টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

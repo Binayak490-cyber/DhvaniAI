@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0039__snr20",
+ "transcript": "পেমেন্টের শেষ তারিখ বারোই এপ্রিল",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1420590877532959,
+ "end_to_end_latency": 0.1431112289428711,
+ "_meta": {
+  "clip_id": "bn-dte-0039",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "পেমেন্টের শেষ তারিখ বারোই এপ্রিল",
+  "model": "prisma-v2.5"
+ }
+}

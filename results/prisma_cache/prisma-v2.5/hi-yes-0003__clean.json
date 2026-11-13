@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0003__clean",
+ "transcript": "नहीं, कैंसिल कर दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1370856761932373,
+ "end_to_end_latency": 0.13820123672485352,
+ "_meta": {
+  "clip_id": "hi-yes-0003",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "नहीं, कैंसल कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

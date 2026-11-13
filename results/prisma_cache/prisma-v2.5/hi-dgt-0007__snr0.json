@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0007__snr0",
+ "transcript": "मेरा अकाउन्ट नंबर शून्य सात तीन सात शून्य दो पर है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13904047012329102,
+ "end_to_end_latency": 0.1401197910308838,
+ "_meta": {
+  "clip_id": "hi-dgt-0007",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "मेरा अकाउंट नंबर शून्य सात तीन सात शून्य दो है",
+  "model": "prisma-v2.5"
+ }
+}

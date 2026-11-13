@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0047__bad_network",
+ "transcript": "प्लीज मेरे अकाउंट में चालीस हजार रुपये ट्रांसफ़र कर दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09118103981018066,
+ "end_to_end_latency": 0.0922701358795166,
+ "_meta": {
+  "clip_id": "hi-amt-0047",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "प्लीज़ मेरे अकाउंट में चालीस हज़ार रुपये ट्रांसफर कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

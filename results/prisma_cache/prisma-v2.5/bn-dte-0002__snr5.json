@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0002__snr5",
+ "transcript": "আমার পয়লা ফেব্রুয়ারিতে অ্যাপয়েন্টমেন্ট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09118437767028809,
+ "end_to_end_latency": 0.09224820137023926,
+ "_meta": {
+  "clip_id": "bn-dte-0002",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার পয়লা ফেব্রুয়ারি তে অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

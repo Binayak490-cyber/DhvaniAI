@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0027__compressed_mobile",
+ "transcript": "পেমেন্টের শেষ তারিখ তেরোই ডিসেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13282299041748047,
+ "end_to_end_latency": 0.13387203216552734,
+ "_meta": {
+  "clip_id": "bn-dte-0027",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "পেমেন্টের শেষ তারিখ তেরোই ডিসেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

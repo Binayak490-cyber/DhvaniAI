@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0009__noisy_street",
+ "transcript": "बिजली का बिल चौदह हजार पांच सौ रुपए आया है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11307239532470703,
+ "end_to_end_latency": 0.11412930488586426,
+ "_meta": {
+  "clip_id": "hi-amt-0009",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "बिजली का बिल चौदह हज़ार पांच सौ रुपये आया है",
+  "model": "prisma-v2.5"
+ }
+}

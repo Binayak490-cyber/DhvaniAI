@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0006__noisy_street",
+ "transcript": "मेरा अकाउंट नंबर छह नौ सात आठ आठ शून्य है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14959311485290527,
+ "end_to_end_latency": 0.1506352424621582,
+ "_meta": {
+  "clip_id": "hi-dgt-0006",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.28,
+  "text": "मेरा अकाउंट नंबर छह नौ सात आठ आठ शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

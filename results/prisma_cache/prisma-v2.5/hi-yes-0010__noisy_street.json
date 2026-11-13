@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0010__noisy_street",
+ "transcript": "नहीं मुझे यह नहीं चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07938718795776367,
+ "end_to_end_latency": 0.08043313026428223,
+ "_meta": {
+  "clip_id": "hi-yes-0010",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "नहीं, मुझे यह नहीं चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

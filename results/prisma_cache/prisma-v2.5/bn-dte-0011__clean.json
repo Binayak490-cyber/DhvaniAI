@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0011__clean",
+ "transcript": "আমার পরের কিস্তি পাঁচই এপ্রিল",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12112879753112793,
+ "end_to_end_latency": 0.12253451347351074,
+ "_meta": {
+  "clip_id": "bn-dte-0011",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 1.68,
+  "text": "আমার পরের কিস্তি পাঁচই এপ্রিল",
+  "model": "prisma-v2.5"
+ }
+}

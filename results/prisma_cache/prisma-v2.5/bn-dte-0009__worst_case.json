@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0009__worst_case",
+ "transcript": "আমার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15235328674316406,
+ "end_to_end_latency": 0.1533815860748291,
+ "_meta": {
+  "clip_id": "bn-dte-0009",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার ছয়ই নভেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

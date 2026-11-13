@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0023__compressed_mobile",
+ "transcript": "मेरी अगली किस्त तीन नवंबर को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12523174285888672,
+ "end_to_end_latency": 0.1262960433959961,
+ "_meta": {
+  "clip_id": "hi-dte-0023",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.56,
+  "text": "मेरी अगली किस्त तीन नवंबर को है",
+  "model": "prisma-v2.5"
+ }
+}

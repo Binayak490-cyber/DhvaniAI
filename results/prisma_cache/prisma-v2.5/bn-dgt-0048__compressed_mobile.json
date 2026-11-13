@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0048__compressed_mobile",
+ "transcript": "আমার কাস্টমার আইডির সেই সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08435320854187012,
+ "end_to_end_latency": 0.08551621437072754,
+ "_meta": {
+  "clip_id": "bn-dgt-0048",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

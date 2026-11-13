@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0043__bad_network",
+ "transcript": "আমার পিনকোড ছয় পাঁচ এক সাত আট আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13235163688659668,
+ "end_to_end_latency": 0.13347887992858887,
+ "_meta": {
+  "clip_id": "bn-dgt-0043",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 5.04,
+  "text": "আমার পিন কোড ছয় পাঁচ এক সাত আট আট",
+  "model": "prisma-v2.5"
+ }
+}

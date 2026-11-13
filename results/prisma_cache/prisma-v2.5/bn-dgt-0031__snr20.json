@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0031__snr20",
+ "transcript": "আমার ওটিপি তিন শূন্য সাত তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12525320053100586,
+ "end_to_end_latency": 0.12645411491394043,
+ "_meta": {
+  "clip_id": "bn-dgt-0031",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 3.36,
+  "text": "আমার ওটিপি তিন শূন্য সাত তিন",
+  "model": "prisma-v2.5"
+ }
+}

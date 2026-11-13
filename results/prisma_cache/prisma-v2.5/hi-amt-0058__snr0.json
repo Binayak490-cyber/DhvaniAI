@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0058__snr0",
+ "transcript": "वो मतलब अठारह हज़ार पांच सौ रुपए जमा करते हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16160321235656738,
+ "end_to_end_latency": 0.16284561157226562,
+ "_meta": {
+  "clip_id": "hi-amt-0058",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 3.68,
+  "text": "वो... मतलब अठारह हज़ार पांच सौ रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

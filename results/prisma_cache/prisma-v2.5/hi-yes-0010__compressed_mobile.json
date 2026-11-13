@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0010__compressed_mobile",
+ "transcript": "नहीं मुझे ये नहीं चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1121983528137207,
+ "end_to_end_latency": 0.11324357986450195,
+ "_meta": {
+  "clip_id": "hi-yes-0010",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "नहीं, मुझे यह नहीं चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

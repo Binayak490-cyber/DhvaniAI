@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0006__clean",
+ "transcript": "আমার পরের কিস্তি দোসরা সেপ্টেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12741446495056152,
+ "end_to_end_latency": 0.12853503227233887,
+ "_meta": {
+  "clip_id": "bn-dte-0006",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার পরের কিস্তি দোসরা সেপ্টেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

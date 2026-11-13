@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0006__snr0",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16065239906311035,
+ "end_to_end_latency": 0.16170597076416016,
+ "_meta": {
+  "clip_id": "bn-amt-0006",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 1.68,
+  "text": "এই মাসের কিস্তি এক লাখ টাকা",
+  "model": "prisma-v2.5"
+ }
+}

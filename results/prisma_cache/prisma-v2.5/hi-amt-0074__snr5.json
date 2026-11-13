@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0074__snr5",
+ "transcript": "मेरा अमाउंट सत्रह हज़ार पांच सौ रुपए है, प्लीज चेक कीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15960955619812012,
+ "end_to_end_latency": 0.16067123413085938,
+ "_meta": {
+  "clip_id": "hi-amt-0074",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मेरा अमाउंट सत्रह हज़ार पांच सौ रुपये है, प्लीज़ चेक कीजिए",
+  "model": "prisma-v2.5"
+ }
+}

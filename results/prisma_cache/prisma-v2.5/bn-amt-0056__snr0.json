@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0056__snr0",
+ "transcript": "হোম সাথে আমাকে উনিশ হাজার পাঁচশো টাকা পাঠাবেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15431547164916992,
+ "end_to_end_latency": 0.15545415878295898,
+ "_meta": {
+  "clip_id": "bn-amt-0056",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 4.32,
+  "text": "উম …আচ্ছা আমাকে উনিশ হাজার পাঁচশো টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

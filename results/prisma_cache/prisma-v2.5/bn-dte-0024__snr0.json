@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0024__snr0",
+ "transcript": "পেমেন্টের শেষ তারিখ তেরোই জুলাই আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12782621383666992,
+ "end_to_end_latency": 0.128889799118042,
+ "_meta": {
+  "clip_id": "bn-dte-0024",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "পেমেন্টের শেষ তারিখ তেরোই জুলাই আছে",
+  "model": "prisma-v2.5"
+ }
+}

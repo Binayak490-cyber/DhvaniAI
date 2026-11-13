@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0072__normal_call",
+ "transcript": "बिजली का बिल तेरह सौ रुपए आया है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08299040794372559,
+ "end_to_end_latency": 0.08408141136169434,
+ "_meta": {
+  "clip_id": "hi-amt-0072",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.4,
+  "text": "बिजली का बिल तेरह सौ रुपये आया है",
+  "model": "prisma-v2.5"
+ }
+}

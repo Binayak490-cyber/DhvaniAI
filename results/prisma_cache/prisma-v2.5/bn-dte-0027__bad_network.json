@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0027__bad_network",
+ "transcript": "পেমেন্টের তেইশ তারিখ তেরোই ডিসেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08861017227172852,
+ "end_to_end_latency": 0.08972859382629395,
+ "_meta": {
+  "clip_id": "bn-dte-0027",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "পেমেন্টের শেষ তারিখ তেরোই ডিসেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

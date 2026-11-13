@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0007__bad_network",
+ "transcript": "मेरी सैलरी तीस नवंबर को आएगी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13857555389404297,
+ "end_to_end_latency": 0.13955473899841309,
+ "_meta": {
+  "clip_id": "hi-dte-0007",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मेरी सैलरी तीस नवंबर को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0033__normal_call",
+ "transcript": "আমার বেতন ষোলোই ফেব্রুয়ারি আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11438107490539551,
+ "end_to_end_latency": 0.11543416976928711,
+ "_meta": {
+  "clip_id": "bn-dte-0033",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার বেতন ষোলোই ফেব্রুয়ারি আসবে",
+  "model": "prisma-v2.5"
+ }
+}

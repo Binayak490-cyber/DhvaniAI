@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0017__snr0",
+ "transcript": "मुझे पच्चीस नवंबर को अपॉइंटमेंट",
+ "model": "prisma-v2.5",
+ "processing_time": 0.054996490478515625,
+ "end_to_end_latency": 0.056084394454956055,
+ "_meta": {
+  "clip_id": "hi-dte-0017",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मुझे बीस नवंबर को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

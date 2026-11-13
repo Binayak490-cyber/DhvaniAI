@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0004__noisy_street",
+ "transcript": "আমার পরের কিস্তি তেসরা নভেম্বরে আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1377408504486084,
+ "end_to_end_latency": 0.1388394832611084,
+ "_meta": {
+  "clip_id": "bn-dte-0004",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার পরের কিস্তি তেসরা নভেম্বর এ আছে",
+  "model": "prisma-v2.5"
+ }
+}

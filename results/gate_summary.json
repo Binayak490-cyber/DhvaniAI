@@ -1,0 +1,28 @@
+{
+ "thresholds": {
+  "snr": 0,
+  "loss": 1.0,
+  "clip": 0.01,
+  "use_lexicon": false
+ },
+ "calibrate": {
+  "n": 1920,
+  "errors": 273,
+  "caught": 250,
+  "acted_on": 23,
+  "acted_on_rate": 0.011979166666666667,
+  "reask_rate": 0.13541666666666666,
+  "recall": 0.9157509157509157,
+  "clean_reask": 0.005208333333333333
+ },
+ "test": {
+  "n": 1880,
+  "errors": 212,
+  "caught": 205,
+  "acted_on": 7,
+  "acted_on_rate": 0.003723404255319149,
+  "reask_rate": 0.12234042553191489,
+  "recall": 0.9669811320754716,
+  "clean_reask": 0.0
+ }
+}

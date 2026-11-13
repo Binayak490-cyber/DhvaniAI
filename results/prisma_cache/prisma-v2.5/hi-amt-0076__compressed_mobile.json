@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0076__compressed_mobile",
+ "transcript": "बिजली का बिल पांच लाख रुपये आया है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05933403968811035,
+ "end_to_end_latency": 0.060508012771606445,
+ "_meta": {
+  "clip_id": "hi-amt-0076",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "बिजली का बिल पांच लाख रुपये आया है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0056__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05595755577087402,
+ "end_to_end_latency": 0.05722212791442871,
+ "_meta": {
+  "clip_id": "hi-amt-0056",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "वो... मतलब उन्नीस हज़ार रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

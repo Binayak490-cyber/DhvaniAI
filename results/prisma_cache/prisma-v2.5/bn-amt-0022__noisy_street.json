@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0022__noisy_street",
+ "transcript": "এই মাসের কিস্তি তেরো হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10823559761047363,
+ "end_to_end_latency": 0.10928797721862793,
+ "_meta": {
+  "clip_id": "bn-amt-0022",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "এই মাসের কিস্তি তেরো হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

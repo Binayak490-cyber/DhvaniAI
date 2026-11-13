@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0042__worst_case",
+ "transcript": "शून्य चार पाँच सात",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11941289901733398,
+ "end_to_end_latency": 0.12048125267028809,
+ "_meta": {
+  "clip_id": "hi-dgt-0042",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "मेरा ओटीपी शून्य चार पांच सात है",
+  "model": "prisma-v2.5"
+ }
+}

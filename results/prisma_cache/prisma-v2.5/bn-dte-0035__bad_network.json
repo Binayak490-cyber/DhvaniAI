@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0035__bad_network",
+ "transcript": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09485387802124023,
+ "end_to_end_latency": 0.09588813781738281,
+ "_meta": {
+  "clip_id": "bn-dte-0035",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

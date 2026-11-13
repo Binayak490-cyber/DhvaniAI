@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0031__snr5",
+ "transcript": "আমি আমার ভাইকে পনেরো হাজার টাকা পাঠাতে চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09292435646057129,
+ "end_to_end_latency": 0.0971825122833252,
+ "_meta": {
+  "clip_id": "bn-amt-0031",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমি আমার ভাইকে পনেরো হাজার টাকা পাঠাতে চাই",
+  "model": "prisma-v2.5"
+ }
+}

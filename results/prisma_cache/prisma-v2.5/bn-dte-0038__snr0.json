@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0038__snr0",
+ "transcript": "পেমেন্টের শেষ তারিখ সতেরোই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0785667896270752,
+ "end_to_end_latency": 0.07977461814880371,
+ "_meta": {
+  "clip_id": "bn-dte-0038",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "পেমেন্টের শেষ তারিখ সতেরোই জুন",
+  "model": "prisma-v2.5"
+ }
+}

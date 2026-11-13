@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0060__bad_network",
+ "transcript": "এ মাসের কিস্তি নব্বই হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16925859451293945,
+ "end_to_end_latency": 0.1704082489013672,
+ "_meta": {
+  "clip_id": "bn-amt-0060",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 3.12,
+  "text": "এই মাসের কিস্তি নব্বই হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

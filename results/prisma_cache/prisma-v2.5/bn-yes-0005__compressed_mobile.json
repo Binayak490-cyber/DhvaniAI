@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0005__compressed_mobile",
+ "transcript": "হ্যাঁ এটা ঠিক আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08914756774902344,
+ "end_to_end_latency": 0.09021949768066406,
+ "_meta": {
+  "clip_id": "bn-yes-0005",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "হ্যাঁ, এটা ঠিক আছে",
+  "model": "prisma-v2.5"
+ }
+}

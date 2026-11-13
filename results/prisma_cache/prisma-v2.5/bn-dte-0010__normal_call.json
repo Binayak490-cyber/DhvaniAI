@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0010__normal_call",
+ "transcript": "আমার পরের কিস্তি নয়ই জুলাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1368086338043213,
+ "end_to_end_latency": 0.13785767555236816,
+ "_meta": {
+  "clip_id": "bn-dte-0010",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার পরের কিস্তি নয়ই জুলাই",
+  "model": "prisma-v2.5"
+ }
+}

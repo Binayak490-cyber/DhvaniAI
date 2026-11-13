@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0007__compressed_mobile",
+ "transcript": "আমার আটই ডিসেম্বর অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13897919654846191,
+ "end_to_end_latency": 0.14008045196533203,
+ "_meta": {
+  "clip_id": "bn-dte-0007",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "আমার আটই ডিসেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

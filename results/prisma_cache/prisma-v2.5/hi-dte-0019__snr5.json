@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0019__snr5",
+ "transcript": "मेरी अगली किस्त सात फरवरी को",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1268324851989746,
+ "end_to_end_latency": 0.127882719039917,
+ "_meta": {
+  "clip_id": "hi-dte-0019",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मेरी अगली किस्त सात फरवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

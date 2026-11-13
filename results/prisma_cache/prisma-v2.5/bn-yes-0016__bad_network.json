@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0016__bad_network",
+ "transcript": "না আমি এটা চাই না",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06222963333129883,
+ "end_to_end_latency": 0.06348037719726562,
+ "_meta": {
+  "clip_id": "bn-yes-0016",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "না, আমি এটা চাই না",
+  "model": "prisma-v2.5"
+ }
+}

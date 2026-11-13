@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0035__snr10",
+ "transcript": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা ট্রান্সফার করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08647322654724121,
+ "end_to_end_latency": 0.0875558853149414,
+ "_meta": {
+  "clip_id": "bn-amt-0035",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা ট্রান্সফার করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

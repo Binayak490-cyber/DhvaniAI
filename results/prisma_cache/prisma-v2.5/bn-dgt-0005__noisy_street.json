@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0005__noisy_street",
+ "transcript": "আমার কাস্টমার আইডির সেই সংখ্যাগুলো দুই দুই নয় শূন্য শূন্য চার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15462040901184082,
+ "end_to_end_latency": 0.15586400032043457,
+ "_meta": {
+  "clip_id": "bn-dgt-0005",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 5.12,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো দুই দুই নয় শূন্য শূন্য চার",
+  "model": "prisma-v2.5"
+ }
+}

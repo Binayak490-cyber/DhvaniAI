@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0017__noisy_street",
+ "transcript": "मेरे खाते में तेरह सौ रुपये जमा करवा दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1397867202758789,
+ "end_to_end_latency": 0.14089369773864746,
+ "_meta": {
+  "clip_id": "hi-amt-0017",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मेरे खाते में तेरह सौ रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

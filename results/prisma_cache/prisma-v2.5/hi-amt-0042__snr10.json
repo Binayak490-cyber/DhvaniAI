@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0042__snr10",
+ "transcript": "नब्बे हज़ार पाँच सौ अरे नहीं उन्नीस हज़ार पाँच सौ रुपए जमा करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16477012634277344,
+ "end_to_end_latency": 0.16587567329406738,
+ "_meta": {
+  "clip_id": "hi-amt-0042",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 6.16,
+  "text": "नब्बे हज़ार पांच सौ, अरे नहीं, उन्नीस हज़ार पांच सौ रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

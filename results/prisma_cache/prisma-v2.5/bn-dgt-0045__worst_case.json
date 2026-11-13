@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0045__worst_case",
+ "transcript": "আমার অ্যাকাউন্ট নাম্বার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13638830184936523,
+ "end_to_end_latency": 0.13770437240600586,
+ "_meta": {
+  "clip_id": "bn-dgt-0045",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 4.8,
+  "text": "আমার অ্যাকাউন্ট নম্বর নয় শূন্য ছয় এক আট আট",
+  "model": "prisma-v2.5"
+ }
+}

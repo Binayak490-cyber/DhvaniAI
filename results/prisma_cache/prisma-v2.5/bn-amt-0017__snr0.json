@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0017__snr0",
+ "transcript": "আমার অ্যাকাউন্টে পঞ্চাশ হাজার টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14069652557373047,
+ "end_to_end_latency": 0.14190220832824707,
+ "_meta": {
+  "clip_id": "bn-amt-0017",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার অ্যাকাউন্টে পঞ্চাশ হাজার টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

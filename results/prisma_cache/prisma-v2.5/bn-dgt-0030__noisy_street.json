@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0030__noisy_street",
+ "transcript": "আমার অ্যাকাউন্ট নাম্বার দুই চার এক নয় ছয় আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08717679977416992,
+ "end_to_end_latency": 0.08831334114074707,
+ "_meta": {
+  "clip_id": "bn-dgt-0030",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 4.4,
+  "text": "আমার অ্যাকাউন্ট নম্বর দুই চার এক নয় ছয় আট",
+  "model": "prisma-v2.5"
+ }
+}

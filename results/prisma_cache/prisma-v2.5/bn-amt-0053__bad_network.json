@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0053__bad_network",
+ "transcript": "দয়া করে চোদ্দোশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14462018013000488,
+ "end_to_end_latency": 0.14580845832824707,
+ "_meta": {
+  "clip_id": "bn-amt-0053",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "দয়া করে চোদ্দশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

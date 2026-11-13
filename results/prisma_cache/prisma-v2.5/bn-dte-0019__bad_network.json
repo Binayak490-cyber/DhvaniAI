@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0019__bad_network",
+ "transcript": "পেমেন্টের শেষ তারিখ পনেরোই এপ্রিল আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09067559242248535,
+ "end_to_end_latency": 0.09174728393554688,
+ "_meta": {
+  "clip_id": "bn-dte-0019",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "পেমেন্টের শেষ তারিখ পনেরোই এপ্রিল আছে",
+  "model": "prisma-v2.5"
+ }
+}

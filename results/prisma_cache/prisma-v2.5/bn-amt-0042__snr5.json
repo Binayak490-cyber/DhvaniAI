@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0042__snr5",
+ "transcript": "এই মাসের ওষুধ পঞ্চাশ হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12387633323669434,
+ "end_to_end_latency": 0.12492251396179199,
+ "_meta": {
+  "clip_id": "bn-amt-0042",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "এই মাসের কিস্তি পঞ্চাশ হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

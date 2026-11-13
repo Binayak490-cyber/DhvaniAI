@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0037__compressed_mobile",
+ "transcript": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0877525806427002,
+ "end_to_end_latency": 0.08896732330322266,
+ "_meta": {
+  "clip_id": "hi-dte-0037",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

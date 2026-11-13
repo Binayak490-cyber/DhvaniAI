@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0055__compressed_mobile",
+ "transcript": "প্লিজ আমার অ্যাকাউন্টে ষোলো হাজার টাকা ট্রান্সফার করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11957979202270508,
+ "end_to_end_latency": 0.12069511413574219,
+ "_meta": {
+  "clip_id": "bn-amt-0055",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 4.16,
+  "text": "প্লিজ আমার অ্যাকাউন্টে ষোলো হাজার টাকা ট্রান্সফার করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

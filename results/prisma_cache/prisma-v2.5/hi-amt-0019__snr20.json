@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0019__snr20",
+ "transcript": "मुझे चौदह हजार रुपये ट्रांसफर करने हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1212921142578125,
+ "end_to_end_latency": 0.1223459243774414,
+ "_meta": {
+  "clip_id": "hi-amt-0019",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मुझे चौदह हज़ार रुपये ट्रांसफर करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

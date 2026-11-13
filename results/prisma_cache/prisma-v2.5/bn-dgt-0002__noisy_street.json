@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0002__noisy_street",
+ "transcript": "আমার পিনকোড এক পাঁচ চার সাত চার দুই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11458325386047363,
+ "end_to_end_latency": 0.1158294677734375,
+ "_meta": {
+  "clip_id": "bn-dgt-0002",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমার পিন কোড এক পাঁচ চার সাত চার দুই",
+  "model": "prisma-v2.5"
+ }
+}

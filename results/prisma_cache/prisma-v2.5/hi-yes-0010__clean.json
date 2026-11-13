@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0010__clean",
+ "transcript": "नहीं मुझे यह नहीं चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09628915786743164,
+ "end_to_end_latency": 0.09748244285583496,
+ "_meta": {
+  "clip_id": "hi-yes-0010",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "नहीं, मुझे यह नहीं चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

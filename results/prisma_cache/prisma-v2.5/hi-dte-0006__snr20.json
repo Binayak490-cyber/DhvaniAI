@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0006__snr20",
+ "transcript": "मेरी अगली किस्त सात जनवरी को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.3626210689544678,
+ "end_to_end_latency": 0.36348652839660645,
+ "_meta": {
+  "clip_id": "hi-dte-0006",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 1.6,
+  "text": "मेरी अगली किस्त सात जनवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

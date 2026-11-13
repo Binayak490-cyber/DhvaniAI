@@ -23,3 +23,7 @@ venv/
 .Trashes
 ehthumbs.db
 Thumbs.db
+
+# Demo audio is small, cached and needed for the offline demo
+!demo/audio/
+!demo/audio/*.mp3

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0030__clean",
+ "transcript": "পেমেন্টের শেষ তারিখ সতেরোই অক্টোবর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14424991607666016,
+ "end_to_end_latency": 0.14559721946716309,
+ "_meta": {
+  "clip_id": "bn-dte-0030",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "পেমেন্টের শেষ তারিখ সতেরোই অক্টোবর",
+  "model": "prisma-v2.5"
+ }
+}

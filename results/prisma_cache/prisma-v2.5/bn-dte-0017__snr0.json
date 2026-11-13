@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0017__snr0",
+ "transcript": "আমার বেসিক আধার ডিসেম্বরের",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13802695274353027,
+ "end_to_end_latency": 0.13907217979431152,
+ "_meta": {
+  "clip_id": "bn-dte-0017",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার বেতন আঠারোই ডিসেম্বর আসবে",
+  "model": "prisma-v2.5"
+ }
+}

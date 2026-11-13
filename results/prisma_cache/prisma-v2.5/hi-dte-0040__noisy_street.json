@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0040__noisy_street",
+ "transcript": "पेमेंट की आखिरी तारीख बारह सितंबर है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.058830976486206055,
+ "end_to_end_latency": 0.059987545013427734,
+ "_meta": {
+  "clip_id": "hi-dte-0040",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "पेमेंट की आखिरी तारीख बारह सितंबर है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0020__clean",
+ "transcript": "मेरा अकाउंट नंबर पाँच छह आठ दो शून्य पाँच है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10689854621887207,
+ "end_to_end_latency": 0.10839986801147461,
+ "_meta": {
+  "clip_id": "hi-dgt-0020",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 4.32,
+  "text": "मेरा अकाउंट नंबर पांच छह आठ दो शून्य पांच है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0010__compressed_mobile",
+ "transcript": "হ্যাঁ অবশ্যই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0762937068939209,
+ "end_to_end_latency": 0.07734084129333496,
+ "_meta": {
+  "clip_id": "bn-yes-0010",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 1.36,
+  "text": "হ্যাঁ, অবশ্যই",
+  "model": "prisma-v2.5"
+ }
+}

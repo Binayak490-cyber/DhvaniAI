@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0059__normal_call",
+ "transcript": "এই মাসের কিস্তি ষোলো হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05621623992919922,
+ "end_to_end_latency": 0.05713462829589844,
+ "_meta": {
+  "clip_id": "bn-amt-0059",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "এই মাসের কিস্তি ষোলো হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

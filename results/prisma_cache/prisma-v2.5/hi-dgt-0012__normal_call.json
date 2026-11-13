@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0012__normal_call",
+ "transcript": "मेरा पिन कोड नौ शून्य आठ चार पांच दो है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11558938026428223,
+ "end_to_end_latency": 0.11674809455871582,
+ "_meta": {
+  "clip_id": "hi-dgt-0012",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 4.32,
+  "text": "मेरा पिन कोड नौ शून्य आठ चार पांच दो है",
+  "model": "prisma-v2.5"
+ }
+}

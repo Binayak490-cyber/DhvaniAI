@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0032__snr5",
+ "transcript": "मेरी अगली किस्त नौ दिसंबर को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1286792755126953,
+ "end_to_end_latency": 0.12970232963562012,
+ "_meta": {
+  "clip_id": "hi-dte-0032",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मेरी अगली किस्त नौ दिसंबर को है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0042__normal_call",
+ "transcript": "আমার পিনকোড দুই পাঁচ তিন সাত তিন নয়",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11069655418395996,
+ "end_to_end_latency": 0.11188268661499023,
+ "_meta": {
+  "clip_id": "bn-dgt-0042",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.88,
+  "text": "আমার পিন কোড দুই পাঁচ তিন সাত তিন নয়",
+  "model": "prisma-v2.5"
+ }
+}

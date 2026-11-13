@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0016__noisy_street",
+ "transcript": "বিদ্যুতের বিল আঠেরোশো টাকা এসেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14340782165527344,
+ "end_to_end_latency": 0.14458703994750977,
+ "_meta": {
+  "clip_id": "bn-amt-0016",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.28,
+  "text": "বিদ্যুতের বিল আঠারোশো টাকা এসেছে",
+  "model": "prisma-v2.5"
+ }
+}

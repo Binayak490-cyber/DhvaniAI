@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0020__worst_case",
+ "transcript": "আমি আমার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16415166854858398,
+ "end_to_end_latency": 0.1653604507446289,
+ "_meta": {
+  "clip_id": "bn-amt-0020",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমি আমার ভাইকে উনিশ হাজার টাকা পাঠাতে চাই",
+  "model": "prisma-v2.5"
+ }
+}

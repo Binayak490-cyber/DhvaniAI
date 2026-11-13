@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0013__noisy_street",
+ "transcript": "कृपया चौदह सौ रुपए का भुगतान कर दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11759710311889648,
+ "end_to_end_latency": 0.11866545677185059,
+ "_meta": {
+  "clip_id": "hi-amt-0013",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "कृपया चौदह सौ रुपये का भुगतान कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

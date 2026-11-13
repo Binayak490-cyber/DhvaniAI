@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0074__noisy_street",
+ "transcript": "मेरा अमाउंट सत्रह हज़ार पाँच सौ रुपए है, प्लीज चेक कीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10741949081420898,
+ "end_to_end_latency": 0.10862565040588379,
+ "_meta": {
+  "clip_id": "hi-amt-0074",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मेरा अमाउंट सत्रह हज़ार पांच सौ रुपये है, प्लीज़ चेक कीजिए",
+  "model": "prisma-v2.5"
+ }
+}

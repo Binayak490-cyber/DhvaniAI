@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0061__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0596621036529541,
+ "end_to_end_latency": 0.060637712478637695,
+ "_meta": {
+  "clip_id": "bn-amt-0061",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমাকে ত্রিশ হাজার টাকা ট্রান্সফার করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0001__snr0",
+ "transcript": "আবাস হল হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15696406364440918,
+ "end_to_end_latency": 0.1581556797027588,
+ "_meta": {
+  "clip_id": "bn-amt-0001",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার ষোলো হাজার টাকার লোন দরকার",
+  "model": "prisma-v2.5"
+ }
+}

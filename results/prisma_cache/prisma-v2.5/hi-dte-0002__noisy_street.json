@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0002__noisy_street",
+ "transcript": "मेरी सैलरी तीस अप्रैल को आएगी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07776522636413574,
+ "end_to_end_latency": 0.07875299453735352,
+ "_meta": {
+  "clip_id": "hi-dte-0002",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.72,
+  "text": "मेरी सैलरी तीस अप्रैल को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0043__compressed_mobile",
+ "transcript": "मेरा पिन कोड पाँच चार सात पांच एक सात है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0880136489868164,
+ "end_to_end_latency": 0.0890340805053711,
+ "_meta": {
+  "clip_id": "hi-dgt-0043",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.68,
+  "text": "मेरा पिन कोड पांच चार सात पांच एक सात है",
+  "model": "prisma-v2.5"
+ }
+}

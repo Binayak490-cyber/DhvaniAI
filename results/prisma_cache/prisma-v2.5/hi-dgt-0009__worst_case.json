@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0009__worst_case",
+ "transcript": "आठ हजार घोषित किया गया",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08454608917236328,
+ "end_to_end_latency": 0.08568191528320312,
+ "_meta": {
+  "clip_id": "hi-dgt-0009",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 4.16,
+  "text": "मेरा अकाउंट नंबर शून्य पांच नौ नौ सात दो है",
+  "model": "prisma-v2.5"
+ }
+}

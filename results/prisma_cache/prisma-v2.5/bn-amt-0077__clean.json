@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0077__clean",
+ "transcript": "দয়া করে আঠারো হাজার পাঁচশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0650184154510498,
+ "end_to_end_latency": 0.06643223762512207,
+ "_meta": {
+  "clip_id": "bn-amt-0077",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "দয়া করে আঠারো হাজার পাঁচশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

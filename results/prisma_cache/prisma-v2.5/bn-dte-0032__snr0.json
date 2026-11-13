@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0032__snr0",
+ "transcript": "আমার বেতন তো দুই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0589747428894043,
+ "end_to_end_latency": 0.060033321380615234,
+ "_meta": {
+  "clip_id": "bn-dte-0032",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 1.6,
+  "text": "আমার বেতন চোদ্দই মার্চ আসবে",
+  "model": "prisma-v2.5"
+ }
+}

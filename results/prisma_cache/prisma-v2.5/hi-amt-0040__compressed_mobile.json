@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0040__compressed_mobile",
+ "transcript": "मुझे एक लाख पचास हज़ार नहीं नहीं पाँच लाख रुपए भेजने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14693546295166016,
+ "end_to_end_latency": 0.14816498756408691,
+ "_meta": {
+  "clip_id": "hi-amt-0040",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.44,
+  "text": "मुझे एक लाख पचास हज़ार... नहीं नहीं, पांच लाख रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

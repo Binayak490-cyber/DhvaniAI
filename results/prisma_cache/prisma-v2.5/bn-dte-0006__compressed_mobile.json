@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0006__compressed_mobile",
+ "transcript": "আমার পরের কিস্তি দোসরা সেপ্টেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12288188934326172,
+ "end_to_end_latency": 0.12395000457763672,
+ "_meta": {
+  "clip_id": "bn-dte-0006",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার পরের কিস্তি দোসরা সেপ্টেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0056__bad_network",
+ "transcript": "ওম আচ্ছা আমাকে উনিশ হাজার পাঁচশো টাকা পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06427359580993652,
+ "end_to_end_latency": 0.06537699699401855,
+ "_meta": {
+  "clip_id": "bn-amt-0056",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 4.32,
+  "text": "উম …আচ্ছা আমাকে উনিশ হাজার পাঁচশো টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

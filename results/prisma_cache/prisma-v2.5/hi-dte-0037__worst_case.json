@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0037__worst_case",
+ "transcript": "मेडिको अपॉइंटमेंट चाहिए वापस",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06504940986633301,
+ "end_to_end_latency": 0.06629014015197754,
+ "_meta": {
+  "clip_id": "hi-dte-0037",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

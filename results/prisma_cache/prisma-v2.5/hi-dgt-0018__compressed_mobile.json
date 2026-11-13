@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0018__compressed_mobile",
+ "transcript": "मेरा अकाउंट नंबर सात सात आठ सात छह आठ है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1409776210784912,
+ "end_to_end_latency": 0.14221763610839844,
+ "_meta": {
+  "clip_id": "hi-dgt-0018",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 5.44,
+  "text": "मेरा अकाउंट नंबर सात सात आठ सात छह आठ है",
+  "model": "prisma-v2.5"
+ }
+}

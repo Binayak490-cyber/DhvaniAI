@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0030__compressed_mobile",
+ "transcript": "मेरी अगली किस्त नौ जनवरी को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11382389068603516,
+ "end_to_end_latency": 0.11489295959472656,
+ "_meta": {
+  "clip_id": "hi-dte-0030",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.4,
+  "text": "मेरी अगली किस्त नौ जनवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

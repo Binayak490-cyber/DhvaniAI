@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0036__bad_network",
+ "transcript": "मेरा पिन कोड पाँच एक आठ आठ चार चार है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11547255516052246,
+ "end_to_end_latency": 0.11666250228881836,
+ "_meta": {
+  "clip_id": "hi-dgt-0036",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "मेरा पिन कोड पांच एक आठ आठ चार चार है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0023__compressed_mobile",
+ "transcript": "नहीं, यह गलत है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.060224056243896484,
+ "end_to_end_latency": 0.06120109558105469,
+ "_meta": {
+  "clip_id": "hi-yes-0023",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "नहीं, यह गलत है",
+  "model": "prisma-v2.5"
+ }
+}

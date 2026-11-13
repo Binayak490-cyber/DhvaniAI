@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0001__snr0",
+ "transcript": "तेरह हज़ार पांच सौ रुपए का भुगतान करना पड़ेगा",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16546249389648438,
+ "end_to_end_latency": 0.16672444343566895,
+ "_meta": {
+  "clip_id": "hi-amt-0001",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 3.44,
+  "text": "कृपया तेरह हज़ार पांच सौ रुपये का भुगतान कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0042__snr0",
+ "transcript": "এই মাসের পঞ্চাশ হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08279705047607422,
+ "end_to_end_latency": 0.0838615894317627,
+ "_meta": {
+  "clip_id": "bn-amt-0042",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "এই মাসের কিস্তি পঞ্চাশ হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

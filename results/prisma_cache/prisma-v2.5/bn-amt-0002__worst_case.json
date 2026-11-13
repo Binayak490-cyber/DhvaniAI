@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0002__worst_case",
+ "transcript": "আমার কাছ থেকে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13631463050842285,
+ "end_to_end_latency": 0.1373906135559082,
+ "_meta": {
+  "clip_id": "bn-amt-0002",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "আমার অ্যাকাউন্ট থেকে উনিশশো টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}

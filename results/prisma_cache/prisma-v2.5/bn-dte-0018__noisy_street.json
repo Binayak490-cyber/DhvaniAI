@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0018__noisy_street",
+ "transcript": "আমার বেতন ষোলই আগস্ট আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09118294715881348,
+ "end_to_end_latency": 0.09223794937133789,
+ "_meta": {
+  "clip_id": "bn-dte-0018",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার বেতন ষোলোই আগস্ট আসবে",
+  "model": "prisma-v2.5"
+ }
+}

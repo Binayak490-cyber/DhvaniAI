@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0039__noisy_street",
+ "transcript": "पेमेंट की आखिरी तारीख तेरह फरवरी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08416581153869629,
+ "end_to_end_latency": 0.08521199226379395,
+ "_meta": {
+  "clip_id": "hi-dte-0039",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "पेमेंट की आखिरी तारीख तेरह फरवरी है",
+  "model": "prisma-v2.5"
+ }
+}

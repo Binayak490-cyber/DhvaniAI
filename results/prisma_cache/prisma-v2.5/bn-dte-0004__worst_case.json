@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0004__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1726078987121582,
+ "end_to_end_latency": 0.17368578910827637,
+ "_meta": {
+  "clip_id": "bn-dte-0004",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার পরের কিস্তি তেসরা নভেম্বর এ আছে",
+  "model": "prisma-v2.5"
+ }
+}

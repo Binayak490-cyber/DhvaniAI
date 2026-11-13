@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0013__noisy_street",
+ "transcript": "আমার বেতন চৌদ্দই জানুয়ারি আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17079925537109375,
+ "end_to_end_latency": 0.17206835746765137,
+ "_meta": {
+  "clip_id": "bn-dte-0013",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "আমার বেতন চোদ্দই জানুয়ারি আসবে",
+  "model": "prisma-v2.5"
+ }
+}

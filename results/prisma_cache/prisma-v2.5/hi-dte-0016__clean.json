@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0016__clean",
+ "transcript": "मुझे छह जुलाई को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11400628089904785,
+ "end_to_end_latency": 0.11506271362304688,
+ "_meta": {
+  "clip_id": "hi-dte-0016",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मुझे छह जुलाई को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

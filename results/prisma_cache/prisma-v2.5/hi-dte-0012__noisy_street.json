@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0012__noisy_street",
+ "transcript": "पेमेंट की आखिरी तारीख बारह मई है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11505246162414551,
+ "end_to_end_latency": 0.11626195907592773,
+ "_meta": {
+  "clip_id": "hi-dte-0012",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "पेमेंट की आखिरी तारीख बारह मई है",
+  "model": "prisma-v2.5"
+ }
+}

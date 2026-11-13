@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0039__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06329488754272461,
+ "end_to_end_latency": 0.06423759460449219,
+ "_meta": {
+  "clip_id": "hi-dgt-0039",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "मेरा ओटीपी आठ तीन छह नौ है",
+  "model": "prisma-v2.5"
+ }
+}

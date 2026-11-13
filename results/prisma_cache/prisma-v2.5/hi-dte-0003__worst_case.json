@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0003__worst_case",
+ "transcript": "उनकी दाढ़ी बढ़ने लगती है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05553150177001953,
+ "end_to_end_latency": 0.05655384063720703,
+ "_meta": {
+  "clip_id": "hi-dte-0003",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "मुझे चार मई को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,382 @@
+{"id": "hi-amt-0001", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-amt-0002", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dte-0001", "text": "मेरी अगली किस्त तीन अक्टूबर को है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-amt-0001", "text": "कृपया तेरह हज़ार पांच सौ रुपये का भुगतान कर दीजिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-amt-0002", "text": "मुझे अपने भाई को उन्नीस हज़ार पांच सौ रुपये भेजने हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.76}
+{"id": "hi-dte-0002", "text": "मेरी सैलरी तीस अप्रैल को आएगी", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-amt-0003", "text": "मुझे एक लाख रुपये का लोन चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-dgt-0001", "text": "मेरा अकाउंट नंबर एक एक चार एक सात शून्य है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "hi-dte-0003", "text": "मुझे चार मई को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-dgt-0002", "text": "मेरे कस्टमर आईडी के आखिरी अंक सात सात एक आठ आठ चार हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.8}
+{"id": "hi-yes-0001", "text": "हाँ, आगे बढ़िए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "hi-dte-0004", "text": "मेरी सैलरी अठारह जून को आएगी", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "hi-amt-0004", "text": "कृपया अठारह हज़ार पांच सौ रुपये का भुगतान कर दीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-amt-0005", "text": "मुझे सोलह हज़ार पांच सौ रुपये का लोन चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-dgt-0003", "text": "मेरा पिन कोड नौ तीन नौ चार नौ चार है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.76}
+{"id": "hi-dgt-0004", "text": "मेरे कस्टमर आईडी के आखिरी अंक चार चार शून्य शून्य दो नौ हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.64}
+{"id": "hi-dte-0005", "text": "मुझे एक जून को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0006", "text": "सोलह हज़ार, अरे नहीं, साठ हज़ार रुपये जमा करने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.64}
+{"id": "hi-yes-0002", "text": "जी, ठीक है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.28}
+{"id": "hi-amt-0007", "text": "मेरे खाते से अस्सी हज़ार रुपये कट गए हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-dgt-0005", "text": "मेरा पिन कोड छह सात एक चार सात पांच है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "hi-amt-0008", "text": "मेरे खाते से सत्रह सौ रुपये कट गए हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-dgt-0006", "text": "मेरा अकाउंट नंबर छह नौ सात आठ आठ शून्य है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "hi-dgt-0007", "text": "मेरा अकाउंट नंबर शून्य सात तीन सात शून्य दो है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-amt-0009", "text": "बिजली का बिल चौदह हज़ार पांच सौ रुपये आया है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dte-0006", "text": "मेरी अगली किस्त सात जनवरी को है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "hi-yes-0003", "text": "नहीं, कैंसल कर दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dgt-0008", "text": "मेरे कस्टमर आईडी के आखिरी अंक दो नौ आठ चार एक छह हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.12}
+{"id": "hi-yes-0004", "text": "जी हाँ, बिल्कुल", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "hi-amt-0010", "text": "इस महीने की किस्त सोलह हज़ार रुपये है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0011", "text": "प्लीज़ मेरे अकाउंट में उन्नीस हज़ार रुपये ट्रांसफर कर दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "hi-dte-0007", "text": "मेरी सैलरी तीस नवंबर को आएगी", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0012", "text": "उम्म... मुझे नब्बे हज़ार रुपये भेजने हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-dgt-0009", "text": "मेरा अकाउंट नंबर शून्य पांच नौ नौ सात दो है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "hi-amt-0013", "text": "कृपया चौदह सौ रुपये का भुगतान कर दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-dte-0008", "text": "मेरी सैलरी चौदह फरवरी को आएगी", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-amt-0014", "text": "चौदह हज़ार, अरे नहीं, चालीस हज़ार रुपये जमा करने हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "hi-dte-0009", "text": "पेमेंट की आखिरी तारीख उन्नीस जनवरी है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-yes-0005", "text": "नहीं, कैंसल कर दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "hi-amt-0015", "text": "मुझे तीस हज़ार रुपये ट्रांसफर करने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-amt-0016", "text": "इस महीने की किस्त सत्तर हज़ार रुपये है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-amt-0017", "text": "मेरे खाते में तेरह सौ रुपये जमा करवा दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0018", "text": "मेरे खाते से साठ हज़ार रुपये कट गए हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-dgt-0010", "text": "मेरा ओटीपी सात पांच तीन छह है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-dgt-0011", "text": "मेरे कस्टमर आईडी के आखिरी अंक आठ एक नौ छह सात दो हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.64}
+{"id": "hi-dte-0010", "text": "मेरी अगली किस्त दो जनवरी को है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "hi-amt-0019", "text": "मुझे चौदह हज़ार रुपये ट्रांसफर करने हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-amt-0020", "text": "मुझे सत्रह हज़ार रुपये ट्रांसफर करने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "hi-amt-0021", "text": "बिजली का बिल पंद्रह हज़ार पांच सौ रुपये आया है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-amt-0022", "text": "मुझे अठारह हज़ार पांच सौ रुपये का लोन चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-yes-0006", "text": "जी हाँ, बिल्कुल", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "hi-dte-0011", "text": "मेरी सैलरी सोलह फरवरी को आएगी", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dgt-0012", "text": "मेरा पिन कोड नौ शून्य आठ चार पांच दो है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "hi-dgt-0013", "text": "मेरा ओटीपी दो पांच आठ नौ है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-dte-0012", "text": "पेमेंट की आखिरी तारीख बारह मई है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-yes-0007", "text": "नहीं, कैंसल कर दीजिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-amt-0023", "text": "कृपया उन्नीस सौ रुपये का भुगतान कर दीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-amt-0024", "text": "मुझे साठ हज़ार रुपये ट्रांसफर करने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-yes-0008", "text": "हाँ, आगे बढ़िए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "hi-dte-0013", "text": "मेरी अगली किस्त पांच मई को है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "hi-dgt-0014", "text": "मेरा अकाउंट नंबर सात दो नौ चार शून्य पांच है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-dgt-0015", "text": "मेरा ओटीपी आठ तीन आठ दो है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-yes-0009", "text": "जी, ठीक है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "hi-amt-0025", "text": "मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0026", "text": "मेरे खाते से उन्नीस सौ रुपये कट गए हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-amt-0027", "text": "मुझे तीस हज़ार... नहीं नहीं, तेरह हज़ार रुपये भेजने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "hi-dgt-0016", "text": "मेरा पिन कोड सात आठ सात पांच तीन चार है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "hi-amt-0028", "text": "मुझे अस्सी हज़ार रुपये ट्रांसफर करने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-amt-0029", "text": "इस महीने की किस्त अठारह हज़ार रुपये है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-amt-0030", "text": "मुझे उन्नीस हज़ार रुपये ट्रांसफर करने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-amt-0031", "text": "मुझे अपने भाई को चौदह हज़ार रुपये भेजने हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dgt-0017", "text": "मेरा पिन कोड आठ नौ सात छह आठ चार है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.76}
+{"id": "hi-dte-0014", "text": "पेमेंट की आखिरी तारीख उन्नीस मार्च है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-amt-0032", "text": "बिजली का बिल उन्नीस हज़ार पांच सौ रुपये आया है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-amt-0033", "text": "मेरे खाते में सोलह सौ रुपये जमा करवा दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-amt-0034", "text": "मुझे अपने भाई को सत्रह हज़ार रुपये भेजने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0035", "text": "मेरे खाते में नब्बे हज़ार रुपये जमा करवा दीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "hi-dgt-0018", "text": "मेरा अकाउंट नंबर सात सात आठ सात छह आठ है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 5.44}
+{"id": "hi-dgt-0019", "text": "मेरा अकाउंट नंबर सात नौ नौ दो दो नौ है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-dgt-0020", "text": "मेरा अकाउंट नंबर पांच छह आठ दो शून्य पांच है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "hi-dgt-0021", "text": "मेरा पिन कोड छह एक छह चार दो पांच है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "hi-dte-0015", "text": "पेमेंट की आखिरी तारीख तेरह सितंबर है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0036", "text": "मुझे अठारह हज़ार रुपये का लोन चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-amt-0037", "text": "मुझे अपने भाई को सत्रह हज़ार पांच सौ रुपये भेजने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-dte-0016", "text": "मुझे छह जुलाई को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-yes-0010", "text": "नहीं, मुझे यह नहीं चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "hi-dte-0017", "text": "मुझे बीस नवंबर को अपॉइंटमेंट चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0038", "text": "मुझे एक लाख पचास हज़ार रुपये ट्रांसफर करने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-dte-0018", "text": "मेरी सैलरी ग्यारह मई को आएगी", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "hi-yes-0011", "text": "हाँ, आगे बढ़िए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "hi-amt-0039", "text": "मेरे खाते में पचास हज़ार रुपये जमा करवा दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-dgt-0022", "text": "मेरे कस्टमर आईडी के आखिरी अंक आठ तीन एक नौ चार आठ हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "hi-yes-0012", "text": "हाँ, यह सही है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "hi-dgt-0023", "text": "मेरा पिन कोड दो दो नौ चार आठ छह है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.4}
+{"id": "hi-amt-0040", "text": "मुझे एक लाख पचास हज़ार... नहीं नहीं, पांच लाख रुपये भेजने हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-yes-0013", "text": "जी हाँ, बिल्कुल", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.2}
+{"id": "hi-amt-0041", "text": "मुझे सोलह हज़ार रुपये का लोन चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "hi-dte-0019", "text": "मेरी अगली किस्त सात फरवरी को है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-amt-0042", "text": "नब्बे हज़ार पांच सौ, अरे नहीं, उन्नीस हज़ार पांच सौ रुपये जमा करने हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 6.16}
+{"id": "hi-dgt-0024", "text": "मेरा ओटीपी पांच सात छह एक है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-amt-0043", "text": "इस महीने की किस्त तेरह हज़ार रुपये है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-amt-0044", "text": "उम्म... मुझे सत्तर हज़ार रुपये भेजने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-amt-0045", "text": "बिजली का बिल अठारह सौ रुपये आया है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-amt-0046", "text": "मुझे अपने भाई को चौदह हज़ार पांच सौ रुपये भेजने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-amt-0047", "text": "प्लीज़ मेरे अकाउंट में चालीस हज़ार रुपये ट्रांसफर कर दीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-yes-0014", "text": "जी नहीं, रहने दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "hi-amt-0048", "text": "मेरे खाते में सत्तर हज़ार रुपये जमा करवा दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-amt-0049", "text": "इस महीने की किस्त चालीस हज़ार रुपये है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-amt-0050", "text": "मेरे खाते से पंद्रह सौ रुपये कट गए हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-amt-0051", "text": "मेरे खाते में अठारह सौ रुपये जमा करवा दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dte-0020", "text": "पेमेंट की आखिरी तारीख पंद्रह फरवरी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "hi-dgt-0025", "text": "मेरा पिन कोड एक तीन तीन शून्य एक सात है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "hi-amt-0052", "text": "मुझे तेरह हज़ार रुपये का लोन चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-dgt-0026", "text": "मेरे कस्टमर आईडी के आखिरी अंक पांच सात नौ तीन एक आठ हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.96}
+{"id": "hi-amt-0053", "text": "कृपया पंद्रह सौ रुपये का भुगतान कर दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-amt-0054", "text": "मेरे खाते से एक लाख पचास हज़ार रुपये कट गए हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-amt-0055", "text": "कृपया सत्रह सौ रुपये का भुगतान कर दीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-dgt-0027", "text": "मेरे कस्टमर आईडी के आखिरी अंक आठ एक नौ तीन तीन एक हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.4}
+{"id": "hi-yes-0015", "text": "जी नहीं, रहने दीजिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "hi-dgt-0028", "text": "मेरा पिन कोड छह शून्य तीन दो शून्य आठ है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "hi-dte-0021", "text": "मेरी अगली किस्त पांच मार्च को है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "hi-amt-0056", "text": "वो... मतलब उन्नीस हज़ार रुपये जमा करने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-dte-0022", "text": "पेमेंट की आखिरी तारीख पंद्रह मई है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-dte-0023", "text": "मेरी अगली किस्त तीन नवंबर को है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dgt-0029", "text": "मेरा ओटीपी सात दो पांच आठ है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-dte-0024", "text": "पेमेंट की आखिरी तारीख सत्रह नवंबर है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-yes-0016", "text": "हाँ, यह सही है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "hi-amt-0057", "text": "मुझे अपने भाई को पंद्रह हज़ार पांच सौ रुपये भेजने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-amt-0058", "text": "वो... मतलब अठारह हज़ार पांच सौ रुपये जमा करने हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "hi-amt-0059", "text": "कृपया सोलह हज़ार पांच सौ रुपये का भुगतान कर दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-dte-0025", "text": "मुझे आठ जनवरी को अपॉइंटमेंट चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-amt-0060", "text": "इस महीने की किस्त नब्बे हज़ार रुपये है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-dgt-0030", "text": "मेरा ओटीपी एक छह एक शून्य है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-amt-0061", "text": "मेरे खाते में पांच लाख रुपये जमा करवा दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-dgt-0031", "text": "मेरे कस्टमर आईडी के आखिरी अंक एक सात आठ चार सात दो हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 6.0}
+{"id": "hi-dgt-0032", "text": "मेरा अकाउंट नंबर एक तीन छह दो सात शून्य है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.52}
+{"id": "hi-dte-0026", "text": "मुझे आठ मई को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dte-0027", "text": "मेरी सैलरी ग्यारह फरवरी को आएगी", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-dte-0028", "text": "मेरी अगली किस्त दो फरवरी को है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dgt-0033", "text": "मेरे कस्टमर आईडी के आखिरी अंक पांच पांच शून्य शून्य आठ सात हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.8}
+{"id": "hi-amt-0062", "text": "मुझे तेरह हज़ार पांच सौ रुपये का लोन चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0063", "text": "प्लीज़ मेरे अकाउंट में नब्बे हज़ार रुपये ट्रांसफर कर दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.08}
+{"id": "hi-dgt-0034", "text": "मेरा अकाउंट नंबर चार आठ छह चार आठ आठ है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "hi-dte-0029", "text": "मेरी सैलरी सोलह मार्च को आएगी", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-amt-0064", "text": "इस महीने की किस्त पचास हज़ार रुपये है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-yes-0017", "text": "नहीं, मुझे यह नहीं चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-yes-0018", "text": "नहीं, मुझे यह नहीं चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dte-0030", "text": "मेरी अगली किस्त नौ जनवरी को है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-amt-0065", "text": "मेरे खाते से चौदह सौ रुपये कट गए हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "hi-amt-0066", "text": "इस महीने की किस्त एक लाख रुपये है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "hi-dte-0031", "text": "मुझे एक फरवरी को अपॉइंटमेंट चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "hi-yes-0019", "text": "जी, ठीक है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.2}
+{"id": "hi-amt-0067", "text": "बिजली का बिल सत्रह हज़ार पांच सौ रुपये आया है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-dgt-0035", "text": "मेरा ओटीपी नौ तीन दो शून्य है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "hi-dte-0032", "text": "मेरी अगली किस्त नौ दिसंबर को है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-amt-0068", "text": "मेरे खाते से तीस हज़ार रुपये कट गए हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-dte-0033", "text": "मेरी सैलरी चौदह जून को आएगी", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-dgt-0036", "text": "मेरा पिन कोड पांच एक आठ आठ चार चार है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dgt-0037", "text": "मेरा अकाउंट नंबर छह दो आठ तीन छह शून्य है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.08}
+{"id": "hi-amt-0069", "text": "मेरा अमाउंट पंद्रह हज़ार रुपये है, प्लीज़ चेक कीजिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-amt-0070", "text": "मुझे अपने भाई को पंद्रह हज़ार रुपये भेजने हैं", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-yes-0020", "text": "हाँ, यह सही है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "hi-dgt-0038", "text": "मेरे कस्टमर आईडी के आखिरी अंक छह नौ आठ सात एक छह हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.64}
+{"id": "hi-amt-0071", "text": "उम्म... मुझे अठारह हज़ार रुपये भेजने हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0072", "text": "बिजली का बिल तेरह सौ रुपये आया है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-dgt-0039", "text": "मेरा ओटीपी आठ तीन छह नौ है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-amt-0073", "text": "बिजली का बिल सोलह सौ रुपये आया है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-dgt-0040", "text": "मेरा ओटीपी सात छह छह तीन है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-amt-0074", "text": "मेरा अमाउंट सत्रह हज़ार पांच सौ रुपये है, प्लीज़ चेक कीजिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-dgt-0041", "text": "मेरा ओटीपी एक शून्य सात नौ है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-amt-0075", "text": "मुझे अठारह हज़ार... नहीं नहीं, अस्सी हज़ार रुपये भेजने हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 5.36}
+{"id": "hi-dte-0034", "text": "मुझे चार मार्च को अपॉइंटमेंट चाहिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "hi-dgt-0042", "text": "मेरा ओटीपी शून्य चार पांच सात है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-amt-0076", "text": "बिजली का बिल पांच लाख रुपये आया है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-dgt-0043", "text": "मेरा पिन कोड पांच चार सात पांच एक सात है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "hi-dgt-0044", "text": "मेरा अकाउंट नंबर दो चार सात सात छह चार है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "hi-dte-0035", "text": "मुझे छह मई को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "hi-amt-0077", "text": "मुझे अपने भाई को उन्नीस हज़ार रुपये भेजने हैं", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-yes-0021", "text": "नहीं, यह गलत है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.2}
+{"id": "hi-yes-0022", "text": "जी नहीं, रहने दीजिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "hi-dgt-0045", "text": "मेरा ओटीपी आठ तीन सात नौ है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-amt-0078", "text": "मेरे खाते में चालीस हज़ार रुपये जमा करवा दीजिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dte-0036", "text": "मेरी सैलरी अठारह जुलाई को आएगी", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-yes-0023", "text": "नहीं, यह गलत है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-dte-0037", "text": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-dte-0038", "text": "पेमेंट की आखिरी तारीख सत्रह जुलाई है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-dgt-0046", "text": "मेरे कस्टमर आईडी के आखिरी अंक दो दो छह चार छह आठ हैं", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "hi-dgt-0047", "text": "मेरे कस्टमर आईडी के आखिरी अंक चार पांच पांच छह आठ एक हैं", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.4}
+{"id": "hi-dgt-0048", "text": "मेरा पिन कोड सात तीन एक सात सात आठ है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "hi-dte-0039", "text": "पेमेंट की आखिरी तारीख तेरह फरवरी है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dte-0040", "text": "पेमेंट की आखिरी तारीख बारह सितंबर है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-yes-0024", "text": "नहीं, यह गलत है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "bn-dgt-0001", "text": "আমার ওটিপি চার শূন্য সাত দুই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-dgt-0002", "text": "আমার পিন কোড এক পাঁচ চার সাত চার দুই", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dgt-0003", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো ছয় চার নয় চার এক পাঁচ", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 5.44}
+{"id": "bn-dte-0001", "text": "আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-amt-0001", "text": "আমার ষোলো হাজার টাকার লোন দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-amt-0002", "text": "আমার অ্যাকাউন্ট থেকে উনিশশো টাকা কেটে গেছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-dgt-0004", "text": "আমার অ্যাকাউন্ট নম্বর হলো তিন সাত তিন পাঁচ পাঁচ ছয়", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.56}
+{"id": "bn-dgt-0005", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো দুই দুই নয় শূন্য শূন্য চার", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 5.12}
+{"id": "bn-dte-0002", "text": "আমার পয়লা ফেব্রুয়ারি তে অ্যাপয়েন্টমেন্ট চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dgt-0006", "text": "আমার ওটিপি পাঁচ সাত এক এক", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-amt-0003", "text": "আমার অ্যাকাউন্টে ষোলোশো টাকা জমা করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dgt-0007", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো এক আট তিন আট শূন্য এক", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "bn-dgt-0008", "text": "আমার পিন কোড আট তিন সাত পাঁচ পাঁচ পাঁচ", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.96}
+{"id": "bn-dgt-0009", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো সাত ছয় ছয় শূন্য আট পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 6.56}
+{"id": "bn-dte-0003", "text": "আমার পরের কিস্তি নয়ই মে তে আছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-amt-0004", "text": "আমার অ্যামাউন্ট হলো ষোলো হাজার পাঁচশো টাকা, প্লিজ চেক করুন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.64}
+{"id": "bn-dgt-0010", "text": "আমার ওটিপি চার সাত নয় এক", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-dgt-0011", "text": "আমার পিন কোড পাঁচ পাঁচ সাত ছয় পাঁচ দুই", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-yes-0001", "text": "হ্যাঁ, অবশ্যই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-amt-0005", "text": "বিদ্যুতের বিল পনেরো হাজার পাঁচশো টাকা এসেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "bn-yes-0002", "text": "হ্যাঁ, এগিয়ে যান", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-dte-0004", "text": "আমার পরের কিস্তি তেসরা নভেম্বর এ আছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dgt-0012", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো শূন্য সাত পাঁচ চার সাত তিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "bn-amt-0006", "text": "এই মাসের কিস্তি এক লাখ টাকা", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-amt-0007", "text": "আমাকে সতেরো হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-dgt-0013", "text": "আমার পিন কোড সাত সাত এক আট আট তিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.8}
+{"id": "bn-yes-0003", "text": "না, এটা ভুল", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-dte-0005", "text": "আমার ছয়ই জানুয়ারি অ্যাপয়েন্টমেন্ট চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-amt-0008", "text": "আমাকে চোদ্দ হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-yes-0004", "text": "ঠিক আছে, করে দিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-dte-0006", "text": "আমার পরের কিস্তি দোসরা সেপ্টেম্বর", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-amt-0009", "text": "মানে... পনেরো হাজার টাকা জমা করতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-amt-0010", "text": "আমাকে পনেরো হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dgt-0014", "text": "আমার পিন কোড চার দুই দুই চার আট পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "bn-amt-0011", "text": "দয়া করে উনিশশো টাকা পেমেন্ট করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-amt-0012", "text": "বিদ্যুতের বিল তেরোশো টাকা এসেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-amt-0013", "text": "দয়া করে ষোলো হাজার পাঁচশো টাকা পেমেন্ট করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "bn-dte-0007", "text": "আমার আটই ডিসেম্বর অ্যাপয়েন্টমেন্ট চাই", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-yes-0005", "text": "হ্যাঁ, এটা ঠিক আছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-dte-0008", "text": "আমার পরের কিস্তি তেসরা মার্চ", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "bn-dte-0009", "text": "আমার ছয়ই নভেম্বর অ্যাপয়েন্টমেন্ট চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-dgt-0015", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো তিন দুই পাঁচ ছয় আট আট", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "bn-dte-0010", "text": "আমার পরের কিস্তি নয়ই জুলাই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-yes-0006", "text": "হ্যাঁ, এগিয়ে যান", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-dgt-0016", "text": "আমার ওটিপি আট চার নয় পাঁচ", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-dte-0011", "text": "আমার পরের কিস্তি পাঁচই এপ্রিল", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-yes-0007", "text": "না, এটা ভুল", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.2}
+{"id": "bn-dte-0012", "text": "পেমেন্টের শেষ তারিখ উনিশে জুন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-dte-0013", "text": "আমার বেতন চোদ্দই জানুয়ারি আসবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-amt-0014", "text": "আমাকে ত্রিশ হাজার পাঁচশো... না না, তেরো হাজার পাঁচশো টাকা পাঠাতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.12}
+{"id": "bn-amt-0015", "text": "দয়া করে তেরো হাজার পাঁচশো টাকা পেমেন্ট করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-amt-0016", "text": "বিদ্যুতের বিল আঠারোশো টাকা এসেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-amt-0017", "text": "আমার অ্যাকাউন্টে পঞ্চাশ হাজার টাকা জমা করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dte-0014", "text": "আমার বেতন এগারোই মে আসবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-amt-0018", "text": "আমি আমার ভাইকে সতেরো হাজার টাকা পাঠাতে চাই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "bn-dte-0015", "text": "আমার বেতন আঠারোই সেপ্টেম্বর আসবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "bn-dgt-0017", "text": "আমার অ্যাকাউন্ট নম্বর এক চার পাঁচ শূন্য তিন সাত", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dgt-0018", "text": "আমার অ্যাকাউন্ট নম্বর পাঁচ নয় সাত চার সাত পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "bn-dte-0016", "text": "আমার পরের কিস্তি পাঁচই আগস্ট এ দিতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-amt-0019", "text": "আমার অ্যাকাউন্ট থেকে পনেরোশো টাকা কেটে গেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-amt-0020", "text": "আমি আমার ভাইকে উনিশ হাজার টাকা পাঠাতে চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dgt-0019", "text": "আমার পিন কোড সাত সাত পাঁচ শূন্য শূন্য তিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.76}
+{"id": "bn-amt-0021", "text": "দয়া করে সতেরোশো টাকা পেমেন্ট করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "bn-yes-0008", "text": "ঠিক আছে, করে দিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-dte-0017", "text": "আমার বেতন আঠারোই ডিসেম্বর আসবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-amt-0022", "text": "এই মাসের কিস্তি তেরো হাজার টাকা", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-dte-0018", "text": "আমার বেতন ষোলোই আগস্ট আসবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dte-0019", "text": "পেমেন্টের শেষ তারিখ পনেরোই এপ্রিল আছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-amt-0023", "text": "তেরো হাজার, না, ত্রিশ হাজার টাকা জমা করতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "bn-dgt-0020", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো শূন্য চার ছয় শূন্য দুই আট", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "bn-amt-0024", "text": "আঠারো হাজার, না, আশি হাজার টাকা জমা করতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dte-0020", "text": "আমার আটই মার্চ অ্যাপয়েন্টমেন্ট চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "bn-yes-0009", "text": "না, দরকার নেই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "bn-dgt-0021", "text": "আমার অ্যাকাউন্ট নম্বর তিন ছয় পাঁচ পাঁচ শূন্য ছয়", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "bn-amt-0025", "text": "বিদ্যুতের বিল ষোলোশো টাকা এসেছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "bn-amt-0026", "text": "আমাকে উনিশ হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dte-0021", "text": "আমার চৌঠা এপ্রিল অ্যাপয়েন্টমেন্ট চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-yes-0010", "text": "হ্যাঁ, অবশ্যই", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "bn-amt-0027", "text": "আমার অ্যামাউন্ট চোদ্দ হাজার টাকা, প্লিজ চেক করুন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "bn-dgt-0022", "text": "আমার ওটিপি নয় ছয় তিন দুই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-amt-0028", "text": "আমাকে আশি হাজার পাঁচশো... না না, আঠারো হাজার পাঁচশো টাকা পাঠাতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.56}
+{"id": "bn-dgt-0023", "text": "আমার ওটিপি নয় আট দুই এক", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-amt-0029", "text": "আমার অ্যাকাউন্টে আঠারোশো টাকা জমা করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-dgt-0024", "text": "আমার পিন কোড পাঁচ পাঁচ দুই এক আট দুই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-dte-0022", "text": "আমার বেতন ত্রিশে মার্চ আসবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dte-0023", "text": "আমার পরের কিস্তি সাতই এপ্রিল", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-amt-0030", "text": "আমার আঠারো হাজার টাকার লোন দরকার", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "bn-amt-0031", "text": "আমি আমার ভাইকে পনেরো হাজার টাকা পাঠাতে চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-amt-0032", "text": "আমার এক লাখ টাকার লোন দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-amt-0033", "text": "আমার অ্যাকাউন্ট থেকে চোদ্দশো টাকা কেটে গেছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-amt-0034", "text": "বিদ্যুতের বিল পাঁচ লাখ টাকা এসেছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-amt-0035", "text": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-amt-0036", "text": "আমি আমার ভাইকে চোদ্দ হাজার টাকা পাঠাতে চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-dgt-0025", "text": "আমার অ্যাকাউন্ট নম্বর চার আট আট ছয় এক নয়", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-dte-0024", "text": "পেমেন্টের শেষ তারিখ তেরোই জুলাই আছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-amt-0037", "text": "বিদ্যুতের বিল চোদ্দ হাজার পাঁচশো টাকা এসেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-yes-0011", "text": "না, বাতিল করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-amt-0038", "text": "আমার ষোলো হাজার পাঁচশো টাকার লোন দরকার", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "bn-amt-0039", "text": "আমাকে ত্রিশ হাজার... না না, তেরো হাজার টাকা পাঠাতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 5.12}
+{"id": "bn-amt-0040", "text": "প্লিজ আমার অ্যাকাউন্টে আঠারো হাজার পাঁচশো টাকা ট্রান্সফার করে দিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.4}
+{"id": "bn-dte-0025", "text": "আমার বেতন এগারোই জুলাই আসবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-dte-0026", "text": "পেমেন্টের শেষ তারিখ পনেরোই জানুয়ারি", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-dgt-0026", "text": "আমার ওটিপি দুই শূন্য চার আট", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-amt-0041", "text": "আমার অ্যাকাউন্ট থেকে ত্রিশ হাজার টাকা কেটে গেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "bn-dte-0027", "text": "পেমেন্টের শেষ তারিখ তেরোই ডিসেম্বর", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-amt-0042", "text": "এই মাসের কিস্তি পঞ্চাশ হাজার টাকা", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dte-0028", "text": "পেমেন্টের শেষ তারিখ বারোই ডিসেম্বর", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-amt-0043", "text": "আমার অ্যাকাউন্ট থেকে আশি হাজার টাকা কেটে গেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-amt-0044", "text": "আমি আমার ভাইকে চোদ্দ হাজার পাঁচশো টাকা পাঠাতে চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "bn-yes-0012", "text": "হ্যাঁ, এটা ঠিক আছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "bn-dgt-0027", "text": "আমার পিন কোড আট এক সাত ছয় দুই পাঁচ", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 5.28}
+{"id": "bn-amt-0045", "text": "আমি আমার ভাইকে পনেরো হাজার পাঁচশো টাকা পাঠাতে চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "bn-dte-0029", "text": "আমার চৌঠা সেপ্টেম্বর অ্যাপয়েন্টমেন্ট চাই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-yes-0013", "text": "না, এটা ভুল", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "bn-amt-0046", "text": "আমি আমার ভাইকে সতেরো হাজার পাঁচশো টাকা পাঠাতে চাই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-yes-0014", "text": "না, দরকার নেই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.28}
+{"id": "bn-yes-0015", "text": "হ্যাঁ, এগিয়ে যান", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.2}
+{"id": "bn-amt-0047", "text": "আমার অ্যাকাউন্টে পাঁচ লাখ টাকা জমা করে দিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dgt-0028", "text": "আমার অ্যাকাউন্ট নম্বর দুই নয় নয় তিন দুই এক", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-amt-0048", "text": "বিদ্যুতের বিল উনিশ হাজার পাঁচশো টাকা এসেছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-yes-0016", "text": "না, আমি এটা চাই না", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-yes-0017", "text": "না, দরকার নেই", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-dgt-0029", "text": "আমার অ্যাকাউন্ট নম্বর পাঁচ সাত নয় পাঁচ এক এক", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 5.28}
+{"id": "bn-dgt-0030", "text": "আমার অ্যাকাউন্ট নম্বর দুই চার এক নয় ছয় আট", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.4}
+{"id": "bn-amt-0049", "text": "আমার অ্যাকাউন্ট থেকে সতেরোশো টাকা কেটে গেছে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-amt-0050", "text": "আমার অ্যাকাউন্ট থেকে ষাট হাজার টাকা কেটে গেছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-amt-0051", "text": "উম... আমাকে ষোলো হাজার পাঁচশো টাকা পাঠাতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-dgt-0031", "text": "আমার ওটিপি তিন শূন্য সাত তিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "bn-amt-0052", "text": "আমার অ্যাকাউন্টে সত্তর হাজার টাকা জমা করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-amt-0053", "text": "দয়া করে চোদ্দশো টাকা পেমেন্ট করে দিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-yes-0018", "text": "হ্যাঁ, এটা ঠিক আছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "bn-amt-0054", "text": "আমার অ্যাকাউন্টে চল্লিশ হাজার টাকা জমা করে দিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-amt-0055", "text": "প্লিজ আমার অ্যাকাউন্টে ষোলো হাজার টাকা ট্রান্সফার করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "bn-amt-0056", "text": "উম …আচ্ছা আমাকে উনিশ হাজার পাঁচশো টাকা পাঠাতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.32}
+{"id": "bn-amt-0057", "text": "আমার অ্যাকাউন্টে নব্বই হাজার টাকা জমা করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-dte-0030", "text": "পেমেন্টের শেষ তারিখ সতেরোই অক্টোবর", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dte-0031", "text": "আমার পরের কিস্তি সাতই জুন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-dgt-0032", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো সাত নয় দুই ছয় চার পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "bn-dgt-0033", "text": "আমার ওটিপি দুই নয় আট দুই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-dgt-0034", "text": "আমার অ্যাকাউন্ট নম্বর পাঁচ ছয় আট নয় আট তিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-yes-0019", "text": "ঠিক আছে, করে দিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-amt-0058", "text": "পঞ্চাশ হাজার, না, পনেরো হাজার টাকা জমা করতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "bn-dgt-0035", "text": "আমার ওটিপি এক সাত চার চার", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dte-0032", "text": "আমার বেতন চোদ্দই মার্চ আসবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "bn-amt-0059", "text": "এই মাসের কিস্তি ষোলো হাজার টাকা", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dgt-0036", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো চার দুই পাঁচ নয় নয় ছয়", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.04}
+{"id": "bn-dgt-0037", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো তিন ছয় আট আট দুই আট", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 7.44}
+{"id": "bn-dgt-0038", "text": "আমার ওটিপি এক চার চার নয়", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-amt-0060", "text": "এই মাসের কিস্তি নব্বই হাজার টাকা", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "bn-yes-0020", "text": "না, আমি এটা চাই না", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-amt-0061", "text": "আমাকে ত্রিশ হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-amt-0062", "text": "আমি আমার ভাইকে উনিশ হাজার পাঁচশো টাকা পাঠাতে চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-amt-0063", "text": "আমার তেরো হাজার টাকার লোন দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-dgt-0039", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট শূন্য চার তিন আট পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.56}
+{"id": "bn-yes-0021", "text": "না, আমি এটা চাই না", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-amt-0064", "text": "মানে... পাঁচ লাখ টাকা জমা করতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-dgt-0040", "text": "আমার পিন কোড তিন চার সাত দুই আট পাঁচ", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "bn-dte-0033", "text": "আমার বেতন ষোলোই ফেব্রুয়ারি আসবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dgt-0041", "text": "আমার অ্যাকাউন্ট নম্বর দুই সাত দুই দুই শূন্য দুই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "bn-amt-0065", "text": "দয়া করে পনেরোশো টাকা পেমেন্ট করে দিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dgt-0042", "text": "আমার পিন কোড দুই পাঁচ তিন সাত তিন নয়", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-dgt-0043", "text": "আমার পিন কোড ছয় পাঁচ এক সাত আট আট", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.04}
+{"id": "bn-amt-0066", "text": "প্লিজ আমার অ্যাকাউন্টে পনেরো হাজার পাঁচশো টাকা ট্রান্সফার করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-amt-0067", "text": "উম... আমাকে এক লাখ পঞ্চাশ হাজার টাকা পাঠাতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "bn-dte-0034", "text": "আমার পরের কিস্তি দোসরা জুন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-amt-0068", "text": "আমার অ্যাকাউন্টে তেরোশো টাকা জমা করে দিন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-dte-0035", "text": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-amt-0069", "text": "আমার তেরো হাজার পাঁচশো টাকার লোন দরকার", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dgt-0044", "text": "আমার পিন কোড পাঁচ চার আট ছয় চার তিন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "bn-amt-0070", "text": "এই মাসের কিস্তি সত্তর হাজার টাকা", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-dgt-0045", "text": "আমার অ্যাকাউন্ট নম্বর নয় শূন্য ছয় এক আট আট", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.8}
+{"id": "bn-dte-0036", "text": "আমার পয়লা এপ্রিল অ্যাপয়েন্টমেন্ট চাই", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-amt-0071", "text": "আমাকে আশি হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-amt-0072", "text": "আমাকে ষাট হাজার টাকা ট্রান্সফার করতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-yes-0022", "text": "না, বাতিল করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.68}
+{"id": "bn-amt-0073", "text": "এই মাসের কিস্তি চল্লিশ হাজার টাকা", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-yes-0023", "text": "হ্যাঁ, অবশ্যই", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "bn-dte-0037", "text": "পেমেন্টের শেষ তারিখ উনিশে ডিসেম্বর", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-yes-0024", "text": "না, বাতিল করে দিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-dgt-0046", "text": "আমার অ্যাকাউন্ট নম্বর আট চার তিন পাঁচ দুই আট", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.0}
+{"id": "bn-amt-0074", "text": "এই মাসের কিস্তি আঠারো হাজার টাকা", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-amt-0075", "text": "আমার অ্যাকাউন্ট থেকে এক লাখ পঞ্চাশ হাজার টাকা কেটে গেছে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.16}
+{"id": "bn-amt-0076", "text": "বিদ্যুতের বিল সতেরো হাজার পাঁচশো টাকা এসেছে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "bn-amt-0077", "text": "দয়া করে আঠারো হাজার পাঁচশো টাকা পেমেন্ট করে দিন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-amt-0078", "text": "আমার আঠারো হাজার পাঁচশো টাকার লোন দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dgt-0047", "text": "আমার ওটিপি দুই ছয় নয় সাত", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-dte-0038", "text": "পেমেন্টের শেষ তারিখ সতেরোই জুন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-dte-0039", "text": "পেমেন্টের শেষ তারিখ বারোই এপ্রিল", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-dgt-0048", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-dte-0040", "text": "আমার বেতন ত্রিশে আগস্ট আসবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.76}

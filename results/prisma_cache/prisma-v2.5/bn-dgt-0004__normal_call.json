@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0004__normal_call",
+ "transcript": "আমার অ্যাকাউন্ট নাম্বার হল তিন সাত তিন পাঁচ পাঁচ ছ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.21443414688110352,
+ "end_to_end_latency": 0.21575331687927246,
+ "_meta": {
+  "clip_id": "bn-dgt-0004",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 4.56,
+  "text": "আমার অ্যাকাউন্ট নম্বর হলো তিন সাত তিন পাঁচ পাঁচ ছয়",
+  "model": "prisma-v2.5"
+ }
+}

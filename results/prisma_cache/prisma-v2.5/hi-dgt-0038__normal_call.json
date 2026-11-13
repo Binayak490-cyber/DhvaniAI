@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0038__normal_call",
+ "transcript": "मेरे कस्टमर आई डी के आखिरी अंक छह नौ आठ सात एक छह हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.059159040451049805,
+ "end_to_end_latency": 0.06030416488647461,
+ "_meta": {
+  "clip_id": "hi-dgt-0038",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 4.64,
+  "text": "मेरे कस्टमर आईडी के आखिरी अंक छह नौ आठ सात एक छह हैं",
+  "model": "prisma-v2.5"
+ }
+}

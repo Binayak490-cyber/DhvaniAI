@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0001__noisy_street",
+ "transcript": "হ্যাঁ অবশ্যই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11448144912719727,
+ "end_to_end_latency": 0.11552643775939941,
+ "_meta": {
+  "clip_id": "bn-yes-0001",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 1.84,
+  "text": "হ্যাঁ, অবশ্যই",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0025__compressed_mobile",
+ "transcript": "मुझे पंद्रह हज़ार रुपये ट्रांसफ़र करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10627961158752441,
+ "end_to_end_latency": 0.10733413696289062,
+ "_meta": {
+  "clip_id": "hi-amt-0025",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

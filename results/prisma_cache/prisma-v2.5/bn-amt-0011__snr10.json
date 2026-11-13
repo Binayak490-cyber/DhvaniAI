@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0011__snr10",
+ "transcript": "দয়া করে উনিশশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12941241264343262,
+ "end_to_end_latency": 0.13048434257507324,
+ "_meta": {
+  "clip_id": "bn-amt-0011",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "দয়া করে উনিশশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

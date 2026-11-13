@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0028__noisy_street",
+ "transcript": "পেমেন্টের শেষ তারিখ বারোই ডিসেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11572766304016113,
+ "end_to_end_latency": 0.1167757511138916,
+ "_meta": {
+  "clip_id": "bn-dte-0028",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "পেমেন্টের শেষ তারিখ বারোই ডিসেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

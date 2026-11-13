@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0005__noisy_street",
+ "transcript": "বিদ্যুতের বিল পনেরো হাজার পাঁচশো টাকা এসেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1033637523651123,
+ "end_to_end_latency": 0.10440683364868164,
+ "_meta": {
+  "clip_id": "bn-amt-0005",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.2,
+  "text": "বিদ্যুতের বিল পনেরো হাজার পাঁচশো টাকা এসেছে",
+  "model": "prisma-v2.5"
+ }
+}

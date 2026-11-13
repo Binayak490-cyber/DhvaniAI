@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0006__bad_network",
+ "transcript": "আমার ওটিপি পাঁচ সাত এক এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10677552223205566,
+ "end_to_end_latency": 0.10785198211669922,
+ "_meta": {
+  "clip_id": "bn-dgt-0006",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার ওটিপি পাঁচ সাত এক এক",
+  "model": "prisma-v2.5"
+ }
+}

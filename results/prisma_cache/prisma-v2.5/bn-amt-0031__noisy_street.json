@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0031__noisy_street",
+ "transcript": "আমি আমার ভাইকে পনেরো হাজার টাকা পাঠাতে চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10718655586242676,
+ "end_to_end_latency": 0.10825371742248535,
+ "_meta": {
+  "clip_id": "bn-amt-0031",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমি আমার ভাইকে পনেরো হাজার টাকা পাঠাতে চাই",
+  "model": "prisma-v2.5"
+ }
+}

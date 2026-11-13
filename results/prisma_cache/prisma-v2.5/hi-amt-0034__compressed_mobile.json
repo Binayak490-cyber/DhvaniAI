@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0034__compressed_mobile",
+ "transcript": "मुझे अपने भाई को सत्रह हज़ार रुपये भेजने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16288447380065918,
+ "end_to_end_latency": 0.16411185264587402,
+ "_meta": {
+  "clip_id": "hi-amt-0034",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मुझे अपने भाई को सत्रह हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

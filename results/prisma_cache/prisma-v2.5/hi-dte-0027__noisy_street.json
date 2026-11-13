@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0027__noisy_street",
+ "transcript": "मेरी सैलरी ग्यारह फरवरी को आएगी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13388466835021973,
+ "end_to_end_latency": 0.13508248329162598,
+ "_meta": {
+  "clip_id": "hi-dte-0027",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मेरी सैलरी ग्यारह फरवरी को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

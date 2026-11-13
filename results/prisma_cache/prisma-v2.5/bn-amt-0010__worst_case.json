@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0010__worst_case",
+ "transcript": "পনেরো হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17032504081726074,
+ "end_to_end_latency": 0.17139649391174316,
+ "_meta": {
+  "clip_id": "bn-amt-0010",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমাকে পনেরো হাজার টাকা ট্রান্সফার করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

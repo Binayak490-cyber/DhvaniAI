@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0003__bad_network",
+ "transcript": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো ছয় চার নয় চার এক পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1095426082611084,
+ "end_to_end_latency": 0.11067914962768555,
+ "_meta": {
+  "clip_id": "bn-dgt-0003",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 5.44,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো ছয় চার নয় চার এক পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0008__noisy_street",
+ "transcript": "আমার পরের কিস্তি তেসরা মার্চ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15734386444091797,
+ "end_to_end_latency": 0.1584000587463379,
+ "_meta": {
+  "clip_id": "bn-dte-0008",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "আমার পরের কিস্তি তেসরা মার্চ",
+  "model": "prisma-v2.5"
+ }
+}

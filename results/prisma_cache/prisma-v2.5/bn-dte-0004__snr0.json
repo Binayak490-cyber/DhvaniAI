@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0004__snr0",
+ "transcript": "আমার পরের দিন একরা নভেম্বরে আসুন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10202312469482422,
+ "end_to_end_latency": 0.10336542129516602,
+ "_meta": {
+  "clip_id": "bn-dte-0004",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার পরের কিস্তি তেসরা নভেম্বর এ আছে",
+  "model": "prisma-v2.5"
+ }
+}

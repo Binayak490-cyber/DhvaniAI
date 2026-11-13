@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0007__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11513233184814453,
+ "end_to_end_latency": 0.11619949340820312,
+ "_meta": {
+  "clip_id": "hi-amt-0007",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.72,
+  "text": "मेरे खाते से अस्सी हज़ार रुपये कट गए हैं",
+  "model": "prisma-v2.5"
+ }
+}

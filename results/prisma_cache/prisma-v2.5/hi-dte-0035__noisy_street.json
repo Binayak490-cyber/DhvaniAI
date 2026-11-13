@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0035__noisy_street",
+ "transcript": "मुझे छह मई को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06115841865539551,
+ "end_to_end_latency": 0.06211423873901367,
+ "_meta": {
+  "clip_id": "hi-dte-0035",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मुझे छह मई को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

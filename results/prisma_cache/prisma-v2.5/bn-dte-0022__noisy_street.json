@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0022__noisy_street",
+ "transcript": "আমার বেতন ত্রিশ এ মার্চ আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14340615272521973,
+ "end_to_end_latency": 0.14447402954101562,
+ "_meta": {
+  "clip_id": "bn-dte-0022",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার বেতন ত্রিশে মার্চ আসবে",
+  "model": "prisma-v2.5"
+ }
+}

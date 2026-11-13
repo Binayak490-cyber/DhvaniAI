@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0067__snr20",
+ "transcript": "আমাকে এক লাখ পঞ্চাশ হাজার টাকা পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08352017402648926,
+ "end_to_end_latency": 0.08443760871887207,
+ "_meta": {
+  "clip_id": "bn-amt-0067",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 3.92,
+  "text": "উম... আমাকে এক লাখ পঞ্চাশ হাজার টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

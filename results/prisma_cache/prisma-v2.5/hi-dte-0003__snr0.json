@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0003__snr0",
+ "transcript": "उनसे चार मई को अपॉइंटमेंट मिली",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0851595401763916,
+ "end_to_end_latency": 0.08617186546325684,
+ "_meta": {
+  "clip_id": "hi-dte-0003",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "मुझे चार मई को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0031__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1266167163848877,
+ "end_to_end_latency": 0.12775921821594238,
+ "_meta": {
+  "clip_id": "bn-dte-0031",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার পরের কিস্তি সাতই জুন",
+  "model": "prisma-v2.5"
+ }
+}

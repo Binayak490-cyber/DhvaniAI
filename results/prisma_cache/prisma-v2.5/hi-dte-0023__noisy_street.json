@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0023__noisy_street",
+ "transcript": "मेरी अगली किस्त तीन नवंबर को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11909294128417969,
+ "end_to_end_latency": 0.12015151977539062,
+ "_meta": {
+  "clip_id": "hi-dte-0023",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.56,
+  "text": "मेरी अगली किस्त तीन नवंबर को है",
+  "model": "prisma-v2.5"
+ }
+}

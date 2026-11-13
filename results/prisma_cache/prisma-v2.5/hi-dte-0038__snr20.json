@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0038__snr20",
+ "transcript": "पेमेंट की आखिरी तारीख सत्रह जुलाई है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11222052574157715,
+ "end_to_end_latency": 0.11328792572021484,
+ "_meta": {
+  "clip_id": "hi-dte-0038",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 3.2,
+  "text": "पेमेंट की आखिरी तारीख सत्रह जुलाई है",
+  "model": "prisma-v2.5"
+ }
+}

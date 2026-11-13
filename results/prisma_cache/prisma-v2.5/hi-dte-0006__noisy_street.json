@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0006__noisy_street",
+ "transcript": "मेरी अगली किस्त सात जनवरी को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11437129974365234,
+ "end_to_end_latency": 0.11541557312011719,
+ "_meta": {
+  "clip_id": "hi-dte-0006",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.6,
+  "text": "मेरी अगली किस्त सात जनवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

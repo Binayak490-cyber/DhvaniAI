@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0043__snr20",
+ "transcript": "আমার পিনকোড ছয় পাঁচ এক সাত আট আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0652458667755127,
+ "end_to_end_latency": 0.06633687019348145,
+ "_meta": {
+  "clip_id": "bn-dgt-0043",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 5.04,
+  "text": "আমার পিন কোড ছয় পাঁচ এক সাত আট আট",
+  "model": "prisma-v2.5"
+ }
+}

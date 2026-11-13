@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0013__normal_call",
+ "transcript": "मेरा ओ टी पी दो पाँच आठ नौ है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08035874366760254,
+ "end_to_end_latency": 0.08155941963195801,
+ "_meta": {
+  "clip_id": "hi-dgt-0013",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 3.2,
+  "text": "मेरा ओटीपी दो पांच आठ नौ है",
+  "model": "prisma-v2.5"
+ }
+}

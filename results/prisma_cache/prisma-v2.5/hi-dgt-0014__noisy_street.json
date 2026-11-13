@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0014__noisy_street",
+ "transcript": "मेरा अकाउंट नंबर सात दो नौ चार शून्य पाँच है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11299705505371094,
+ "end_to_end_latency": 0.11432456970214844,
+ "_meta": {
+  "clip_id": "hi-dgt-0014",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "मेरा अकाउंट नंबर सात दो नौ चार शून्य पांच है",
+  "model": "prisma-v2.5"
+ }
+}

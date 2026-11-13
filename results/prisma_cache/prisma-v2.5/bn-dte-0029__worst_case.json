@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0029__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08063387870788574,
+ "end_to_end_latency": 0.08155488967895508,
+ "_meta": {
+  "clip_id": "bn-dte-0029",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার চৌঠা সেপ্টেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

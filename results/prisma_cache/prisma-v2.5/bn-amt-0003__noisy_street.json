@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0003__noisy_street",
+ "transcript": "আমার অ্যাকাউন্টে ষোলোশো টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07138419151306152,
+ "end_to_end_latency": 0.07244205474853516,
+ "_meta": {
+  "clip_id": "bn-amt-0003",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার অ্যাকাউন্টে ষোলোশো টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

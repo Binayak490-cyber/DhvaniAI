@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0037__clean",
+ "transcript": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13629555702209473,
+ "end_to_end_latency": 0.13773274421691895,
+ "_meta": {
+  "clip_id": "hi-dte-0037",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

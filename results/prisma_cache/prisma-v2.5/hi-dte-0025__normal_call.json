@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0025__normal_call",
+ "transcript": "मुझे आठ जनवरी को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1380305290222168,
+ "end_to_end_latency": 0.13906526565551758,
+ "_meta": {
+  "clip_id": "hi-dte-0025",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मुझे आठ जनवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0014__bad_network",
+ "transcript": "पेमेंट की आखरी तारीख उन्नीस मार्च है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08560705184936523,
+ "end_to_end_latency": 0.08661699295043945,
+ "_meta": {
+  "clip_id": "hi-dte-0014",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "पेमेंट की आखिरी तारीख उन्नीस मार्च है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0011__noisy_street",
+ "transcript": "দয়া করে উনিশশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1304793357849121,
+ "end_to_end_latency": 0.13169240951538086,
+ "_meta": {
+  "clip_id": "bn-amt-0011",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "দয়া করে উনিশশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

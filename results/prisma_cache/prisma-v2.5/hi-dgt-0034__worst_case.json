@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0034__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11792349815368652,
+ "end_to_end_latency": 0.11916661262512207,
+ "_meta": {
+  "clip_id": "hi-dgt-0034",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 3.6,
+  "text": "मेरा अकाउंट नंबर चार आठ छह चार आठ आठ है",
+  "model": "prisma-v2.5"
+ }
+}

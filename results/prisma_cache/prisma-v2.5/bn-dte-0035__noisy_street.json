@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0035__noisy_street",
+ "transcript": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14295077323913574,
+ "end_to_end_latency": 0.14415693283081055,
+ "_meta": {
+  "clip_id": "bn-dte-0035",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

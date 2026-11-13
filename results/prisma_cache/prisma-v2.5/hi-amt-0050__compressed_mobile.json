@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0050__compressed_mobile",
+ "transcript": "मेरे खाते से पंद्रह सौ रुपये कट गए हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10765361785888672,
+ "end_to_end_latency": 0.10870695114135742,
+ "_meta": {
+  "clip_id": "hi-amt-0050",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मेरे खाते से पंद्रह सौ रुपये कट गए हैं",
+  "model": "prisma-v2.5"
+ }
+}

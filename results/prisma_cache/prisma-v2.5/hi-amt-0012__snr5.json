@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0012__snr5",
+ "transcript": "मुझे नब्बे हज़ार रुपए भेजने हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.055414438247680664,
+ "end_to_end_latency": 0.05638456344604492,
+ "_meta": {
+  "clip_id": "hi-amt-0012",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 2.72,
+  "text": "उम्म... मुझे नब्बे हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

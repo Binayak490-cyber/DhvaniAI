@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DHVANI — Line Stress Test</title>
+<style>
+  :root {
+    --bg: #f6f5f1; --card: #ffffff; --ink: #1c1b19; --muted: #6b6860; --line: #e4e1d8;
+    --ok: #1f7a4d; --ok-bg: #e5f3ea; --bad: #b3261e; --bad-bg: #fbe9e7;
+    --ask: #9a5b00; --ask-bg: #fff3d6; --accent: #3b4cca; --bar: #d9d5ca;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #151513; --card: #1e1e1b; --ink: #ecebe6; --muted: #a3a097; --line: #34332e;
+      --ok: #6fd39c; --ok-bg: #173325; --bad: #ff8a80; --bad-bg: #3a1916;
+      --ask: #ffc65c; --ask-bg: #3a2d10; --accent: #9aa6ff; --bar: #3a3933; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", "Noto Sans Devanagari", "Noto Sans Bengali", "Kohinoor Devanagari", "Kohinoor Bangla", sans-serif; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 32px 16px 64px; }
+  header h1 { font-size: 15px; letter-spacing: .18em; margin: 0 0 8px; color: var(--muted); font-weight: 600; }
+  header p.hook { font-size: clamp(24px, 4vw, 36px); line-height: 1.2; margin: 0 0 10px; font-weight: 700; }
+  header p.sub { color: var(--muted); margin: 0; max-width: 720px; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 20px; margin-top: 20px; }
+  h2 { font-size: 18px; margin: 0 0 14px; }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+  .chip { border: 1px solid var(--line); background: transparent; color: var(--ink); border-radius: 999px;
+    padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
+  .chip[aria-pressed="true"] { background: var(--ink); color: var(--card); border-color: var(--ink); }
+  .label { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 16px 0 4px; }
+  .said { font-size: 20px; }
+  .amount { font-variant-numeric: tabular-nums; font-weight: 700; }
+  .slider { width: 100%; margin: 6px 0 2px; accent-color: var(--accent); }
+  .ticks { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted); }
+  .cond { font-size: 20px; font-weight: 700; }
+  .meters { display: flex; gap: 16px; font-size: 13px; color: var(--muted); flex-wrap: wrap; }
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 8px; }
+  @media (max-width: 720px) { .grid2 { grid-template-columns: 1fr; } }
+  .panel { border-radius: 12px; padding: 16px; border: 1px solid var(--line); }
+  .heard { font-size: 19px; min-height: 2.5em; }
+  .badge { display: inline-block; border-radius: 8px; padding: 2px 10px; font-weight: 700; font-size: 15px; }
+  .badge.ok { background: var(--ok-bg); color: var(--ok); }
+  .badge.bad { background: var(--bad-bg); color: var(--bad); }
+  .gate.go { background: var(--ok-bg); border-color: transparent; }
+  .gate.ask { background: var(--ask-bg); border-color: transparent; }
+  .gate .verdict { font-size: 22px; font-weight: 800; }
+  .gate.go .verdict { color: var(--ok); }
+  .gate.ask .verdict { color: var(--ask); }
+  .reasons span { display: inline-block; font-size: 12px; border: 1px solid currentColor; border-radius: 999px; padding: 1px 8px; margin: 4px 4px 0 0; }
+  button.play { font: inherit; font-size: 14px; border: 0; border-radius: 8px; padding: 8px 14px; cursor: pointer;
+    background: var(--ink); color: var(--card); }
+  button.play:disabled { opacity: .4; cursor: default; }
+  .outcome { margin-top: 10px; font-size: 14px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: middle; }
+  th { font-size: 12px; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: .05em; }
+  td.num { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .barcell { width: 40%; }
+  .bar { height: 10px; background: var(--bar); border-radius: 5px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--bad); }
+  .callout { font-size: 15px; margin: 4px 0 12px; }
+  .big3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  @media (max-width: 720px) { .big3 { grid-template-columns: 1fr; } }
+  .stat { border: 1px solid var(--line); border-radius: 12px; padding: 14px; }
+  .stat .n { font-size: 28px; font-weight: 800; font-variant-numeric: tabular-nums; }
+  .stat .k { color: var(--muted); font-size: 13px; }
+  .stat.hl { border-color: var(--accent); }
+  footer { color: var(--muted); font-size: 13px; margin-top: 28px; }
+  .scroll { overflow-x: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>DHVANI · PRISMA LINE STRESS TEST</h1>
+    <p class="hook">On a bad phone line, <span id="hookFrom">₹15,000</span> can become <span id="hookTo">₹50,000</span>.</p>
+    <p class="sub">We break synthetic Hindi and Bengali calls on purpose, find where Gnani Prisma stops hearing money amounts correctly, and add a lightweight gate that asks the caller again — only when it matters.</p>
+  </header>
+
+  <section class="card" aria-labelledby="demoTitle">
+    <h2 id="demoTitle">Move the line from clean to broken</h2>
+    <div class="row" id="langs" role="group" aria-label="Language"></div>
+    <div class="row" id="clips" role="group" aria-label="Sentence" style="margin-top:8px"></div>
+
+    <div class="label">Caller said</div>
+    <div class="said"><span id="saidText"></span> → <span class="amount" id="saidAmt"></span></div>
+
+    <div class="label">Phone line</div>
+    <div class="cond" id="condLabel"></div>
+    <input class="slider" id="slider" type="range" min="0" step="1" aria-label="Line quality">
+    <div class="ticks"><span>clean</span><span>broken</span></div>
+    <div class="meters" id="meters"></div>
+    <div class="row" style="margin-top:10px"><button class="play" id="playCall">▶ Play this call</button></div>
+
+    <div class="grid2">
+      <div class="panel">
+        <div class="label" style="margin-top:0">Prisma heard</div>
+        <div class="heard" id="heard"></div>
+        <div id="heardVal"></div>
+      </div>
+      <div class="panel gate" id="gate">
+        <div class="label" style="margin-top:0">DHVANI gate</div>
+        <div class="verdict" id="verdict"></div>
+        <div class="reasons" id="reasons"></div>
+        <div class="row" style="margin-top:10px"><button class="play" id="playRb">▶ Play read-back</button></div>
+        <div class="outcome" id="outcome"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="gateTitle">
+    <h2 id="gateTitle">Does the gate work on speakers it never saw?</h2>
+    <p class="callout" id="gateCallout"></p>
+    <div class="big3" id="big3"></div>
+    <div class="scroll" style="margin-top:14px"><table id="gateTable"></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="rcTitle">
+    <h2 id="rcTitle">Line Quality Report Card</h2>
+    <div class="row" id="rcLangs" role="group" aria-label="Report language"></div>
+    <p class="callout" id="breakPoint" style="margin-top:12px"></p>
+    <div class="scroll"><table id="rcTable"></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="lexTitle">
+    <h2 id="lexTitle">Danger Lexicon — amounts Prisma confused</h2>
+    <div class="scroll"><table id="lexTable"></table></div>
+  </section>
+
+  <footer>
+    Synthetic speech only (Gnani Timbre v3.0, 4 voices; no real callers). Degradations are simulated: G.711, Opus narrowband 8 kbps
+    (stand-in for AMR-NB), babble + traffic noise, Gilbert–Elliott packet loss, clipping. Gate thresholds tuned on two
+    voices, reported on two different voices. Assumes the caller answers the confirmation correctly. All results are cached —
+    this page makes no live API calls.
+  </footer>
+</div>
+
+<script src="data.js"></script>
+<script>
+(() => {
+  const D = window.DHVANI;
+  const LANG = { hi: "Hindi", bn: "Bengali" };
+  const $ = (id) => document.getElementById(id);
+  const rupees = (v) => (v && /^\d+$/.test(v)) ? "₹" + Number(v).toLocaleString("en-IN") : (v || "—");
+  const pct = (x) => (x * 100).toFixed(x < 0.1 && x > 0 ? 1 : 0) + "%";
+  const audio = new Audio();
+  const play = (src) => { if (!src) return; audio.pause(); audio.src = src; audio.play().catch(() => {}); };
+
+  const langs = [...new Set(D.clips.map(c => c.language))].sort((a, b) => (a === "hi" ? -1 : b === "hi" ? 1 : 0));
+  let lang = langs[0], clip = null, step = 0;
+
+  // Headline: a believable real confusion (same order of magnitude, e.g. 5,00,000 -> 1,50,000)
+  (() => {
+    const ordered = [...D.clips].sort((a, b) => langs.indexOf(a.language) - langs.indexOf(b.language));
+    for (const c of ordered) for (const s of c.steps) {
+      const v = +c.value, p = +s.pred;
+      if (!s.correct && s.pred && p >= v / 10 && p <= v * 10) {
+        $("hookFrom").textContent = rupees(c.value); $("hookTo").textContent = rupees(s.pred); return;
+      }
+    }
+  })();
+
+  function chips(el, items, current, onPick) {
+    el.innerHTML = "";
+    items.forEach(([key, text]) => {
+      const b = document.createElement("button");
+      b.className = "chip"; b.textContent = text;
+      b.setAttribute("aria-pressed", key === current);
+      b.onclick = () => onPick(key);
+      el.appendChild(b);
+    });
+  }
+
+  function pickLang(l) {
+    lang = l;
+    chips($("langs"), langs.map(x => [x, LANG[x] || x]), lang, pickLang);
+    const cs = D.clips.filter(c => c.language === lang);
+    pickClip(cs[0].id);
+  }
+
+  function pickClip(id) {
+    clip = D.clips.find(c => c.id === id);
+    const cs = D.clips.filter(c => c.language === lang);
+    chips($("clips"), cs.map(c => [c.id, rupees(c.value)]), id, pickClip);
+    $("saidText").textContent = clip.text;
+    $("saidAmt").textContent = rupees(clip.value);
+    $("slider").max = clip.steps.length - 1;
+    step = 0; $("slider").value = 0;
+    render();
+  }
+
+  function render() {
+    const s = clip.steps[step];
+    $("condLabel").textContent = s.label;
+    $("meters").innerHTML = `<span>Estimated SNR: <b>${s.snr.toFixed(0)} dB</b></span><span>Silent gaps: <b>${(s.loss * 100).toFixed(0)}%</b></span>`;
+    $("heard").textContent = s.transcript || "(nothing — empty transcript)";
+    $("heardVal").innerHTML = s.correct
+      ? `<span class="badge ok">${rupees(s.pred)} ✓ correct</span>`
+      : `<span class="badge bad">${s.pred ? rupees(s.pred) : "no amount"} ✗ wrong</span>`;
+    const g = $("gate");
+    g.className = "panel gate " + (s.gate ? "ask" : "go");
+    $("verdict").textContent = s.gate
+      ? (s.pred ? `Ask: “Did you say ${rupees(s.pred)}?”` : "Ask: “Could you repeat the amount?”")
+      : `Proceed with ${rupees(s.pred)}`;
+    $("reasons").innerHTML = s.reasons.map(r => `<span>${r}</span>`).join("");
+    $("playRb").disabled = !s.readback;
+    $("playRb").style.display = s.gate ? "" : "none";
+    let out;
+    if (s.correct && !s.gate) out = "✓ Correct amount, no extra question.";
+    else if (s.correct && s.gate) out = "Correct amount — the gate asked anyway (one extra question).";
+    else if (!s.correct && s.gate) out = `✓ Wrong amount caught before any money moved. Without the gate the agent would act on ${s.pred ? rupees(s.pred) : "nothing"}.`;
+    else out = `✗ Missed: the agent would act on ${rupees(s.pred)}.`;
+    $("outcome").textContent = out;
+  }
+
+  $("slider").addEventListener("input", (e) => { step = +e.target.value; render(); });
+  $("playCall").onclick = () => play(clip.steps[step].audio);
+  $("playRb").onclick = () => play(clip.steps[step].readback);
+
+  // ---- gate comparison (held-out test split)
+  const T = D.gate.test;
+  $("gateCallout").textContent =
+    `Held-out test: ${T.n} calls by two voices the gate never saw while being tuned. ` +
+    `Prisma got the value wrong on ${T.errors} of them.`;
+  $("big3").innerHTML = `
+    <div class="stat hl"><div class="n">${T.caught}/${T.errors}</div><div class="k">wrong values caught (${pct(T.recall)})</div></div>
+    <div class="stat"><div class="n">${pct(T.reask_rate)}</div><div class="k">of calls get one extra question</div></div>
+    <div class="stat"><div class="n">${pct(T.clean_reask)}</div><div class="k">extra questions on clean lines</div></div>`;
+  const gRows = [
+    ["No gate (act on first transcript)", T.errors, T.errors / T.n, 0, 0],
+    ["Always confirm", 0, 0, 1, 1],
+    ["DHVANI gate", T.acted_on, T.acted_on_rate, T.reask_rate, T.clean_reask],
+  ];
+  $("gateTable").innerHTML = `<tr><th>Strategy</th><th>Wrong values acted on</th><th>Re-ask rate</th><th>Re-ask on clean calls</th></tr>` +
+    gRows.map(r => `<tr${r[0].startsWith("DHVANI") ? ' style="font-weight:700"' : ""}><td>${r[0]}</td><td class="num">${r[1]} (${pct(r[2])})</td><td class="num">${pct(r[3])}</td><td class="num">${pct(r[4])}</td></tr>`).join("");
+
+  // ---- report card
+  const order = D.slider.map(s => s.key);
+  const label = Object.fromEntries(D.slider.map(s => [s.key, s.label]));
+  const rcLangs = [...new Set(D.summary.map(s => s.language))];
+  function pickRc(l) {
+    chips($("rcLangs"), rcLangs.map(x => [x, LANG[x] || x]), l, pickRc);
+    const rows = D.summary.filter(s => s.language === l).sort((a, b) => order.indexOf(a.condition) - order.indexOf(b.condition));
+    const clean = +rows.find(r => r.condition === "clean").eer;
+    const sweep = ["snr20", "snr10", "snr5", "snr0"].map(k => rows.find(r => r.condition === k)).filter(Boolean);
+    const brk = sweep.find(r => +r.eer > Math.max(2 * clean, 0.05));
+    const prev = brk ? sweep[sweep.indexOf(brk) - 1] : null;
+    $("breakPoint").innerHTML = brk
+      ? `<b>Breaking point (${LANG[l]}):</b> amount errors stay at ${pct(clean)} on a clean line and jump to <b>${pct(+brk.eer)}</b> once street noise reaches ${label[brk.condition].match(/\((.*)\)/)[1]}` +
+        (prev ? ` (still ${pct(+prev.eer)} at ${label[prev.condition].match(/\((.*)\)/)[1]})` : "") + "."
+      : `<b>${LANG[l]}:</b> no breaking point inside the noise sweep.`;
+    const max = Math.max(...rows.map(r => +r.eer), 0.01);
+    $("rcTable").innerHTML = `<tr><th>Line condition</th><th>Wrong value</th><th class="barcell"></th><th>95% CI</th><th>WER</th><th>n</th></tr>` +
+      rows.map(r => `<tr><td>${label[r.condition] || r.condition}</td><td class="num"><b>${pct(+r.eer)}</b></td>
+        <td class="barcell"><div class="bar"><i style="width:${(+r.eer / max) * 100}%"></i></div></td>
+        <td class="num">${pct(+r.eer_ci_low)}–${pct(+r.eer_ci_high)}</td><td class="num">${pct(+r.wer)}</td><td class="num">${r.n}</td></tr>`).join("");
+  }
+
+  // ---- lexicon
+  const lex = Object.entries(D.confusions).flatMap(([l, xs]) => xs.map(x => ({ ...x, l })));
+  $("lexTable").innerHTML = `<tr><th>Language</th><th>Condition</th><th>Said</th><th>Heard</th><th>Times</th></tr>` +
+    lex.map(x => `<tr><td>${LANG[x.l] || x.l}</td><td>${label[x.condition] || x.condition}</td><td class="num">${rupees(x.said)}</td><td class="num" style="color:var(--bad)">${rupees(x.heard)}</td><td class="num">${x.count}</td></tr>`).join("");
+
+  pickLang(lang);
+  pickRc(rcLangs[0]);
+})();
+</script>
+</body>
+</html>

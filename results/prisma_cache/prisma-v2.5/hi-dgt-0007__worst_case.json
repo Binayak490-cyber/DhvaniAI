@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0007__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10321474075317383,
+ "end_to_end_latency": 0.10442876815795898,
+ "_meta": {
+  "clip_id": "hi-dgt-0007",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "मेरा अकाउंट नंबर शून्य सात तीन सात शून्य दो है",
+  "model": "prisma-v2.5"
+ }
+}

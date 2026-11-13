@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0019__snr10",
+ "transcript": "আমার পিনকোড সাত সাত পাঁচ শূন্য শূন্য তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1709122657775879,
+ "end_to_end_latency": 0.17214488983154297,
+ "_meta": {
+  "clip_id": "bn-dgt-0019",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 3.76,
+  "text": "আমার পিন কোড সাত সাত পাঁচ শূন্য শূন্য তিন",
+  "model": "prisma-v2.5"
+ }
+}

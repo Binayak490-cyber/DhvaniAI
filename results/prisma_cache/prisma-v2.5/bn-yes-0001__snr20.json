@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0001__snr20",
+ "transcript": "হ্যাঁ অবশ্যই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10711026191711426,
+ "end_to_end_latency": 0.10815715789794922,
+ "_meta": {
+  "clip_id": "bn-yes-0001",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 1.84,
+  "text": "হ্যাঁ, অবশ্যই",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0008__compressed_mobile",
+ "transcript": "আমার পেনকোড আট তিন সাত পাঁচ পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14791345596313477,
+ "end_to_end_latency": 0.14906549453735352,
+ "_meta": {
+  "clip_id": "bn-dgt-0008",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 4.96,
+  "text": "আমার পিন কোড আট তিন সাত পাঁচ পাঁচ পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

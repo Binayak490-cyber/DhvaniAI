@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0065__compressed_mobile",
+ "transcript": "দয়া করে পনেরোশো টাকা পেমেন্ট করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17031455039978027,
+ "end_to_end_latency": 0.17153048515319824,
+ "_meta": {
+  "clip_id": "bn-amt-0065",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "দয়া করে পনেরোশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0061__worst_case",
+ "transcript": "वहीं आज तक पांच लाख पेड़ भाव",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0937802791595459,
+ "end_to_end_latency": 0.09482741355895996,
+ "_meta": {
+  "clip_id": "hi-amt-0061",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "मेरे खाते में पांच लाख रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

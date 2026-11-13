@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0003__snr0",
+ "transcript": "আমার পরের কিস্তি নয়ই নেমে আসব",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08374714851379395,
+ "end_to_end_latency": 0.08481860160827637,
+ "_meta": {
+  "clip_id": "bn-dte-0003",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার পরের কিস্তি নয়ই মে তে আছে",
+  "model": "prisma-v2.5"
+ }
+}

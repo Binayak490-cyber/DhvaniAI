@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0028__snr10",
+ "transcript": "मेरा पिन कोड छह शून्य तीन दो शून्य आठ है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14939284324645996,
+ "end_to_end_latency": 0.1506361961364746,
+ "_meta": {
+  "clip_id": "hi-dgt-0028",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 3.28,
+  "text": "मेरा पिन कोड छह शून्य तीन दो शून्य आठ है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0018__snr20",
+ "transcript": "नहीं मुझे नहीं चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11335253715515137,
+ "end_to_end_latency": 0.1145331859588623,
+ "_meta": {
+  "clip_id": "hi-yes-0018",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "नहीं, मुझे यह नहीं चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

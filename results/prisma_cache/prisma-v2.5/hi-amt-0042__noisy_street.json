@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0042__noisy_street",
+ "transcript": "नब्बे हज़ार पाँच सौ अरे नहीं उन्नीस हज़ार पाँच सौ रुपए जमा करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06116485595703125,
+ "end_to_end_latency": 0.06225228309631348,
+ "_meta": {
+  "clip_id": "hi-amt-0042",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 6.16,
+  "text": "नब्बे हज़ार पांच सौ, अरे नहीं, उन्नीस हज़ार पांच सौ रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

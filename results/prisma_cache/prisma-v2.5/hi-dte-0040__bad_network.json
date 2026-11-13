@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0040__bad_network",
+ "transcript": "पेमेंट की आखरी तारीख बारह सितंबर है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11448860168457031,
+ "end_to_end_latency": 0.11567330360412598,
+ "_meta": {
+  "clip_id": "hi-dte-0040",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "पेमेंट की आखिरी तारीख बारह सितंबर है",
+  "model": "prisma-v2.5"
+ }
+}

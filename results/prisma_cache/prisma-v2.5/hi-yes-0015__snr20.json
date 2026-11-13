@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0015__snr20",
+ "transcript": "जी नहीं रहने दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0910179615020752,
+ "end_to_end_latency": 0.09211397171020508,
+ "_meta": {
+  "clip_id": "hi-yes-0015",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "जी नहीं, रहने दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

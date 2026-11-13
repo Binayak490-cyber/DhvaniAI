@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0048__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06336593627929688,
+ "end_to_end_latency": 0.06442523002624512,
+ "_meta": {
+  "clip_id": "bn-dgt-0048",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

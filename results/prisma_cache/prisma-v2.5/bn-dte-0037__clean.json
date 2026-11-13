@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0037__clean",
+ "transcript": "পেমেন্টের শেষ তারিখ উনিশে ডিসেম্বর",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12463998794555664,
+ "end_to_end_latency": 0.1257648468017578,
+ "_meta": {
+  "clip_id": "bn-dte-0037",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "পেমেন্টের শেষ তারিখ উনিশে ডিসেম্বর",
+  "model": "prisma-v2.5"
+ }
+}

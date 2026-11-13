@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0037__snr20",
+ "transcript": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1138911247253418,
+ "end_to_end_latency": 0.11502718925476074,
+ "_meta": {
+  "clip_id": "hi-dte-0037",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "मुझे बीस फरवरी को अपॉइंटमेंट चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

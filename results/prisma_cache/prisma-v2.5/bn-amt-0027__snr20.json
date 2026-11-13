@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0027__snr20",
+ "transcript": "আমার অ্যামাউন্ট চৌদ্দ হাজার টাকা প্লিজ চেক করুন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11625504493713379,
+ "end_to_end_latency": 0.11737656593322754,
+ "_meta": {
+  "clip_id": "bn-amt-0027",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 2.96,
+  "text": "আমার অ্যামাউন্ট চোদ্দ হাজার টাকা, প্লিজ চেক করুন",
+  "model": "prisma-v2.5"
+ }
+}

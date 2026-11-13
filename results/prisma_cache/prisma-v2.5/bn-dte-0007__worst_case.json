@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0007__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11962389945983887,
+ "end_to_end_latency": 0.12065482139587402,
+ "_meta": {
+  "clip_id": "bn-dte-0007",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "আমার আটই ডিসেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

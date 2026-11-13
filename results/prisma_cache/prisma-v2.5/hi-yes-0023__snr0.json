@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0023__snr0",
+ "transcript": "नहीं ये गलत है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07096648216247559,
+ "end_to_end_latency": 0.0720527172088623,
+ "_meta": {
+  "clip_id": "hi-yes-0023",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "नहीं, यह गलत है",
+  "model": "prisma-v2.5"
+ }
+}

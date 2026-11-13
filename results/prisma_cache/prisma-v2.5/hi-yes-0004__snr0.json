@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0004__snr0",
+ "transcript": "जी बिलकुल",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10426855087280273,
+ "end_to_end_latency": 0.1053628921508789,
+ "_meta": {
+  "clip_id": "hi-yes-0004",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.68,
+  "text": "जी हाँ, बिल्कुल",
+  "model": "prisma-v2.5"
+ }
+}

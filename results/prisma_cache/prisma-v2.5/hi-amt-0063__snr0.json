@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0063__snr0",
+ "transcript": "प्लीज मेरे अकाउंट में नब्बे हज़ार रुपये ट्रांसफ़र करें",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15212273597717285,
+ "end_to_end_latency": 0.15338850021362305,
+ "_meta": {
+  "clip_id": "hi-amt-0063",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 4.08,
+  "text": "प्लीज़ मेरे अकाउंट में नब्बे हज़ार रुपये ट्रांसफर कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

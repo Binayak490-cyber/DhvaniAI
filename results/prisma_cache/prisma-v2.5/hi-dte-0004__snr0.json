@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0004__snr0",
+ "transcript": "मेरी सैलरी अठारह जून को आएगी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1370079517364502,
+ "end_to_end_latency": 0.1380603313446045,
+ "_meta": {
+  "clip_id": "hi-dte-0004",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.92,
+  "text": "मेरी सैलरी अठारह जून को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

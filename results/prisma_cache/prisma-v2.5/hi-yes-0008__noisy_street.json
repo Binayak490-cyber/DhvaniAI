@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0008__noisy_street",
+ "transcript": "हाँ आगे बढ़ गया",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07936239242553711,
+ "end_to_end_latency": 0.0803685188293457,
+ "_meta": {
+  "clip_id": "hi-yes-0008",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "हाँ, आगे बढ़िए",
+  "model": "prisma-v2.5"
+ }
+}

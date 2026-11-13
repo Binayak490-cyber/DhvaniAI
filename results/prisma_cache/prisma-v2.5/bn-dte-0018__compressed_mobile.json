@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0018__compressed_mobile",
+ "transcript": "আমার বেতন ষোলই আগস্ট আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14035868644714355,
+ "end_to_end_latency": 0.141432523727417,
+ "_meta": {
+  "clip_id": "bn-dte-0018",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার বেতন ষোলোই আগস্ট আসবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0013__clean",
+ "transcript": "আমার বেতন চোদ্দোই জানুয়ারি আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16454792022705078,
+ "end_to_end_latency": 0.16569185256958008,
+ "_meta": {
+  "clip_id": "bn-dte-0013",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "আমার বেতন চোদ্দই জানুয়ারি আসবে",
+  "model": "prisma-v2.5"
+ }
+}

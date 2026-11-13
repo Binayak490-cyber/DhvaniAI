@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0003__clean",
+ "transcript": "আমার পরের কিস্তি নয়ই মেতে আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1061253547668457,
+ "end_to_end_latency": 0.10742592811584473,
+ "_meta": {
+  "clip_id": "bn-dte-0003",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার পরের কিস্তি নয়ই মে তে আছে",
+  "model": "prisma-v2.5"
+ }
+}

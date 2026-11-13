@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0028__snr10",
+ "transcript": "আমাকে আশি হাজার পাঁচশো না না আঠেরো হাজার পাঁচশো টাকা পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15511155128479004,
+ "end_to_end_latency": 0.1562514305114746,
+ "_meta": {
+  "clip_id": "bn-amt-0028",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 4.56,
+  "text": "আমাকে আশি হাজার পাঁচশো... না না, আঠারো হাজার পাঁচশো টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

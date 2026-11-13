@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0014__bad_network",
+ "transcript": "चौदह हज़ार नहीं चालीस हज़ार रुपए जमा करने",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1453418731689453,
+ "end_to_end_latency": 0.14641237258911133,
+ "_meta": {
+  "clip_id": "hi-amt-0014",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.84,
+  "text": "चौदह हज़ार, अरे नहीं, चालीस हज़ार रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

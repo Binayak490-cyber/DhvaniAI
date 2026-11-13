@@ -1,0 +1,74 @@
+language,condition,entity_type,said,heard,count,clips
+bn,bad_network,money_amount,30000,20000,1,bn-amt-0023
+bn,bad_network,money_amount,150000,51000,1,bn-amt-0075
+bn,bad_network,digit_string,837555,83755,1,bn-dgt-0008
+bn,bad_network,digit_string,075473,07573,1,bn-dgt-0012
+bn,bad_network,date,11-05,(nothing),1,bn-dte-0014
+bn,bad_network,date,04-04,(nothing),1,bn-dte-0021
+bn,bad_network,yes_no,no,(nothing),1,bn-yes-0011
+bn,clean,digit_string,837555,83755,1,bn-dgt-0008
+bn,compressed_mobile,digit_string,837555,83755,1,bn-dgt-0008
+bn,noisy_street,digit_string,837555,83755,1,bn-dgt-0008
+bn,noisy_street,date,30-03,(nothing),1,bn-dte-0022
+bn,normal_call,digit_string,837555,83755,1,bn-dgt-0008
+bn,snr0,yes_no,no,(nothing),3,bn-yes-0003 bn-yes-0014 bn-yes-0020
+bn,snr0,yes_no,yes,(nothing),2,bn-yes-0006 bn-yes-0012
+bn,snr0,money_amount,16000,1000,1,bn-amt-0001
+bn,snr0,money_amount,100000,(nothing),1,bn-amt-0006
+bn,snr0,money_amount,16500,1500,1,bn-amt-0038
+bn,snr0,money_amount,500000,(nothing),1,bn-amt-0064
+bn,snr0,money_amount,1300,150,1,bn-amt-0068
+bn,snr0,money_amount,18500,500,1,bn-amt-0078
+bn,snr0,digit_string,649415,649413,1,bn-dgt-0003
+bn,snr0,digit_string,183801,18380,1,bn-dgt-0007
+bn,snr10,digit_string,837555,83755,1,bn-dgt-0008
+bn,snr10,date,30-03,(nothing),1,bn-dte-0022
+bn,snr20,digit_string,837555,83755,1,bn-dgt-0008
+bn,snr5,money_amount,1300,150,1,bn-amt-0068
+bn,snr5,digit_string,837555,83755,1,bn-dgt-0008
+bn,snr5,digit_string,557652,55765,1,bn-dgt-0011
+bn,snr5,digit_string,325688,32568,1,bn-dgt-0015
+bn,snr5,digit_string,299321,29932,1,bn-dgt-0028
+bn,snr5,digit_string,3073,3043,1,bn-dgt-0031
+bn,snr5,digit_string,2982,2983,1,bn-dgt-0033
+bn,snr5,digit_string,843528,84352,1,bn-dgt-0046
+bn,snr5,date,09-07,(nothing),1,bn-dte-0010
+bn,snr5,date,19-06,(nothing),1,bn-dte-0012
+bn,worst_case,yes_no,yes,(nothing),11,bn-yes-0001 bn-yes-0002 bn-yes-0004 bn-yes-0005 bn-yes-0006 bn-yes-0010 bn-yes-0012 bn-yes-0015 bn-yes-0018 bn-yes-0019 bn-yes-0023
+bn,worst_case,yes_no,no,(nothing),11,bn-yes-0003 bn-yes-0007 bn-yes-0009 bn-yes-0011 bn-yes-0013 bn-yes-0014 bn-yes-0016 bn-yes-0017 bn-yes-0020 bn-yes-0021 bn-yes-0022
+bn,worst_case,money_amount,18500,(nothing),4,bn-amt-0028 bn-amt-0040 bn-amt-0077 bn-amt-0078
+bn,worst_case,money_amount,16500,(nothing),3,bn-amt-0004 bn-amt-0013 bn-amt-0038
+bn,worst_case,money_amount,15500,(nothing),3,bn-amt-0005 bn-amt-0045 bn-amt-0066
+bn,worst_case,money_amount,15000,(nothing),3,bn-amt-0009 bn-amt-0031 bn-amt-0058
+bn,worst_case,money_amount,13500,(nothing),3,bn-amt-0014 bn-amt-0015 bn-amt-0069
+bn,worst_case,money_amount,13000,(nothing),3,bn-amt-0022 bn-amt-0039 bn-amt-0063
+bn,worst_case,money_amount,30000,(nothing),3,bn-amt-0023 bn-amt-0041 bn-amt-0061
+bn,worst_case,money_amount,80000,(nothing),3,bn-amt-0024 bn-amt-0043 bn-amt-0071
+hi,bad_network,date,13-09,(nothing),1,hi-dte-0015
+hi,noisy_street,digit_string,550087,5550087,1,hi-dgt-0033
+hi,snr0,yes_no,no,(nothing),7,hi-yes-0007 hi-yes-0010 hi-yes-0014 hi-yes-0018 hi-yes-0021 hi-yes-0022 hi-yes-0024
+hi,snr0,yes_no,yes,(nothing),4,hi-yes-0009 hi-yes-0013 hi-yes-0019 hi-yes-0020
+hi,snr0,money_amount,30000,(nothing),1,hi-amt-0015
+hi,snr0,money_amount,80000,35000,1,hi-amt-0028
+hi,snr0,money_amount,17000,11000,1,hi-amt-0034
+hi,snr0,money_amount,19500,114500,1,hi-amt-0042
+hi,snr0,money_amount,40000,40,1,hi-amt-0049
+hi,snr0,money_amount,90000,(nothing),1,hi-amt-0060
+hi,snr0,money_amount,80000,98000,1,hi-amt-0075
+hi,snr0,money_amount,19000,(nothing),1,hi-amt-0077
+hi,snr10,digit_string,550087,5550087,1,hi-dgt-0033
+hi,snr20,digit_string,550087,5550087,1,hi-dgt-0033
+hi,snr5,yes_no,no,(nothing),2,hi-yes-0010 hi-yes-0015
+hi,snr5,yes_no,yes,(nothing),2,hi-yes-0013 hi-yes-0019
+hi,snr5,digit_string,7663,713,1,hi-dgt-0040
+hi,snr5,date,01-06,(nothing),1,hi-dte-0005
+hi,worst_case,yes_no,no,(nothing),11,hi-yes-0003 hi-yes-0005 hi-yes-0007 hi-yes-0010 hi-yes-0014 hi-yes-0015 hi-yes-0018 hi-yes-0021 hi-yes-0022 hi-yes-0023 hi-yes-0024
+hi,worst_case,yes_no,yes,(nothing),10,hi-yes-0001 hi-yes-0002 hi-yes-0004 hi-yes-0008 hi-yes-0009 hi-yes-0011 hi-yes-0013 hi-yes-0016 hi-yes-0019 hi-yes-0020
+hi,worst_case,money_amount,40000,(nothing),3,hi-amt-0014 hi-amt-0047 hi-amt-0049
+hi,worst_case,money_amount,70000,(nothing),3,hi-amt-0016 hi-amt-0044 hi-amt-0048
+hi,worst_case,money_amount,19000,(nothing),3,hi-amt-0030 hi-amt-0056 hi-amt-0077
+hi,worst_case,money_amount,60000,(nothing),2,hi-amt-0006 hi-amt-0024
+hi,worst_case,money_amount,80000,(nothing),2,hi-amt-0007 hi-amt-0028
+hi,worst_case,money_amount,16000,(nothing),2,hi-amt-0010 hi-amt-0041
+hi,worst_case,money_amount,30000,(nothing),2,hi-amt-0015 hi-amt-0068
+hi,worst_case,money_amount,17000,(nothing),2,hi-amt-0020 hi-amt-0034

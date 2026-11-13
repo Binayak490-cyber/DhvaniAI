@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0017__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0907588005065918,
+ "end_to_end_latency": 0.09197831153869629,
+ "_meta": {
+  "clip_id": "bn-amt-0017",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার অ্যাকাউন্টে পঞ্চাশ হাজার টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0034__clean",
+ "transcript": "আমার অ্যাকাউন্ট নম্বর পাঁচ ছয় আট নয় আট তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07825040817260742,
+ "end_to_end_latency": 0.0793612003326416,
+ "_meta": {
+  "clip_id": "bn-dgt-0034",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "আমার অ্যাকাউন্ট নম্বর পাঁচ ছয় আট নয় আট তিন",
+  "model": "prisma-v2.5"
+ }
+}

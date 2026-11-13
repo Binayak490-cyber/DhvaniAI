@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0030__normal_call",
+ "transcript": "मुझे उन्नीस हजार रुपये ट्रांसफर करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11562561988830566,
+ "end_to_end_latency": 0.11683487892150879,
+ "_meta": {
+  "clip_id": "hi-amt-0030",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.56,
+  "text": "मुझे उन्नीस हज़ार रुपये ट्रांसफर करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

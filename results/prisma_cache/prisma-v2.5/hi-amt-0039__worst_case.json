@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0039__worst_case",
+ "transcript": "निर्धारित पचास हजार रुपये जमा",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15662837028503418,
+ "end_to_end_latency": 0.15773963928222656,
+ "_meta": {
+  "clip_id": "hi-amt-0039",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "मेरे खाते में पचास हज़ार रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

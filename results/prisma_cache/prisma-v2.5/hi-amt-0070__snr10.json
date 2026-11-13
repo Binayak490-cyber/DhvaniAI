@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0070__snr10",
+ "transcript": "मुझे अपने भाई को पंद्रह हजार रुपये भेजने हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11761975288391113,
+ "end_to_end_latency": 0.11881804466247559,
+ "_meta": {
+  "clip_id": "hi-amt-0070",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "मुझे अपने भाई को पंद्रह हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

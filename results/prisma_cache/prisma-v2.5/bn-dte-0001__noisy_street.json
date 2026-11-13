@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0001__noisy_street",
+ "transcript": "আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17190098762512207,
+ "end_to_end_latency": 0.17329716682434082,
+ "_meta": {
+  "clip_id": "bn-dte-0001",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

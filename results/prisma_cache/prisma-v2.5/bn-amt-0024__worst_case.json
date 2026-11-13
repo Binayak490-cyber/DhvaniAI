@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0024__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1701524257659912,
+ "end_to_end_latency": 0.17125964164733887,
+ "_meta": {
+  "clip_id": "bn-amt-0024",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আঠারো হাজার, না, আশি হাজার টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

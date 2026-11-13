@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0031__noisy_street",
+ "transcript": "मुझे अपने भाई को चौदह हजार रुपये भेजने हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0766453742980957,
+ "end_to_end_latency": 0.07779216766357422,
+ "_meta": {
+  "clip_id": "hi-amt-0031",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "मुझे अपने भाई को चौदह हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0008__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1234583854675293,
+ "end_to_end_latency": 0.12475967407226562,
+ "_meta": {
+  "clip_id": "bn-dgt-0008",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 4.96,
+  "text": "আমার পিন কোড আট তিন সাত পাঁচ পাঁচ পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

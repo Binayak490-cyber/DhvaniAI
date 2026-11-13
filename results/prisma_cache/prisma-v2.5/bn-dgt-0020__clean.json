@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0020__clean",
+ "transcript": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো শূন্য চার ছয় শূন্য দুই আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1216585636138916,
+ "end_to_end_latency": 0.12279677391052246,
+ "_meta": {
+  "clip_id": "bn-dgt-0020",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 4.16,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো শূন্য চার ছয় শূন্য দুই আট",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0029__clean",
+ "transcript": "मेरी सैलरी सोलह मार्च को आएगी।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13393211364746094,
+ "end_to_end_latency": 0.13505268096923828,
+ "_meta": {
+  "clip_id": "hi-dte-0029",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मेरी सैलरी सोलह मार्च को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

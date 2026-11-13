@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0021__noisy_street",
+ "transcript": "मेरा पिन कोड छह एक छह चार दो पांच है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11345314979553223,
+ "end_to_end_latency": 0.11452317237854004,
+ "_meta": {
+  "clip_id": "hi-dgt-0021",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.28,
+  "text": "मेरा पिन कोड छह एक छह चार दो पांच है",
+  "model": "prisma-v2.5"
+ }
+}

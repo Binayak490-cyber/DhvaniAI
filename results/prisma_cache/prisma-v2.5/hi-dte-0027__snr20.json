@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0027__snr20",
+ "transcript": "मेरी सैलरी ग्यारह फरवरी को आएगी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1330573558807373,
+ "end_to_end_latency": 0.1341099739074707,
+ "_meta": {
+  "clip_id": "hi-dte-0027",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मेरी सैलरी ग्यारह फरवरी को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

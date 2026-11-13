@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0035__compressed_mobile",
+ "transcript": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10731816291809082,
+ "end_to_end_latency": 0.10834765434265137,
+ "_meta": {
+  "clip_id": "bn-dte-0035",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার বিশে জানুয়ারি অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

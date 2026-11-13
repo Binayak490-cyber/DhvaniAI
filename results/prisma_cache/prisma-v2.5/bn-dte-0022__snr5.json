@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0022__snr5",
+ "transcript": "আমার বেদন ত্রিশে মাছ আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06404376029968262,
+ "end_to_end_latency": 0.06513571739196777,
+ "_meta": {
+  "clip_id": "bn-dte-0022",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার বেতন ত্রিশে মার্চ আসবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0003__noisy_street",
+ "transcript": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো ছয় চার নয় চার এক পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.2219104766845703,
+ "end_to_end_latency": 0.22322702407836914,
+ "_meta": {
+  "clip_id": "bn-dgt-0003",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 5.44,
+  "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো ছয় চার নয় চার এক পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

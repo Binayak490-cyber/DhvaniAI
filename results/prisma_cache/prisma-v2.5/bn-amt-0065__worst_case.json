@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0065__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06031298637390137,
+ "end_to_end_latency": 0.06129717826843262,
+ "_meta": {
+  "clip_id": "bn-amt-0065",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "দয়া করে পনেরোশো টাকা পেমেন্ট করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0001__snr5",
+ "transcript": "আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14087677001953125,
+ "end_to_end_latency": 0.14193940162658691,
+ "_meta": {
+  "clip_id": "bn-dte-0001",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

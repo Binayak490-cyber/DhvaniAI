@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0023__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05380439758300781,
+ "end_to_end_latency": 0.05498075485229492,
+ "_meta": {
+  "clip_id": "hi-dgt-0023",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 4.4,
+  "text": "मेरा पिन कोड दो दो नौ चार आठ छह है",
+  "model": "prisma-v2.5"
+ }
+}

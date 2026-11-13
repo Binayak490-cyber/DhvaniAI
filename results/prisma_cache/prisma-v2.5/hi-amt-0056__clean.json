@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0056__clean",
+ "transcript": "वो मतलब उन्नीस हज़ार रुपये जमा करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11570024490356445,
+ "end_to_end_latency": 0.11701536178588867,
+ "_meta": {
+  "clip_id": "hi-amt-0056",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "वो... मतलब उन्नीस हज़ार रुपये जमा करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

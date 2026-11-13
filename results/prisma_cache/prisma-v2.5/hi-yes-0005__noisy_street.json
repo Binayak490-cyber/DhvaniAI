@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0005__noisy_street",
+ "transcript": "नहीं कैंसिल कर दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13743138313293457,
+ "end_to_end_latency": 0.13849091529846191,
+ "_meta": {
+  "clip_id": "hi-yes-0005",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.0,
+  "text": "नहीं, कैंसल कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

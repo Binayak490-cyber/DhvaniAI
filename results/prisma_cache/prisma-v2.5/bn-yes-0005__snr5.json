@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0005__snr5",
+ "transcript": "হ্যাঁ এটা ঠিক আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08968949317932129,
+ "end_to_end_latency": 0.09074831008911133,
+ "_meta": {
+  "clip_id": "bn-yes-0005",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "হ্যাঁ, এটা ঠিক আছে",
+  "model": "prisma-v2.5"
+ }
+}

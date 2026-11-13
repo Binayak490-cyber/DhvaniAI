@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0002__compressed_mobile",
+ "transcript": "जी ठीक है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05806732177734375,
+ "end_to_end_latency": 0.0590975284576416,
+ "_meta": {
+  "clip_id": "hi-yes-0002",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.28,
+  "text": "जी, ठीक है",
+  "model": "prisma-v2.5"
+ }
+}

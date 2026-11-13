@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0021__worst_case",
+ "transcript": "बिजली का बिल पंद्रह हज़ार बारह सौ रुपए आता है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06253266334533691,
+ "end_to_end_latency": 0.06359624862670898,
+ "_meta": {
+  "clip_id": "hi-amt-0021",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.4,
+  "text": "बिजली का बिल पंद्रह हज़ार पांच सौ रुपये आया है",
+  "model": "prisma-v2.5"
+ }
+}

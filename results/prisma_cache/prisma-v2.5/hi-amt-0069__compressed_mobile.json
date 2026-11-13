@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0069__compressed_mobile",
+ "transcript": "मेरा अमाउंट पंद्रह हज़ार रुपये है, प्लीज चेक कीजिये।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14910173416137695,
+ "end_to_end_latency": 0.15034079551696777,
+ "_meta": {
+  "clip_id": "hi-amt-0069",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.44,
+  "text": "मेरा अमाउंट पंद्रह हज़ार रुपये है, प्लीज़ चेक कीजिए",
+  "model": "prisma-v2.5"
+ }
+}

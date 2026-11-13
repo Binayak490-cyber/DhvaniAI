@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0008__normal_call",
+ "transcript": "मेरी सैलरी चौदह फरवरी को आएगी।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12438488006591797,
+ "end_to_end_latency": 0.12554192543029785,
+ "_meta": {
+  "clip_id": "hi-dte-0008",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "मेरी सैलरी चौदह फरवरी को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

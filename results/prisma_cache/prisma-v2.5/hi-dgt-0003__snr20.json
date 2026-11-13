@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0003__snr20",
+ "transcript": "मेरा पिन कोड नौ तीन नौ चार नौ चार है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14191627502441406,
+ "end_to_end_latency": 0.14306640625,
+ "_meta": {
+  "clip_id": "hi-dgt-0003",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 3.76,
+  "text": "मेरा पिन कोड नौ तीन नौ चार नौ चार है",
+  "model": "prisma-v2.5"
+ }
+}

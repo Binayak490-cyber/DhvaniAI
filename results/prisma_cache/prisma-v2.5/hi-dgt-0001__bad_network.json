@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0001__bad_network",
+ "transcript": "मेरा अकाउंट नंबर एक एक चार एक सात शून्य है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1743004322052002,
+ "end_to_end_latency": 0.1755678653717041,
+ "_meta": {
+  "clip_id": "hi-dgt-0001",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.52,
+  "text": "मेरा अकाउंट नंबर एक एक चार एक सात शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

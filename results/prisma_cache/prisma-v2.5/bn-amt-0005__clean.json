@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0005__clean",
+ "transcript": "বিদ্যুতের বিল পনেরো হাজার পাঁচশো টাকা এসেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11012792587280273,
+ "end_to_end_latency": 0.11124277114868164,
+ "_meta": {
+  "clip_id": "bn-amt-0005",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.2,
+  "text": "বিদ্যুতের বিল পনেরো হাজার পাঁচশো টাকা এসেছে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0003__compressed_mobile",
+ "transcript": "আমার পরের কিস্তি নয়ই মেতে আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08946084976196289,
+ "end_to_end_latency": 0.09049201011657715,
+ "_meta": {
+  "clip_id": "bn-dte-0003",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "আমার পরের কিস্তি নয়ই মে তে আছে",
+  "model": "prisma-v2.5"
+ }
+}

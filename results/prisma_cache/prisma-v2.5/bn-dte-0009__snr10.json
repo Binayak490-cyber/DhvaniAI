@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0009__snr10",
+ "transcript": "আমার ছয়ই নভেম্বর অ্যাপয়েন্টমেন্ট চাই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15658998489379883,
+ "end_to_end_latency": 0.15763235092163086,
+ "_meta": {
+  "clip_id": "bn-dte-0009",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার ছয়ই নভেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

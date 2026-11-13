@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0031__noisy_street",
+ "transcript": "मेरे कस्टमर आई डी के आखिरी अंक एक सात आठ चार सात दो हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16639423370361328,
+ "end_to_end_latency": 0.16788744926452637,
+ "_meta": {
+  "clip_id": "hi-dgt-0031",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 6.0,
+  "text": "मेरे कस्टमर आईडी के आखिरी अंक एक सात आठ चार सात दो हैं",
+  "model": "prisma-v2.5"
+ }
+}

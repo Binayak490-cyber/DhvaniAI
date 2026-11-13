@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0003__snr20",
+ "transcript": "मुझे एक लाख रुपये का लोन चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06346416473388672,
+ "end_to_end_latency": 0.06448578834533691,
+ "_meta": {
+  "clip_id": "hi-amt-0003",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "मुझे एक लाख रुपये का लोन चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

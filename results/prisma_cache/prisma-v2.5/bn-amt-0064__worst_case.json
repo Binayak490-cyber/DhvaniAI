@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0064__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09038996696472168,
+ "end_to_end_latency": 0.09158515930175781,
+ "_meta": {
+  "clip_id": "bn-amt-0064",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "মানে... পাঁচ লাখ টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

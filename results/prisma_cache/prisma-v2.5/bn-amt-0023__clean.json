@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0023__clean",
+ "transcript": "তেরো হাজার না ত্রিশ হাজার টাকা জমা করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10225248336791992,
+ "end_to_end_latency": 0.1034235954284668,
+ "_meta": {
+  "clip_id": "bn-amt-0023",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.52,
+  "text": "তেরো হাজার, না, ত্রিশ হাজার টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

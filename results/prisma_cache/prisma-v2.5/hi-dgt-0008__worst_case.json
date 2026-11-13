@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0008__worst_case",
+ "transcript": "राजगीर राम के दादरी शादी",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17255425453186035,
+ "end_to_end_latency": 0.1736612319946289,
+ "_meta": {
+  "clip_id": "hi-dgt-0008",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 5.12,
+  "text": "मेरे कस्टमर आईडी के आखिरी अंक दो नौ आठ चार एक छह हैं",
+  "model": "prisma-v2.5"
+ }
+}

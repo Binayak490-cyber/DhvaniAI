@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0008__compressed_mobile",
+ "transcript": "আমার পরের কিস্তি তেসরা মার্চ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1097872257232666,
+ "end_to_end_latency": 0.11083555221557617,
+ "_meta": {
+  "clip_id": "bn-dte-0008",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "আমার পরের কিস্তি তেসরা মার্চ",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0030__noisy_street",
+ "transcript": "আমার আঠারো হাজার টাকার লোন দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0841834545135498,
+ "end_to_end_latency": 0.08523750305175781,
+ "_meta": {
+  "clip_id": "bn-amt-0030",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.12,
+  "text": "আমার আঠারো হাজার টাকার লোন দরকার",
+  "model": "prisma-v2.5"
+ }
+}

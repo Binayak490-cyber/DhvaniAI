@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0004__compressed_mobile",
+ "transcript": "আমার অ্যামাউন্ট হল ষোলো হাজার পাঁচশো টাকা প্লিজ চেক করুন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09251856803894043,
+ "end_to_end_latency": 0.09369111061096191,
+ "_meta": {
+  "clip_id": "bn-amt-0004",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 4.64,
+  "text": "আমার অ্যামাউন্ট হলো ষোলো হাজার পাঁচশো টাকা, প্লিজ চেক করুন",
+  "model": "prisma-v2.5"
+ }
+}

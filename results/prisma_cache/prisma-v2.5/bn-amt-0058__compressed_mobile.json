@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0058__compressed_mobile",
+ "transcript": "পঞ্চাশ হাজার না পনেরো হাজার টাকা জমা করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07946443557739258,
+ "end_to_end_latency": 0.08045125007629395,
+ "_meta": {
+  "clip_id": "bn-amt-0058",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.6,
+  "text": "পঞ্চাশ হাজার, না, পনেরো হাজার টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

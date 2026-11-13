@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0013__clean",
+ "transcript": "मेरी अगली किस्त पाँच मई को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11507487297058105,
+ "end_to_end_latency": 0.11641144752502441,
+ "_meta": {
+  "clip_id": "hi-dte-0013",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.68,
+  "text": "मेरी अगली किस्त पांच मई को है",
+  "model": "prisma-v2.5"
+ }
+}

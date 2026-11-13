@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0010__compressed_mobile",
+ "transcript": "इस महीने की किस्त सोलह हज़ार रुपये है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1492617130279541,
+ "end_to_end_latency": 0.1503283977508545,
+ "_meta": {
+  "clip_id": "hi-amt-0010",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "इस महीने की किस्त सोलह हज़ार रुपये है",
+  "model": "prisma-v2.5"
+ }
+}

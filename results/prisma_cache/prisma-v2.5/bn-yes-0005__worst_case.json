@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0005__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11472654342651367,
+ "end_to_end_latency": 0.11576700210571289,
+ "_meta": {
+  "clip_id": "bn-yes-0005",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "হ্যাঁ, এটা ঠিক আছে",
+  "model": "prisma-v2.5"
+ }
+}

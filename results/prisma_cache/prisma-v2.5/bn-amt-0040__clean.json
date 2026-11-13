@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0040__clean",
+ "transcript": "প্লিজ আমার অ্যাকাউন্টে আঠারো হাজার পাঁচশো টাকা ট্রান্সফার করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1831834316253662,
+ "end_to_end_latency": 0.18475914001464844,
+ "_meta": {
+  "clip_id": "bn-amt-0040",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 4.4,
+  "text": "প্লিজ আমার অ্যাকাউন্টে আঠারো হাজার পাঁচশো টাকা ট্রান্সফার করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

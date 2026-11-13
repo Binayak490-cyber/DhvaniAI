@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0021__snr5",
+ "transcript": "मेरा पिन कोड छह एक छह चार दो पांच है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06298112869262695,
+ "end_to_end_latency": 0.06400728225708008,
+ "_meta": {
+  "clip_id": "hi-dgt-0021",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 3.28,
+  "text": "मेरा पिन कोड छह एक छह चार दो पांच है",
+  "model": "prisma-v2.5"
+ }
+}

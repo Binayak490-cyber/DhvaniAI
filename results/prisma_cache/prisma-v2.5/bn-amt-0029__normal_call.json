@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0029__normal_call",
+ "transcript": "আমার অ্যাকাউন্টে আঠারোশো টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.062239885330200195,
+ "end_to_end_latency": 0.06320714950561523,
+ "_meta": {
+  "clip_id": "bn-amt-0029",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার অ্যাকাউন্টে আঠারোশো টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

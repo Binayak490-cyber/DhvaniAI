@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0017__snr5",
+ "transcript": "मेरे खाते में तेरह सौ रुपए जमा करवा दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06683802604675293,
+ "end_to_end_latency": 0.06794595718383789,
+ "_meta": {
+  "clip_id": "hi-amt-0017",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "मेरे खाते में तेरह सौ रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

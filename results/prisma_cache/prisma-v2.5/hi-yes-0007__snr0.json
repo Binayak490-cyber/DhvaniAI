@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0007__snr0",
+ "transcript": "महाराष्ट्र",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07651162147521973,
+ "end_to_end_latency": 0.07754683494567871,
+ "_meta": {
+  "clip_id": "hi-yes-0007",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "नहीं, कैंसल कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

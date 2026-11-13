@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0061__noisy_street",
+ "transcript": "मेरे खाते में पांच लाख रुपये जमा करवा दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11993598937988281,
+ "end_to_end_latency": 0.12100648880004883,
+ "_meta": {
+  "clip_id": "hi-amt-0061",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "मेरे खाते में पांच लाख रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0003__bad_network",
+ "transcript": "আমার অ্যাকাউন্টে ষোলোশো টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10588622093200684,
+ "end_to_end_latency": 0.10694527626037598,
+ "_meta": {
+  "clip_id": "bn-amt-0003",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার অ্যাকাউন্টে ষোলোশো টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

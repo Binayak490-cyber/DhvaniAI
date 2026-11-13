@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0039__clean",
+ "transcript": "पेमेंट की आखिरी तारीख तेरह फरवरी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08163976669311523,
+ "end_to_end_latency": 0.08285951614379883,
+ "_meta": {
+  "clip_id": "hi-dte-0039",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "पेमेंट की आखिरी तारीख तेरह फरवरी है",
+  "model": "prisma-v2.5"
+ }
+}

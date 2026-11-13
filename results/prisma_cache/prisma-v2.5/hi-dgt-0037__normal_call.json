@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0037__normal_call",
+ "transcript": "मेरा अकाउंट नंबर छह दो आठ तीन छह शून्य है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16022658348083496,
+ "end_to_end_latency": 0.16164636611938477,
+ "_meta": {
+  "clip_id": "hi-dgt-0037",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 4.08,
+  "text": "मेरा अकाउंट नंबर छह दो आठ तीन छह शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

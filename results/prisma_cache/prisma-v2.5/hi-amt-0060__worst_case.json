@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0060__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13001346588134766,
+ "end_to_end_latency": 0.13106751441955566,
+ "_meta": {
+  "clip_id": "hi-amt-0060",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "इस महीने की किस्त नब्बे हज़ार रुपये है",
+  "model": "prisma-v2.5"
+ }
+}

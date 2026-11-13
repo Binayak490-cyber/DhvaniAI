@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0011__worst_case",
+ "transcript": "उन्होंने राज्य में सोलह से घोषणा",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11443066596984863,
+ "end_to_end_latency": 0.11561322212219238,
+ "_meta": {
+  "clip_id": "hi-dte-0011",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "मेरी सैलरी सोलह फरवरी को आएगी",
+  "model": "prisma-v2.5"
+ }
+}

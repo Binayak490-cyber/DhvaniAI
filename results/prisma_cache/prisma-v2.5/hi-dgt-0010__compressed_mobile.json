@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0010__compressed_mobile",
+ "transcript": "मेरा ओ टी पी सात पाँच तीन छह है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09099411964416504,
+ "end_to_end_latency": 0.09207963943481445,
+ "_meta": {
+  "clip_id": "hi-dgt-0010",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "मेरा ओटीपी सात पांच तीन छह है",
+  "model": "prisma-v2.5"
+ }
+}

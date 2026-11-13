@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0023__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10829687118530273,
+ "end_to_end_latency": 0.10933899879455566,
+ "_meta": {
+  "clip_id": "bn-dgt-0023",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার ওটিপি নয় আট দুই এক",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0040__snr0",
+ "transcript": "मेरा ओ टी पी पास कर लीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1161963939666748,
+ "end_to_end_latency": 0.1172482967376709,
+ "_meta": {
+  "clip_id": "hi-dgt-0040",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मेरा ओटीपी सात छह छह तीन है",
+  "model": "prisma-v2.5"
+ }
+}

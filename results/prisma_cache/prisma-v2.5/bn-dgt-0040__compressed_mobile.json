@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0040__compressed_mobile",
+ "transcript": "আমার পিনকোড তিন চার সাত দুই আট পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09458422660827637,
+ "end_to_end_latency": 0.09557247161865234,
+ "_meta": {
+  "clip_id": "bn-dgt-0040",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.6,
+  "text": "আমার পিন কোড তিন চার সাত দুই আট পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

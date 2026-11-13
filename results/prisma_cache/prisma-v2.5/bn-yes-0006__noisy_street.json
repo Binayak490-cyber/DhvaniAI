@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0006__noisy_street",
+ "transcript": "হ্যাঁ এগিয়ে যান",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15474843978881836,
+ "end_to_end_latency": 0.1558084487915039,
+ "_meta": {
+  "clip_id": "bn-yes-0006",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 1.68,
+  "text": "হ্যাঁ, এগিয়ে যান",
+  "model": "prisma-v2.5"
+ }
+}

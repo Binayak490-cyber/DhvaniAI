@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0044__snr20",
+ "transcript": "मेरा अकाउंट नंबर दो चार सात सात छह चार है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06001543998718262,
+ "end_to_end_latency": 0.061269521713256836,
+ "_meta": {
+  "clip_id": "hi-dgt-0044",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 3.92,
+  "text": "मेरा अकाउंट नंबर दो चार सात सात छह चार है",
+  "model": "prisma-v2.5"
+ }
+}

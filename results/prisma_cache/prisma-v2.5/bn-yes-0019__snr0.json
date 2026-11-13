@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0019__snr0",
+ "transcript": "ঠিক আছে করে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12103080749511719,
+ "end_to_end_latency": 0.12202978134155273,
+ "_meta": {
+  "clip_id": "bn-yes-0019",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 1.68,
+  "text": "ঠিক আছে, করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

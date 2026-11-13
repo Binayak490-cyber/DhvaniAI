@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0001__snr0",
+ "transcript": "मेरी अगली किस्त तीन अक्टूबर की रहने वाली",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13761496543884277,
+ "end_to_end_latency": 0.13864517211914062,
+ "_meta": {
+  "clip_id": "hi-dte-0001",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "मेरी अगली किस्त तीन अक्टूबर को है",
+  "model": "prisma-v2.5"
+ }
+}

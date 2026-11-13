@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0027__clean",
+ "transcript": "मुझे तीस हज़ार नहीं नहीं तेरह हज़ार रुपये भेजने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14328908920288086,
+ "end_to_end_latency": 0.14476895332336426,
+ "_meta": {
+  "clip_id": "hi-amt-0027",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 4.24,
+  "text": "मुझे तीस हज़ार... नहीं नहीं, तेरह हज़ार रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

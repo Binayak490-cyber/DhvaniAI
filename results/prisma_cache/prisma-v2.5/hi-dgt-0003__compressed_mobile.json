@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0003__compressed_mobile",
+ "transcript": "मेरा पिन कोड नौ तीन नौ चार नौ चार है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12195873260498047,
+ "end_to_end_latency": 0.12315058708190918,
+ "_meta": {
+  "clip_id": "hi-dgt-0003",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.76,
+  "text": "मेरा पिन कोड नौ तीन नौ चार नौ चार है",
+  "model": "prisma-v2.5"
+ }
+}

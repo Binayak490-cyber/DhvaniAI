@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0004__snr5",
+ "transcript": "मेरे कस्टमर आईडी के आखिरी अंक चार चार शून्य शून्य दो नौ।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16200876235961914,
+ "end_to_end_latency": 0.1632826328277588,
+ "_meta": {
+  "clip_id": "hi-dgt-0004",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 4.64,
+  "text": "मेरे कस्टमर आईडी के आखिरी अंक चार चार शून्य शून्य दो नौ हैं",
+  "model": "prisma-v2.5"
+ }
+}

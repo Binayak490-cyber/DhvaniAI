@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0006__noisy_street",
+ "transcript": "जी हाँ बिलकुल।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05900216102600098,
+ "end_to_end_latency": 0.0599665641784668,
+ "_meta": {
+  "clip_id": "hi-yes-0006",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.68,
+  "text": "जी हाँ, बिल्कुल",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0014__clean",
+ "transcript": "আমার বেতন এগারোই মে আসবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10976886749267578,
+ "end_to_end_latency": 0.11085748672485352,
+ "_meta": {
+  "clip_id": "bn-dte-0014",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার বেতন এগারোই মে আসবে",
+  "model": "prisma-v2.5"
+ }
+}

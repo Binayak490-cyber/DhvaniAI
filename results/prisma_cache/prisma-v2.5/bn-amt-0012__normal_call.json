@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0012__normal_call",
+ "transcript": "বিদ্যুতের বিল তেরোশো টাকা এসেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13813304901123047,
+ "end_to_end_latency": 0.13921117782592773,
+ "_meta": {
+  "clip_id": "bn-amt-0012",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "বিদ্যুতের বিল তেরোশো টাকা এসেছে",
+  "model": "prisma-v2.5"
+ }
+}

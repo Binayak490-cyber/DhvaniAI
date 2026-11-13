@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0009__snr20",
+ "transcript": "जी ठीक है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11000823974609375,
+ "end_to_end_latency": 0.11118030548095703,
+ "_meta": {
+  "clip_id": "hi-yes-0009",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 1.52,
+  "text": "जी, ठीक है",
+  "model": "prisma-v2.5"
+ }
+}

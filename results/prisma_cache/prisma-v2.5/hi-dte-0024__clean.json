@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0024__clean",
+ "transcript": "पेमेंट की आखिरी तारीख सत्रह नवंबर है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12910795211791992,
+ "end_to_end_latency": 0.13093137741088867,
+ "_meta": {
+  "clip_id": "hi-dte-0024",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 3.44,
+  "text": "पेमेंट की आखिरी तारीख सत्रह नवंबर है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0055__bad_network",
+ "transcript": "कृपया सत्रह सौ रुपये का भुगतान कर दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1128089427947998,
+ "end_to_end_latency": 0.11402630805969238,
+ "_meta": {
+  "clip_id": "hi-amt-0055",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "कृपया सत्रह सौ रुपये का भुगतान कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

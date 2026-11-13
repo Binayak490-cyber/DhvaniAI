@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0059__worst_case",
+ "transcript": "এই মাসে হাজার টাকা",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09379315376281738,
+ "end_to_end_latency": 0.09483647346496582,
+ "_meta": {
+  "clip_id": "bn-amt-0059",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "এই মাসের কিস্তি ষোলো হাজার টাকা",
+  "model": "prisma-v2.5"
+ }
+}

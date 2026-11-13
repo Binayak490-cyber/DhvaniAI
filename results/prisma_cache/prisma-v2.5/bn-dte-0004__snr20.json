@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0004__snr20",
+ "transcript": "আমার পরের কিস্তি তেসরা নভেম্বরে আছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14270544052124023,
+ "end_to_end_latency": 0.14377713203430176,
+ "_meta": {
+  "clip_id": "bn-dte-0004",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "আমার পরের কিস্তি তেসরা নভেম্বর এ আছে",
+  "model": "prisma-v2.5"
+ }
+}

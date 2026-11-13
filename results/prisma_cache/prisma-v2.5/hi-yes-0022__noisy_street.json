@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0022__noisy_street",
+ "transcript": "जी नहीं रहने दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1173086166381836,
+ "end_to_end_latency": 0.11832666397094727,
+ "_meta": {
+  "clip_id": "hi-yes-0022",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.36,
+  "text": "जी नहीं, रहने दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

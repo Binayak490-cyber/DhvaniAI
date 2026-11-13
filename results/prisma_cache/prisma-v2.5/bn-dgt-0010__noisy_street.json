@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0010__noisy_street",
+ "transcript": "আমার ওটিপি চার সাত নয় এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08769440650939941,
+ "end_to_end_latency": 0.088775634765625,
+ "_meta": {
+  "clip_id": "bn-dgt-0010",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.88,
+  "text": "আমার ওটিপি চার সাত নয় এক",
+  "model": "prisma-v2.5"
+ }
+}

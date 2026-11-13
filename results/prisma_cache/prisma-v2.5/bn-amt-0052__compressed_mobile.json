@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0052__compressed_mobile",
+ "transcript": "আমার অ্যাকাউন্টে সত্তর হাজার টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15985965728759766,
+ "end_to_end_latency": 0.16103124618530273,
+ "_meta": {
+  "clip_id": "bn-amt-0052",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার অ্যাকাউন্টে সত্তর হাজার টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

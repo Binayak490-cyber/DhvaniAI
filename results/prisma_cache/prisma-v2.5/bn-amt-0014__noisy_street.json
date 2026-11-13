@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0014__noisy_street",
+ "transcript": "আমাকে ত্রিশ হাজার পাঁচশো না না তেরো হাজার পাঁচশো টাকা পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17400383949279785,
+ "end_to_end_latency": 0.1752336025238037,
+ "_meta": {
+  "clip_id": "bn-amt-0014",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 5.12,
+  "text": "আমাকে ত্রিশ হাজার পাঁচশো... না না, তেরো হাজার পাঁচশো টাকা পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

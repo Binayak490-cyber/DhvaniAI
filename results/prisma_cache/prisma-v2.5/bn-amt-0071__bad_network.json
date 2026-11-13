@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0071__bad_network",
+ "transcript": "আমাকে আশি হাজার টাকা ট্রান্সফার করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08510756492614746,
+ "end_to_end_latency": 0.08612442016601562,
+ "_meta": {
+  "clip_id": "bn-amt-0071",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "আমাকে আশি হাজার টাকা ট্রান্সফার করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

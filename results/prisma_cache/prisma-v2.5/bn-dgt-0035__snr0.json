@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dgt-0035__snr0",
+ "transcript": "আমার ওটিপি এক সাত আট চার চার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11047124862670898,
+ "end_to_end_latency": 0.11154580116271973,
+ "_meta": {
+  "clip_id": "bn-dgt-0035",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "আমার ওটিপি এক সাত চার চার",
+  "model": "prisma-v2.5"
+ }
+}

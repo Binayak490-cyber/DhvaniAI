@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-yes-0009__snr0",
+ "transcript": "না",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10534358024597168,
+ "end_to_end_latency": 0.10639476776123047,
+ "_meta": {
+  "clip_id": "bn-yes-0009",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 1.76,
+  "text": "না, দরকার নেই",
+  "model": "prisma-v2.5"
+ }
+}

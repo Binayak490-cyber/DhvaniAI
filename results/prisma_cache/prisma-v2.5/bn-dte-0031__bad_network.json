@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0031__bad_network",
+ "transcript": "আমার পরের কিস্তি সাতই জুন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17206239700317383,
+ "end_to_end_latency": 0.17311573028564453,
+ "_meta": {
+  "clip_id": "bn-dte-0031",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "আমার পরের কিস্তি সাতই জুন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0025__noisy_street",
+ "transcript": "मुझे पंद्रह हजार रुपये ट्रांसफर करने हैं",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1382737159729004,
+ "end_to_end_latency": 0.1393129825592041,
+ "_meta": {
+  "clip_id": "hi-amt-0025",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मुझे पंद्रह हज़ार रुपये ट्रांसफर करने हैं",
+  "model": "prisma-v2.5"
+ }
+}

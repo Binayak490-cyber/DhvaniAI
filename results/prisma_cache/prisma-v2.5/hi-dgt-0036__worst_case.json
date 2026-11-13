@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0036__worst_case",
+ "transcript": "मेरा बिल दो पाँच एक आठ आठ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05819201469421387,
+ "end_to_end_latency": 0.05956625938415527,
+ "_meta": {
+  "clip_id": "hi-dgt-0036",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "मेरा पिन कोड पांच एक आठ आठ चार चार है",
+  "model": "prisma-v2.5"
+ }
+}

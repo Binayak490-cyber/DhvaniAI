@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0029__snr5",
+ "transcript": "আমার চৌঠা সেপ্টেম্বর অ্যাপয়েন্টমেন্ট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11125063896179199,
+ "end_to_end_latency": 0.11232137680053711,
+ "_meta": {
+  "clip_id": "bn-dte-0029",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার চৌঠা সেপ্টেম্বর অ্যাপয়েন্টমেন্ট চাই",
+  "model": "prisma-v2.5"
+ }
+}

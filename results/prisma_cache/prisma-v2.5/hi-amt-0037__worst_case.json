@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0037__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10538220405578613,
+ "end_to_end_latency": 0.10667991638183594,
+ "_meta": {
+  "clip_id": "hi-amt-0037",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "मुझे अपने भाई को सत्रह हज़ार पांच सौ रुपये भेजने हैं",
+  "model": "prisma-v2.5"
+ }
+}

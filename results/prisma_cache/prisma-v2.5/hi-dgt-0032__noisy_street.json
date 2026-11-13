@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0032__noisy_street",
+ "transcript": "मेरा अकाउंट नंबर एक तीन छह दो सात शून्य है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1625230312347412,
+ "end_to_end_latency": 0.1638028621673584,
+ "_meta": {
+  "clip_id": "hi-dgt-0032",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 5.52,
+  "text": "मेरा अकाउंट नंबर एक तीन छह दो सात शून्य है",
+  "model": "prisma-v2.5"
+ }
+}

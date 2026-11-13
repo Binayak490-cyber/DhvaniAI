@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0019__bad_network",
+ "transcript": "मेरा अकाउंट नंबर सात नौ नौ दो दो नौ है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11331844329833984,
+ "end_to_end_latency": 0.11452555656433105,
+ "_meta": {
+  "clip_id": "hi-dgt-0019",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "मेरा अकाउंट नंबर सात नौ नौ दो दो नौ है",
+  "model": "prisma-v2.5"
+ }
+}

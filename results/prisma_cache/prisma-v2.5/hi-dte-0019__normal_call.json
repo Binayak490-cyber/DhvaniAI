@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0019__normal_call",
+ "transcript": "मेरी अगली किस्त सात फरवरी को है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.061687469482421875,
+ "end_to_end_latency": 0.06278705596923828,
+ "_meta": {
+  "clip_id": "hi-dte-0019",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "मेरी अगली किस्त सात फरवरी को है",
+  "model": "prisma-v2.5"
+ }
+}

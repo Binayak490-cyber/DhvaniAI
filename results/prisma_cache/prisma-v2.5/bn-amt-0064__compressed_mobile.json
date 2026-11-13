@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0064__compressed_mobile",
+ "transcript": "মানে পাঁচ লাখ টাকা জমা করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08176875114440918,
+ "end_to_end_latency": 0.08295130729675293,
+ "_meta": {
+  "clip_id": "bn-amt-0064",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "মানে... পাঁচ লাখ টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

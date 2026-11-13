@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0024__noisy_street",
+ "transcript": "नहीं यह गलत है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11906147003173828,
+ "end_to_end_latency": 0.12008857727050781,
+ "_meta": {
+  "clip_id": "hi-yes-0024",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "नहीं, यह गलत है",
+  "model": "prisma-v2.5"
+ }
+}

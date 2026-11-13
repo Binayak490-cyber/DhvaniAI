@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0009__snr5",
+ "transcript": "মানে পনেরো হাজার টাকা জমা করতে হয়",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11835956573486328,
+ "end_to_end_latency": 0.11949348449707031,
+ "_meta": {
+  "clip_id": "bn-amt-0009",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.28,
+  "text": "মানে... পনেরো হাজার টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0040__snr5",
+ "transcript": "मेरा ओ टी पी सात एक तीन है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11237382888793945,
+ "end_to_end_latency": 0.11361932754516602,
+ "_meta": {
+  "clip_id": "hi-dgt-0040",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मेरा ओटीपी सात छह छह तीन है",
+  "model": "prisma-v2.5"
+ }
+}

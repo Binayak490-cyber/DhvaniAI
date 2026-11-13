@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dte-0022__snr20",
+ "transcript": "पेमेंट की आखिरी तारीख पंद्रह मई है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10565423965454102,
+ "end_to_end_latency": 0.10689234733581543,
+ "_meta": {
+  "clip_id": "hi-dte-0022",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "पेमेंट की आखिरी तारीख पंद्रह मई है",
+  "model": "prisma-v2.5"
+ }
+}

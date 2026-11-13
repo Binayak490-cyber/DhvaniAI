@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dte-0034__snr20",
+ "transcript": "আমার পরের কিস্তি দোসরা জুন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0792698860168457,
+ "end_to_end_latency": 0.08041882514953613,
+ "_meta": {
+  "clip_id": "bn-dte-0034",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 1.84,
+  "text": "আমার পরের কিস্তি দোসরা জুন",
+  "model": "prisma-v2.5"
+ }
+}

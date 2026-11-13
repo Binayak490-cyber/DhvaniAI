@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0001__compressed_mobile",
+ "transcript": "कृपया तेरह हज़ार पाँच सौ रुपए का भुगतान कर दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0691382884979248,
+ "end_to_end_latency": 0.07017302513122559,
+ "_meta": {
+  "clip_id": "hi-amt-0001",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 3.44,
+  "text": "कृपया तेरह हज़ार पांच सौ रुपये का भुगतान कर दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

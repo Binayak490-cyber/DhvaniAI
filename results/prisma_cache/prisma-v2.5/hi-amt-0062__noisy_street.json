@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0062__noisy_street",
+ "transcript": "मुझे तेरह हज़ार पांच सौ रुपए का लोन चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11533284187316895,
+ "end_to_end_latency": 0.11643004417419434,
+ "_meta": {
+  "clip_id": "hi-amt-0062",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मुझे तेरह हज़ार पांच सौ रुपये का लोन चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0048__normal_call",
+ "transcript": "मेरे खाते में सत्तर हजार रुपये जमा करवा दीजिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0778963565826416,
+ "end_to_end_latency": 0.07897830009460449,
+ "_meta": {
+  "clip_id": "hi-amt-0048",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "मेरे खाते में सत्तर हज़ार रुपये जमा करवा दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

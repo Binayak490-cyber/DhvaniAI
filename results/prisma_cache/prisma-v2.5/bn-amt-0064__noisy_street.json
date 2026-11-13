@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0064__noisy_street",
+ "transcript": "মানে পাঁচ লাখ টাকা জমা করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09254145622253418,
+ "end_to_end_latency": 0.09362244606018066,
+ "_meta": {
+  "clip_id": "bn-amt-0064",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "মানে... পাঁচ লাখ টাকা জমা করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

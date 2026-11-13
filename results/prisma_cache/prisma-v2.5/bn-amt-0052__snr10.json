@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0052__snr10",
+ "transcript": "আমার অ্যাকাউন্টে সত্তর হাজার টাকা জমা করে দিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11086082458496094,
+ "end_to_end_latency": 0.11191272735595703,
+ "_meta": {
+  "clip_id": "bn-amt-0052",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "আমার অ্যাকাউন্টে সত্তর হাজার টাকা জমা করে দিন",
+  "model": "prisma-v2.5"
+ }
+}

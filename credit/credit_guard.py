@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
 """
 credit_guard.py - Project DHVANI Credit Budget Guard (P3)
-Enforces Gnani 5,000 credit ceiling with strict thresholds:
-- 85% (4,250 credits): Warning threshold
-- 95% (4,750 credits): Hard stop error (preserves 5% survival buffer for demo/video re-runs)
+Enforces the team's shared Gnani credit pool (2 API keys x 5,000 = 10,000; Gnani confirmed
+by email on 2026-10-13 that the team may use the collective pool) with strict thresholds:
+- 85%: Warning threshold
+- 95%: Hard stop error (preserves 5% survival buffer for demo/video re-runs)
+Override the pool with env var DHVANI_TOTAL_BUDGET.
 """
 
 import os
@@ -17,9 +19,15 @@ from typing import Optional, Tuple, Dict, Any
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
 logger = logging.getLogger("CreditGuard")
 
-TOTAL_BUDGET: int = 5000
-WARN_THRESHOLD: float = 0.85   # 4,250 credits
-HARD_STOP_THRESHOLD: float = 0.95  # 4,750 credits (5% emergency reserve)
+TOTAL_BUDGET: float = float(os.environ.get("DHVANI_TOTAL_BUDGET", 10000))
+WARN_THRESHOLD: float = 0.85
+HARD_STOP_THRESHOLD: float = 0.95  # 5% emergency reserve
+
+# The API does not report per-call cost, so spend is ESTIMATED from audio minutes.
+# Measured 2026-11-13 on app.gnani.ai/voice/usage: STT ~0.4/min (Rs0.02 per 3 s clip), TTS ~2/min; rounded up.
+# (env vars DHVANI_TTS_RATE / DHVANI_STT_RATE = credits per minute of audio).
+TTS_CREDITS_PER_MIN: float = float(os.environ.get("DHVANI_TTS_RATE", 2.5))
+STT_CREDITS_PER_MIN: float = float(os.environ.get("DHVANI_STT_RATE", 0.5))
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
 CREDIT_LOG_PATH = REPO_ROOT / "credit" / "credit_log.csv"
@@ -103,14 +111,17 @@ def log_credit_spend(
     units: float,
     credits_used: float,
     note: str = "",
-    log_path: Optional[Path] = None
+    log_path: Optional[Path] = None,
+    enforce: bool = True,
 ) -> None:
     """
     Checks budget allowance and records API credit usage into credit_log.csv.
+    Pass enforce=False when logging a call that has ALREADY been paid for: the
+    spend must be recorded even if it crosses the threshold (check before calling).
     """
     path = log_path or CREDIT_LOG_PATH
-    # Enforce guard check first
-    check_credit_allowance(credits_to_spend=credits_used, log_path=path)
+    if enforce:
+        check_credit_allowance(credits_to_spend=credits_used, log_path=path)
 
     # Ensure parent directory exists
     path.parent.mkdir(parents=True, exist_ok=True)

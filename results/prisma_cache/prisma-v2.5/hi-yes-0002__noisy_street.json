@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0002__noisy_street",
+ "transcript": "जी ठीक है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12998080253601074,
+ "end_to_end_latency": 0.13103127479553223,
+ "_meta": {
+  "clip_id": "hi-yes-0002",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.28,
+  "text": "जी, ठीक है",
+  "model": "prisma-v2.5"
+ }
+}

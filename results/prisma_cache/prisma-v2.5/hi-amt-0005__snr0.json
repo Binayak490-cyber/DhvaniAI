@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0005__snr0",
+ "transcript": "मुझे सोलह हज़ार पांच सौ रुपए का लोन चाहिए था",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13005495071411133,
+ "end_to_end_latency": 0.13107800483703613,
+ "_meta": {
+  "clip_id": "hi-amt-0005",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "मुझे सोलह हज़ार पांच सौ रुपये का लोन चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

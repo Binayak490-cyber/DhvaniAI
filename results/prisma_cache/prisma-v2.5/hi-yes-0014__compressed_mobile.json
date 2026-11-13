@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-yes-0014__compressed_mobile",
+ "transcript": "जी नहीं रहने दीजिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.6005747318267822,
+ "end_to_end_latency": 0.601581335067749,
+ "_meta": {
+  "clip_id": "hi-yes-0014",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.52,
+  "text": "जी नहीं, रहने दीजिए",
+  "model": "prisma-v2.5"
+ }
+}

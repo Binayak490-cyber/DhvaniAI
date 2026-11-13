@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0033__clean",
+ "transcript": "আমার অ্যাকাউন্ট থেকে চোদ্দোশো টাকা কেটে গেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15276575088500977,
+ "end_to_end_latency": 0.15401029586791992,
+ "_meta": {
+  "clip_id": "bn-amt-0033",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার অ্যাকাউন্ট থেকে চোদ্দশো টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0078__snr20",
+ "transcript": "আমার আঠারো হাজার পাঁচশো টাকার লোন দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15253496170043945,
+ "end_to_end_latency": 0.15376043319702148,
+ "_meta": {
+  "clip_id": "bn-amt-0078",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "আমার আঠারো হাজার পাঁচশো টাকার লোন দরকার",
+  "model": "prisma-v2.5"
+ }
+}

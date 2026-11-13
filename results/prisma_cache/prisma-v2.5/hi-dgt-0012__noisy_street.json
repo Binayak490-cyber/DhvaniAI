@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dgt-0012__noisy_street",
+ "transcript": "मेरा पिन कोड नौ शून्य आठ चार पांच दो है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11219024658203125,
+ "end_to_end_latency": 0.11344385147094727,
+ "_meta": {
+  "clip_id": "hi-dgt-0012",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 4.32,
+  "text": "मेरा पिन कोड नौ शून्य आठ चार पांच दो है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0043__snr5",
+ "transcript": "আমার অ্যাকাউন্ট থেকে আশি হাজার টাকা কেটে গেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10190987586975098,
+ "end_to_end_latency": 0.10297155380249023,
+ "_meta": {
+  "clip_id": "bn-amt-0043",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.48,
+  "text": "আমার অ্যাকাউন্ট থেকে আশি হাজার টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-amt-0062__clean",
+ "transcript": "मुझे तेरह हज़ार पांच सौ रुपये का लोन चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07208943367004395,
+ "end_to_end_latency": 0.0734102725982666,
+ "_meta": {
+  "clip_id": "hi-amt-0062",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "मुझे तेरह हज़ार पांच सौ रुपये का लोन चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

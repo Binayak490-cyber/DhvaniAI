@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-amt-0049__bad_network",
+ "transcript": "আমার অ্যাকাউন্ট থেকে সতেরোশো টাকা কেটে গেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06469917297363281,
+ "end_to_end_latency": 0.0656585693359375,
+ "_meta": {
+  "clip_id": "bn-amt-0049",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার অ্যাকাউন্ট থেকে সতেরোশো টাকা কেটে গেছে",
+  "model": "prisma-v2.5"
+ }
+}
