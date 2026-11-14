@@ -26,7 +26,8 @@ sys.path.insert(0, str(REPO_ROOT / "scripts"))
 sys.path.insert(0, str(REPO_ROOT / "credit"))
 
 import gate as G                                    # noqa: E402
-from build_manifest import amount_words             # noqa: E402
+from followup import followup_text                   # noqa: E402
+import hashlib                                       # noqa: E402
 
 DEMO = REPO_ROOT / "demo"
 AUDIO = DEMO / "audio"
@@ -37,11 +38,9 @@ LABELS = {"clean": "Studio clean", "normal_call": "Normal call (G.711)", "compre
           "noisy_street": "Noisy street (10 dB)", "bad_network": "Bad network (packet loss)",
           "snr20": "Light noise (20 dB)", "snr10": "Street noise (10 dB)", "snr5": "Loud noise (5 dB)",
           "snr0": "Noise = voice (0 dB)", "worst_case": "Worst case"}
-READBACK = {
-    "hi": ("क्या आपने {A} रुपये कहा?", "माफ़ कीजिए, क्या आप रकम दोबारा बता सकते हैं?"),
-    "bn": ("আপনি কি {A} টাকা বললেন?", "দুঃখিত, আপনি কি টাকার পরিমাণটা আবার বলবেন?"),
-}
-SHOWCASE_PER_LANG = 4
+# showcase slots per language: (entity types, how many) - "any number that matters"
+SHOWCASE_SLOTS = [(("money_amount",), 2), (("quantity",), 2), (("digit_string", "phone_number"), 1),
+                  (("date",), 1), (("yes_no",), 1)]
 
 
 def to_mp3(src: Path, dst: Path) -> None:
@@ -69,10 +68,11 @@ def main() -> None:
     langs = sorted({r["language"] for r in rows})
     showcase = []
     for lang in langs:
+      for types, k in SHOWCASE_SLOTS:
         cands = []
         for cid, conds in by_clip.items():
             m = manifest[cid]
-            if m["language"] != lang or m["entity_type"] != "money_amount" or not all(c in conds for c in SLIDER):
+            if m["language"] != lang or m["entity_type"] not in types or not all(c in conds for c in SLIDER):
                 continue
             if conds["clean"]["entity_correct"] != "True":
                 continue
@@ -87,7 +87,7 @@ def main() -> None:
             # prefer: gate catches a wrong (not empty) value > any wrong value > designed pair > breaks earliest
             cands.append((not caught, not nonempty_wrong, not pair_hit, first_bad, cid))
         cands.sort()
-        showcase += [c[-1] for c in cands[:SHOWCASE_PER_LANG]]
+        showcase += [c[-1] for c in cands[:k]]
 
     # ---- audio + read-backs
     api_key = None
@@ -102,15 +102,16 @@ def main() -> None:
         for c in SLIDER:
             r = by_clip[cid][c]
             to_mp3(DEGRADED / f"{cid}__{c}.wav", AUDIO / f"{cid}__{c}.mp3")
-            rb_file = None
-            if r["gate_reasons"] and api_key:
-                pred = r["entity_pred"]
-                ask, repeat = READBACK[m["language"]]
-                text = ask.format(A=amount_words(int(pred), m["language"])) if pred and pred.isdigit() and int(pred) < 10_000_000 else repeat
-                name = f"readback_{m['language']}_{pred or 'repeat'}.mp3"
+            rb_file, fu = None, None
+            if r["gate_reasons"]:
+                kind, text, gloss = followup_text(m["entity_type"], r["entity_pred"], m["language"],
+                                                  r["gate_reasons"], is_dose=m.get("domain") == "healthcare")
+                fu = {"kind": kind, "text": text, "gloss": gloss}
+            if fu and api_key:
+                name = f"followup_{m['language']}_{hashlib.sha1(fu['text'].encode()).hexdigest()[:10]}.mp3"
                 if not (AUDIO / name).exists():
                     check_credit_allowance(0.1)
-                    wav = synthesize(text, m["language"], "Shivani", api_key, model="timbre-v3.0")
+                    wav = synthesize(fu["text"], m["language"], "Shivani", api_key, model="timbre-v3.0")
                     tmp = AUDIO / (name + ".wav")
                     tmp.write_bytes(wav)
                     to_mp3(tmp, AUDIO / name)
@@ -121,8 +122,10 @@ def main() -> None:
             steps.append({"condition": c, "label": LABELS[c], "audio": f"audio/{cid}__{c}.mp3",
                           "transcript": r["prisma_text"], "pred": r["entity_pred"], "correct": r["entity_correct"] == "True",
                           "gate": bool(r["gate_reasons"]), "reasons": r["gate_reasons"], "readback": rb_file,
+                          "followup": fu,
                           "snr": r["snr"], "loss": r["loss"]})
         clips.append({"id": cid, "language": m["language"], "text": m["text"], "value": m["entity_value"],
+                      "type": m["entity_type"], "domain": m.get("domain"),
                       "confusable_with": m.get("confusable_with"), "steps": steps})
 
     # ---- report card

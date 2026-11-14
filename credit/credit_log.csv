@@ -5522,3 +5522,24 @@ timestamp,who,endpoint,units,credits_used,note
 2026-11-14T11:10:47.228400+00:00,binayak,prisma_stt,0.064,0.032,key A bn-dos-0020__snr5 est
 2026-11-14T11:10:47.431522+00:00,binayak,prisma_stt,0.064,0.032,key A bn-dos-0020__snr0 est
 2026-11-14T11:10:57.436420+00:00,binayak,prisma_stt,0.0507,0.025,key A bn-dos-0002__normal_call est
+2026-11-14T14:34:13.326130+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_c32c4a6e3f.mp3 est
+2026-11-14T14:34:15.618056+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_b7ce74dca5.mp3 est
+2026-11-14T14:34:16.903344+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_1caf6526fa.mp3 est
+2026-11-14T14:34:18.826499+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_562bb1352e.mp3 est
+2026-11-14T14:34:20.331195+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_449111bb15.mp3 est
+2026-11-14T14:34:23.060743+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_225133c1f2.mp3 est
+2026-11-14T14:34:26.618432+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_dcc7db94e4.mp3 est
+2026-11-14T14:34:29.086814+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_fb62eeb6c4.mp3 est
+2026-11-14T14:34:30.481415+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_25fad4abf7.mp3 est
+2026-11-14T14:34:33.964723+00:00,demo,timbre_tts,0.05,0.125,readback followup_bn_b7e66ac4c0.mp3 est
+2026-11-14T14:34:35.177107+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_133dfc59be.mp3 est
+2026-11-14T14:34:36.982123+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_7fc82e2c4c.mp3 est
+2026-11-14T14:34:38.496867+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_5cadd84e9d.mp3 est
+2026-11-14T14:34:40.706583+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_e9bebd57c1.mp3 est
+2026-11-14T14:34:42.969719+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_6db7ce884c.mp3 est
+2026-11-14T14:34:45.492154+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_1a7eda81e8.mp3 est
+2026-11-14T14:34:47.358375+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_7490007789.mp3 est
+2026-11-14T14:34:49.798648+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_a2bc9df5e1.mp3 est
+2026-11-14T14:34:52.388298+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_c4752f0601.mp3 est
+2026-11-14T14:34:54.379481+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_dc014b23cb.mp3 est
+2026-11-14T14:34:57.520771+00:00,demo,timbre_tts,0.05,0.125,readback followup_hi_3921ba0efa.mp3 est

@@ -80,6 +80,7 @@
 
   <section class="card" aria-labelledby="demoTitle">
     <h2 id="demoTitle">Move the line from clean to broken</h2>
+    <p class="callout" style="color:var(--muted)">Pick a value — money, dose, account/mobile number, date or yes/no — then drag the slider.</p>
     <div class="row" id="langs" role="group" aria-label="Language"></div>
     <div class="row" id="clips" role="group" aria-label="Sentence" style="margin-top:8px"></div>
 
@@ -149,6 +150,17 @@
   const LANG = { hi: "Hindi", bn: "Bengali" };
   const $ = (id) => document.getElementById(id);
   const rupees = (v) => (v && /^\d+$/.test(v)) ? "₹" + Number(v).toLocaleString("en-IN") : (v || "—");
+  const MON = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  const ICON = { money_amount: "💰", quantity: "💊", digit_string: "🔢", phone_number: "📞", date: "📅", yes_no: "✅" };
+  const fmtVal = (v, t) => {
+    if (!v) return "—";
+    if (t === "money_amount") return rupees(v);
+    if (t === "quantity") return v.replace(" tablet", " tablet(s)");
+    if (t === "digit_string" || t === "phone_number") return v.replace(/(\d)(?=\d)/g, "$1 ");
+    if (t === "date") { const [d, m] = v.split("-"); return `${+d} ${MON[+m - 1] || m}`; }
+    if (t === "yes_no") return v === "yes" ? "YES" : "NO";
+    return v;
+  };
   const pct = (x) => (x * 100).toFixed(x < 0.1 && x > 0 ? 1 : 0) + "%";
   const audio = new Audio();
   const play = (src) => { if (!src) return; audio.pause(); audio.src = src; audio.play().catch(() => {}); };
@@ -188,9 +200,9 @@
   function pickClip(id) {
     clip = D.clips.find(c => c.id === id);
     const cs = D.clips.filter(c => c.language === lang);
-    chips($("clips"), cs.map(c => [c.id, rupees(c.value)]), id, pickClip);
+    chips($("clips"), cs.map(c => [c.id, `${ICON[c.type] || ""} ${fmtVal(c.value, c.type)}`]), id, pickClip);
     $("saidText").textContent = clip.text;
-    $("saidAmt").textContent = rupees(clip.value);
+    $("saidAmt").textContent = fmtVal(clip.value, clip.type);
     $("slider").max = clip.steps.length - 1;
     step = 0; $("slider").value = 0;
     render();
@@ -201,22 +213,26 @@
     $("condLabel").textContent = s.label;
     $("meters").innerHTML = `<span>Estimated SNR: <b>${s.snr.toFixed(0)} dB</b></span><span>Silent gaps: <b>${(s.loss * 100).toFixed(0)}%</b></span>`;
     $("heard").textContent = s.transcript || "(nothing — empty transcript)";
+    const T = clip.type;
     $("heardVal").innerHTML = s.correct
-      ? `<span class="badge ok">${rupees(s.pred)} ✓ correct</span>`
-      : `<span class="badge bad">${s.pred ? rupees(s.pred) : "no amount"} ✗ wrong</span>`;
+      ? `<span class="badge ok">${fmtVal(s.pred, T)} ✓ correct</span>`
+      : `<span class="badge bad">${s.pred ? fmtVal(s.pred, T) : "no value"} ✗ wrong</span>`;
     const g = $("gate");
     g.className = "panel gate " + (s.gate ? "ask" : "go");
-    $("verdict").textContent = s.gate
-      ? (s.pred ? `Ask: “Did you say ${rupees(s.pred)}?”` : "Ask: “Could you repeat the amount?”")
-      : `Proceed with ${rupees(s.pred)}`;
+    if (s.gate && s.followup) {
+      $("verdict").innerHTML = `${s.followup.kind === "confirm" ? "Confirm" : "Ask to repeat"}: “${s.followup.text}”` +
+        `<div style="font-size:14px;font-weight:500;opacity:.8;margin-top:4px">${s.followup.gloss}</div>`;
+    } else {
+      $("verdict").textContent = `Proceed with ${fmtVal(s.pred, T)}`;
+    }
     $("reasons").innerHTML = s.reasons.map(r => `<span>${r}</span>`).join("");
     $("playRb").disabled = !s.readback;
     $("playRb").style.display = s.gate ? "" : "none";
     let out;
-    if (s.correct && !s.gate) out = "✓ Correct amount, no extra question.";
-    else if (s.correct && s.gate) out = "Correct amount — the gate asked anyway (one extra question).";
-    else if (!s.correct && s.gate) out = `✓ Wrong amount caught before any money moved. Without the gate the agent would act on ${s.pred ? rupees(s.pred) : "nothing"}.`;
-    else out = `✗ Missed: the agent would act on ${rupees(s.pred)}.`;
+    if (s.correct && !s.gate) out = "✓ Correct value, no extra question.";
+    else if (s.correct && s.gate) out = "Correct value — the gate asked anyway (one extra question, the caller just says yes).";
+    else if (!s.correct && s.gate) out = `✓ Wrong value caught before anyone acted on it. Without the gate the agent would act on ${s.pred ? fmtVal(s.pred, T) : "nothing"}.`;
+    else out = `✗ Missed: the agent would act on ${fmtVal(s.pred, T)}.`;
     $("outcome").textContent = out;
   }
 
