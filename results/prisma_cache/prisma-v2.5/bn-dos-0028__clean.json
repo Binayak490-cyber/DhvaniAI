@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0028__clean",
+ "transcript": "প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11368560791015625,
+ "end_to_end_latency": 0.11501955986022949,
+ "_meta": {
+  "clip_id": "bn-dos-0028",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

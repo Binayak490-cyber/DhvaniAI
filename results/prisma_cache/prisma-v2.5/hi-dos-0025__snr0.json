@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0025__snr0",
+ "transcript": "पांच नाम पैर फिटनेस",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09671211242675781,
+ "end_to_end_latency": 0.09810709953308105,
+ "_meta": {
+  "clip_id": "hi-dos-0025",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "मुझे पांच मिलीग्राम पैरासिटामोल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

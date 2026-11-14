@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0004__compressed_mobile",
+ "transcript": "ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09561896324157715,
+ "end_to_end_latency": 0.09667611122131348,
+ "_meta": {
+  "clip_id": "bn-dos-0004",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন",
+  "model": "prisma-v2.5"
+ }
+}

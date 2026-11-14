@@ -21,6 +21,7 @@ import argparse
 import csv
 import json
 import random
+import sys
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -48,9 +49,22 @@ HI_MONTHS = ["जनवरी", "फरवरी", "मार्च", "अप्
 BN_MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"]
 
 
+def _full_words(lang: str) -> dict:
+    """0-99 for any number (read-backs can need values the bank never generates, e.g. 35)."""
+    sys.path.insert(0, str(REPO_ROOT))
+    from src.canonicalizer.normalizer import HINDI_NUMBER_WORDS, BENGALI_NUMBER_WORDS
+    src = HINDI_NUMBER_WORDS if lang == "hi" else BENGALI_NUMBER_WORDS
+    full = {}
+    for word, val in src.items():           # first spelling listed = the standard one
+        if isinstance(val, int):
+            full.setdefault(val, word)
+    full.update(HI if lang == "hi" else BN)  # keep the exact spellings used in the corpus
+    return full
+
+
 def amount_words(v: int, lang: str) -> str:
-    """Spoken form of a rupee amount (only the shapes this bank generates)."""
-    W = HI if lang == "hi" else BN
+    """Spoken form of a rupee amount."""
+    W = _full_words(lang)
     lakh, thou, hund = ("लाख", "हज़ार", "सौ") if lang == "hi" else ("লাখ", "হাজার", "শো")
     parts = []
     if v >= 100000:
@@ -175,6 +189,65 @@ def build(lang: str, rng: random.Random) -> list:
     return rows
 
 
+# ---------------------------------------------------------------- "any number that matters" (added 2026-11-14)
+# Healthcare doses, agriculture/commerce quantities, telecom mobile numbers. Built with a
+# SEPARATE seed and appended after the original rows, so every original id/text is unchanged.
+FRAC = {"hi": {0.5: "आधा", 1.5: "डेढ़", 2.5: "ढाई"}, "bn": {0.5: "আধা", 1.5: "দেড়", 2.5: "আড়াই"}}
+UNIT = {"hi": {"mg": "मिलीग्राम", "ml": "एमएल", "kg": "किलो", "litre": "लीटर", "quintal": "क्विंटल"},
+        "bn": {"mg": "মিলিগ্রাম", "ml": "এমএল", "kg": "কেজি", "litre": "লিটার", "quintal": "কুইন্টাল"}}
+BN_COUNT = {1: "একটা", 2: "দুটো", 3: "তিনটে", 10: "দশটা"}
+
+T_EXTRA = {
+    "hi": {
+        "mg": ["डॉक्टर ने {Q} की दवा लिखी है", "मुझे {Q} पैरासिटामोल चाहिए", "दिन में एक बार {Q} की खुराक लेनी है"],
+        "ml": ["बच्चे को {Q} सिरप देना है", "हर बार {Q} दवा पिलानी है"],
+        "tablet": ["डॉक्टर ने सुबह {Q} लेने को कहा है", "रात को {Q} लेनी है"],
+        "kg": ["मुझे {Q} चावल चाहिए", "इस बार {Q} गेहूं भेजना है"],
+        "litre": ["रोज़ {Q} दूध चाहिए", "टैंकर में {Q} डीज़ल भरवाना है"],
+        "quintal": ["इस साल फसल {Q} हुई है", "मंडी में {Q} धान बेचना है"],
+        "mob": ["मेरा मोबाइल नंबर {D} है", "इस नंबर पर कॉल कीजिए {D}"],
+    },
+    "bn": {
+        "mg": ["ডাক্তার {Q} ওষুধ দিয়েছেন", "আমার {Q} প্যারাসিটামল দরকার", "দিনে একবার {Q} ডোজ নিতে হবে"],
+        "ml": ["বাচ্চাকে {Q} সিরাপ দিতে হবে", "প্রতিবার {Q} ওষুধ খাওয়াতে হবে"],
+        "tablet": ["ডাক্তার সকালে {Q} খেতে বলেছেন", "রাতে {Q} খেতে হবে"],
+        "kg": ["আমার {Q} চাল দরকার", "এবার {Q} গম পাঠাতে হবে"],
+        "litre": ["রোজ {Q} দুধ লাগবে", "ট্যাঙ্কারে {Q} ডিজেল ভরতে হবে"],
+        "quintal": ["এই বছর ফসল {Q} হয়েছে", "মান্ডিতে {Q} ধান বিক্রি করতে হবে"],
+        "mob": ["আমার মোবাইল নম্বর {D}", "এই নম্বরে ফোন করুন {D}"],
+    },
+}
+# (unit, values, how many passes over the values) - confusable pairs: 15/50 mg, 1.5/15 ml, 2/10 tablets, 13/30, 14/40
+EXTRA_PLAN = [("mg", [5, 15, 50, 250, 500, 650], 2), ("ml", [0.5, 1.5, 2.5, 5, 15, 50], 2),
+              ("tablet", [1, 2, 3, 10], 2), ("kg", [5, 14, 40, 15, 50], 1),
+              ("litre", [2, 12, 20, 50], 1), ("quintal", [13, 30, 14, 40], 1)]
+
+
+def quantity_words(v, unit: str, lang: str) -> str:
+    if unit == "tablet":
+        return f"{BN_COUNT[v]} ট্যাবলেট" if lang == "bn" else (f"{HI[v]} गोली" if v == 1 else f"{HI[v]} गोलियां")
+    num = FRAC[lang][v] if v in FRAC[lang] else amount_words(int(v), lang)
+    return f"{num} {UNIT[lang][unit]}"
+
+
+def build_extra(lang: str, rng: random.Random) -> list:
+    t, rows = T_EXTRA[lang], []
+    for unit, values, passes in EXTRA_PLAN:
+        kind = "dos" if unit in ("mg", "ml", "tablet") else "qty"
+        for p in range(passes):
+            for i, v in enumerate(values):
+                tpl = t[unit][(i + p) % len(t[unit])]
+                rows.append({"kind": kind, "text": tpl.format(Q=quantity_words(v, unit, lang)),
+                             "entity_type": "quantity", "entity_value": f"{v:g} {unit}",
+                             "hard_case": None, "confusable_with": None, "domain": "healthcare" if kind == "dos" else "agri_commerce"})
+    for k in range(12):
+        s = str(rng.choice([6, 7, 8, 9])) + "".join(str(rng.randrange(10)) for _ in range(9))
+        rows.append({"kind": "mob", "text": t["mob"][k % 2].format(D=digits_words(s, lang)),
+                     "entity_type": "phone_number", "entity_value": s,
+                     "hard_case": None, "confusable_with": None, "domain": "telecom"})
+    return rows
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--langs", default="hi,bn")
@@ -202,6 +275,19 @@ def main() -> None:
                 "split": "calibrate" if voice in VOICES_CAL else "test",
                 "hard_case": r["hard_case"],
                 "confusable_with": r["confusable_with"],
+            })
+        # extra value types: separate seed, appended -> original ids untouched
+        extra = build_extra(lang, random.Random(f"extra-{lang}-2026"))
+        random.Random(f"extra-shuffle-{lang}").shuffle(extra)
+        ecount = {}
+        for i, r in enumerate(extra):
+            ecount[r["kind"]] = ecount.get(r["kind"], 0) + 1
+            voice = (VOICES_CAL + VOICES_TEST)[i % 4]
+            manifest.append({
+                "id": f"{lang}-{r['kind']}-{ecount[r['kind']]:04d}", "language": lang, "text": r["text"],
+                "entity_type": r["entity_type"], "entity_value": r["entity_value"], "voice": voice,
+                "speed": SPEEDS[(i // 4) % 3], "split": "calibrate" if voice in VOICES_CAL else "test",
+                "hard_case": None, "confusable_with": None, "domain": r["domain"],
             })
         if args.review:
             path = REPO_ROOT / "manifests" / f"review_{lang}.csv"

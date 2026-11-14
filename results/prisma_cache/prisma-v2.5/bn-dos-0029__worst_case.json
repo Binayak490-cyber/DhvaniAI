@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0029__worst_case",
+ "transcript": "ট্যাবলেট ট্যাবলেট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12459945678710938,
+ "end_to_end_latency": 0.1257460117340088,
+ "_meta": {
+  "clip_id": "bn-dos-0029",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "রাতে দুটো ট্যাবলেট খেতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

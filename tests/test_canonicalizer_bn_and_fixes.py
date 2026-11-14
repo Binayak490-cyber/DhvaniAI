@@ -88,3 +88,33 @@ class TestRegressions(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class TestQuantities(unittest.TestCase):
+    """Doses and quantities: number + unit (added 2026-11-14)."""
+    def test_quantities(self):
+        from src.canonicalizer.normalizer import canonicalize_quantity as q
+        for inp, exp in [
+            ("डॉक्टर ने पंद्रह मिलीग्राम की दवा लिखी है", "15 mg"),
+            ("बच्चे को डेढ़ एमएल सिरप देना है", "1.5 ml"),
+            ("1.5 ml सिरप", "1.5 ml"),
+            ("500mg पैरासिटामोल", "500 mg"),
+            ("पाँच मिली ग्राम", "5 mg"),
+            ("दस गोलियां", "10 tablet"),
+            ("इस साल फसल तेरह क्विंटल हुई है", "13 quintal"),
+            ("ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন", "2 tablet"),
+            ("ছয়শো পঞ্চাশ মিলিগ্রাম প্যারাসিটামল", "650 mg"),
+            ("আধা এমএল", "0.5 ml"),
+            ("এবার চোদ্দো কেজি গম পাঠাতে হবে", "14 kg"),
+            ("রোজ বিশ লিটার দুধ লাগবে", "20 litre"),
+            ("पचास मिलीग्राम, नहीं, पंद्रह मिलीग्राम", "15 mg"),
+            ("बच्चे को पाँच एम एल सिरप देना है।", "5 ml"),      # Prisma spells "ml" as two letters
+            ("हर बार डेढ़ एम एल दवा पिलानी है।", "1.5 ml"),
+            ("বাচ্চাকে পাঁচ এম এল সিরাপ", "5 ml"),
+        ]:
+            with self.subTest(inp=inp):
+                self.assertEqual(q(inp), exp)
+
+    def test_wrong_unit_is_different(self):
+        from src.canonicalizer.normalizer import canonicalize_quantity as q
+        self.assertNotEqual(q("पंद्रह एमएल"), q("पंद्रह मिलीग्राम"))

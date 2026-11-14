@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0032__normal_call",
+ "transcript": "डॉक्टर ने सुबह एक गोली लेने को कहा है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07684588432312012,
+ "end_to_end_latency": 0.0782928466796875,
+ "_meta": {
+  "clip_id": "hi-dos-0032",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "डॉक्टर ने सुबह एक गोली लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

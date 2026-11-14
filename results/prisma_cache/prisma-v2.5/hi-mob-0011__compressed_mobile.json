@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0011__compressed_mobile",
+ "transcript": "इस नंबर पर कॉल कीजिए, छह शून्य छह सात पांच पांच सात तीन शून्य नौ।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1263718605041504,
+ "end_to_end_latency": 0.12758278846740723,
+ "_meta": {
+  "clip_id": "hi-mob-0011",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 4.0,
+  "text": "इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ",
+  "model": "prisma-v2.5"
+ }
+}

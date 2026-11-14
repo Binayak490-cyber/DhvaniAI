@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0005__noisy_street",
+ "transcript": "আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06392836570739746,
+ "end_to_end_latency": 0.06508660316467285,
+ "_meta": {
+  "clip_id": "bn-mob-0005",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 5.2,
+  "text": "আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট",
+  "model": "prisma-v2.5"
+ }
+}

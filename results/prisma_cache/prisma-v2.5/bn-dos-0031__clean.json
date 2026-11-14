@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0031__clean",
+ "transcript": "আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11895895004272461,
+ "end_to_end_latency": 0.12030744552612305,
+ "_meta": {
+  "clip_id": "bn-dos-0031",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

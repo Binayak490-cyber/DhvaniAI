@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0019__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11640620231628418,
+ "end_to_end_latency": 0.11767840385437012,
+ "_meta": {
+  "clip_id": "bn-dos-0019",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.88,
+  "text": "বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

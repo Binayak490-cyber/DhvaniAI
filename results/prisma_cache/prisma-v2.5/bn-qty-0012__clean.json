@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0012__clean",
+ "transcript": "ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1136326789855957,
+ "end_to_end_latency": 0.11505270004272461,
+ "_meta": {
+  "clip_id": "bn-qty-0012",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

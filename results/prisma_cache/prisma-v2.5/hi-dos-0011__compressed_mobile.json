@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0011__compressed_mobile",
+ "transcript": "रात को एक गोली लेनी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11259245872497559,
+ "end_to_end_latency": 0.11392354965209961,
+ "_meta": {
+  "clip_id": "hi-dos-0011",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 1.6,
+  "text": "रात को एक गोली लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

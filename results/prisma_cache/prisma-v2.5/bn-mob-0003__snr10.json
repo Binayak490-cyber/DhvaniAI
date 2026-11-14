@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0003__snr10",
+ "transcript": "এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.18401169776916504,
+ "end_to_end_latency": 0.18562722206115723,
+ "_meta": {
+  "clip_id": "bn-mob-0003",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 8.72,
+  "text": "এই নম্বরে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন",
+  "model": "prisma-v2.5"
+ }
+}

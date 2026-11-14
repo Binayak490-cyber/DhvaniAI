@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0008__compressed_mobile",
+ "transcript": "আমার পাঁচ কেজি চাল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1112070083618164,
+ "end_to_end_latency": 0.11240839958190918,
+ "_meta": {
+  "clip_id": "bn-qty-0008",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 1.84,
+  "text": "আমার পাঁচ কেজি চাল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

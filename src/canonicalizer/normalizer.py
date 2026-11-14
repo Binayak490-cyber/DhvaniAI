@@ -46,7 +46,7 @@ HINDI_NUMBER_WORDS: Dict[str, int] = _folded({
     "सत्तर": 70, "इकहत्तर": 71, "बहत्तर": 72, "तिहत्तर": 73, "चौहत्तर": 74, "पचहत्तर": 75, "छिहत्तर": 76, "सतहत्तर": 77, "अठहत्तर": 78, "उन्नासी": 79, "उनासी": 79,
     "अस्सी": 80, "इक्यासी": 81, "बयासी": 82, "तिरासी": 83, "चौरासी": 84, "पचासी": 85, "छियासी": 86, "सत्तासी": 87, "अट्ठासी": 88, "नवासी": 89,
     "नब्बे": 90, "इक्यानवे": 91, "बानवे": 92, "तिरानवे": 93, "चौरानवे": 94, "पंचानवे": 95, "पचानवे": 95, "छियानवे": 96, "सत्तानवे": 97, "अट्ठानवे": 98, "निन्यानवे": 99,
-    "डेढ़": 1.5, "ढाई": 2.5,   # डेढ़ हज़ार = 1500, ढाई सौ = 250
+    "डेढ़": 1.5, "ढाई": 2.5, "आधा": 0.5, "आधी": 0.5,   # डेढ़ हज़ार = 1500, ढाई सौ = 250
 })
 
 BENGALI_NUMBER_WORDS: Dict[str, int] = {
@@ -62,7 +62,7 @@ BENGALI_NUMBER_WORDS: Dict[str, int] = {
     "সত্তর": 70, "একাত্তর": 71, "বাহাত্তর": 72, "তিয়াত্তর": 73, "চুয়াত্তর": 74, "পঁচাত্তর": 75, "ছিয়াত্তর": 76, "সাতাত্তর": 77, "আটাত্তর": 78, "ঊনআশি": 79,
     "আশি": 80, "একাশি": 81, "বিরাশি": 82, "তিরাশি": 83, "চুরাশি": 84, "পঁচাশি": 85, "ছিয়াশি": 86, "সাতাশি": 87, "অষ্টাশি": 88, "ঊননব্বই": 89,
     "নব্বই": 90, "একানব্বই": 91, "বিরানব্বই": 92, "তিরানব্বই": 93, "চুরানব্বই": 94, "পঁচানব্বই": 95, "ছিয়ানব্বই": 96, "সাতানব্বই": 97, "আটানব্বই": 98, "নিরানব্বই": 99,
-    "দেড়": 1.5, "আড়াই": 2.5,   # one-and-a-half / two-and-a-half (দেড়শো = 150, আড়াই হাজার = 2500)
+    "দেড়": 1.5, "আড়াই": 2.5, "আধা": 0.5, "আধ": 0.5,   # one-and-a-half / two-and-a-half (দেড়শো = 150, আড়াই হাজার = 2500)
 }
 BENGALI_NUMBER_WORDS = {unicodedata.normalize("NFC", k): v for k, v in BENGALI_NUMBER_WORDS.items()}
 # Bengali ordinal day names used in dates ("পয়লা বৈশাখ", "তেসরা মার্চ")
@@ -107,7 +107,7 @@ MONTHS: Dict[str, str] = _folded({
 })
 MONTHS = {unicodedata.normalize("NFC", k): v for k, v in MONTHS.items()}
 
-DIGIT_WORDS: Dict[str, str] = {k: str(v) for k, v in ALL_NUMBER_WORDS.items() if 0 <= v <= 9}
+DIGIT_WORDS: Dict[str, str] = {k: str(v) for k, v in ALL_NUMBER_WORDS.items() if isinstance(v, int) and 0 <= v <= 9}
 
 NO_CUES = {_fold(w) for w in ["नहीं", "नही", "ना", "मत", "गलत", "ग़लत", "no", "nope", "cancel", "wrong", "कैंसिल", "कैंसल", "रद्द",
                               "না", "নয়", "নয়", "ভুল", "ନାହିଁ", "ନା"]}
@@ -115,7 +115,7 @@ YES_CUES = {_fold(w) for w in ["हाँ", "हां", "हा", "जी", "�
                                "confirm", "হ্যাঁ", "হাঁ", "হ্যা", "ঠিক", "অবশ্যই", "সঠিক", "ହଁ"]}
 
 # Bengali case/emphasis suffixes that can stick to numbers/months ("পনেরোই", "আগস্টে", "পাঁচটা")
-BN_SUFFIXES = ("ের", "ে", "ই", "টা", "টি", "তে")
+BN_SUFFIXES = ("ের", "ে", "ই", "টা", "টি", "টো", "টে", "তে")  # টো/টে: counting words (দুটো, তিনটে)
 
 
 # ---------------- basic helpers ----------------
@@ -165,8 +165,8 @@ def _num_token(token: str):
     return None
 
 
-def parse_words_to_number(tokens: List[str]) -> Optional[int]:
-    """Parses ONE run of number tokens ('पंद्रह हज़ार पांच सौ') into an integer."""
+def parse_words_to_value(tokens: List[str]) -> Optional[float]:
+    """Parses ONE run of number tokens into a number, keeping halves (डेढ़ = 1.5)."""
     total, current, found = 0, 0, False
     for token in tokens:
         kind = _num_token(token)
@@ -183,7 +183,13 @@ def parse_words_to_number(tokens: List[str]) -> Optional[int]:
             else:
                 current = (current if current > 0 else 1) * mult
     total += current
-    return int(round(total)) if found else None
+    return total if found else None
+
+
+def parse_words_to_number(tokens: List[str]) -> Optional[int]:
+    """Parses ONE run of number tokens ('पंद्रह हज़ार पांच सौ') into an integer."""
+    v = parse_words_to_value(tokens)
+    return int(round(v)) if v is not None else None
 
 
 def _number_runs(tokens: List[str]) -> List[dict]:
@@ -295,6 +301,78 @@ def canonicalize_date(raw_text: str) -> Optional[str]:
     return None
 
 
+# ---------------- units (doses, quantities) ----------------
+UNIT_WORDS: Dict[str, str] = _folded({
+    # milligram
+    "मिलीग्राम": "mg", "मिलिग्राम": "mg", "एमजी": "mg", "mg": "mg", "milligram": "mg", "milligrams": "mg",
+    "মিলিগ্রাম": "mg", "এমজি": "mg",
+    # millilitre (Hindi/Bengali "मिली"/"মিলি" alone means ml in speech)
+    "एमएल": "ml", "मिलीलीटर": "ml", "मिलिलीटर": "ml", "मिली": "ml", "ml": "ml", "millilitre": "ml", "milliliter": "ml",
+    "এমএল": "ml", "মিলিলিটার": "ml", "মিলি": "ml",
+    # tablets
+    "गोली": "tablet", "गोलियां": "tablet", "गोलियाँ": "tablet", "टैबलेट": "tablet", "टेबलेट": "tablet",
+    "tablet": "tablet", "tablets": "tablet", "ট্যাবলেট": "tablet", "বড়ি": "tablet",
+    # kilogram
+    "किलो": "kg", "किलोग्राम": "kg", "केजी": "kg", "kg": "kg", "kilo": "kg", "kilogram": "kg",
+    "কেজি": "kg", "কিলো": "kg", "কিলোগ্রাম": "kg",
+    # litre
+    "लीटर": "litre", "लिटर": "litre", "litre": "litre", "liter": "litre", "litres": "litre", "l": "litre", "লিটার": "litre",
+    # quintal
+    "क्विंटल": "quintal", "कुंतल": "quintal", "quintal": "quintal", "কুইন্টাল": "quintal",
+})
+UNIT_WORDS = {unicodedata.normalize("NFC", k): v for k, v in UNIT_WORDS.items()}
+_UNIT_PAIRS = {("मिली", "ग्राम"): "mg", ("मिली", "लीटर"): "ml", ("মিলি", "গ্রাম"): "mg", ("মিলি", "লিটার"): "ml",
+               # spelled-out abbreviations, as Prisma writes them: "एम एल", "এম জি", "के जी"
+               ("एम", "एल"): "ml", ("एम", "जी"): "mg", ("के", "जी"): "kg",
+               ("এম", "এল"): "ml", ("এম", "জি"): "mg", ("কে", "জি"): "kg",
+               ("m", "l"): "ml", ("m", "g"): "mg", ("k", "g"): "kg"}
+
+
+def _unit_of(token: str, nxt: str = "") -> Optional[str]:
+    if (token, nxt) in _UNIT_PAIRS:
+        return _UNIT_PAIRS[(token, nxt)]
+    for c in _strip_bn(token):
+        if c in UNIT_WORDS:
+            return UNIT_WORDS[c]
+    return None
+
+
+def _fmt(v: float) -> str:
+    return str(int(v)) if float(v).is_integer() else f"{v:g}"
+
+
+def canonicalize_quantity(raw_text: str) -> Optional[str]:
+    """
+    Number + unit, e.g. 'पंद्रह मिलीग्राम' -> '15 mg', 'ডেড় এমএল' -> '1.5 ml',
+    'দুটো ট্যাবলেট' -> '2 tablet', '13 क्विंटल' -> '13 quintal'. Wrong number OR wrong
+    unit is an error. With several, the LAST one wins (self-corrections).
+    """
+    if not raw_text:
+        return None
+    text = _prep(raw_text)
+    text = re.sub(r"(\d)(mg|ml|kg)\b", r"\1 \2", text)
+    found = None
+    # digits with optional decimal, e.g. "1.5 ml", "500 mg"
+    for m in re.finditer(r"(\d+(?:\.\d+)?)\s*([^\s\d.,।]+)(?:\s+([^\s\d.,।]+))?", text):
+        u = _unit_of(m.group(2), m.group(3) or "")
+        if u:
+            found = (m.start(), f"{_fmt(float(m.group(1)))} {u}")
+    tokens = tokenize_words(text)
+    for i, t in enumerate(tokens):
+        u = _unit_of(t, tokens[i + 1] if i + 1 < len(tokens) else "")
+        if not u:
+            continue
+        j = i
+        while j > 0 and _num_token(tokens[j - 1]) is not None:
+            j -= 1
+        # pure digit runs were already read (with decimals) by the regex above
+        if j < i and not all(tok.isdigit() for tok in tokens[j:i]):
+            v = parse_words_to_value(tokens[j:i])
+            if v:
+                found = (10 ** 9 + i, f"{_fmt(v)} {u}")  # word forms come later in priority by position
+    return found[1] if found else None
+
+
 def canonicalize_yes_no(raw_text: str) -> Optional[str]:
     """Token-level yes/no ('ना' inside 'करना' is NOT a no). Any negation wins."""
     if not raw_text:
@@ -323,6 +401,8 @@ def canonicalize_entity(raw_text: str, entity_type: str) -> Optional[str]:
         return canonicalize_date(raw_text)
     if etype == "yes_no":
         return canonicalize_yes_no(raw_text)
+    if etype == "quantity":
+        return canonicalize_quantity(raw_text)
     return clean_script_and_digits(raw_text.strip())
 
 

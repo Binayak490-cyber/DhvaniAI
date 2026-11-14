@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0031__bad_network",
+ "transcript": "আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11223649978637695,
+ "end_to_end_latency": 0.11334514617919922,
+ "_meta": {
+  "clip_id": "bn-dos-0031",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.56,
+  "text": "আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

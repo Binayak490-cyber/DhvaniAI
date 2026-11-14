@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0026__noisy_street",
+ "transcript": "দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13015294075012207,
+ "end_to_end_latency": 0.1312088966369629,
+ "_meta": {
+  "clip_id": "bn-dos-0026",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

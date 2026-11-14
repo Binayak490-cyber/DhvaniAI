@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0009__clean",
+ "transcript": "डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1145024299621582,
+ "end_to_end_latency": 0.11580824851989746,
+ "_meta": {
+  "clip_id": "hi-dos-0009",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "डॉक्टर ने सुबह दस गोलियां लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

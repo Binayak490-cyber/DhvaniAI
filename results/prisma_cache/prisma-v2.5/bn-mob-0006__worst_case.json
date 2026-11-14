@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0006__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06702399253845215,
+ "end_to_end_latency": 0.06823158264160156,
+ "_meta": {
+  "clip_id": "bn-mob-0006",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 4.48,
+  "text": "আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক",
+  "model": "prisma-v2.5"
+ }
+}

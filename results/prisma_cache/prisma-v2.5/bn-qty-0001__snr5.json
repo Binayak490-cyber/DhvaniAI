@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0001__snr5",
+ "transcript": "এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16467928886413574,
+ "end_to_end_latency": 0.16705775260925293,
+ "_meta": {
+  "clip_id": "bn-qty-0001",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.52,
+  "text": "এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে",
+  "model": "prisma-v2.5"
+ }
+}

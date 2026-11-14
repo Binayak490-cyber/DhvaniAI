@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0006__normal_call",
+ "transcript": "বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13516926765441895,
+ "end_to_end_latency": 0.13715052604675293,
+ "_meta": {
+  "clip_id": "bn-dos-0006",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

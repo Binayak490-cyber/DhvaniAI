@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0006__snr5",
+ "transcript": "मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10569453239440918,
+ "end_to_end_latency": 0.1070096492767334,
+ "_meta": {
+  "clip_id": "hi-dos-0006",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 3.12,
+  "text": "मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

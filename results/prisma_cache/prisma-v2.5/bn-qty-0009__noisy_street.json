@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0009__noisy_street",
+ "transcript": "রোজ বিশ লিটার দুধ লাগবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1015625,
+ "end_to_end_latency": 0.10277581214904785,
+ "_meta": {
+  "clip_id": "bn-qty-0009",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "রোজ বিশ লিটার দুধ লাগবে",
+  "model": "prisma-v2.5"
+ }
+}

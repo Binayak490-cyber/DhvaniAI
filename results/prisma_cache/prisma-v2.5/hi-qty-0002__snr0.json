@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0002__snr0",
+ "transcript": "टैंकर में पचास लीटर",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08027863502502441,
+ "end_to_end_latency": 0.08211231231689453,
+ "_meta": {
+  "clip_id": "hi-qty-0002",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 3.04,
+  "text": "टैंकर में पचास लीटर डीज़ल भरवाना है",
+  "model": "prisma-v2.5"
+ }
+}

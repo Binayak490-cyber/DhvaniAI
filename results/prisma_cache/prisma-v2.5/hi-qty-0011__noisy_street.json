@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0011__noisy_street",
+ "transcript": "इस बार पन्द्रह किलो गेहूं बेचना है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06889891624450684,
+ "end_to_end_latency": 0.07005476951599121,
+ "_meta": {
+  "clip_id": "hi-qty-0011",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "इस बार पंद्रह किलो गेहूं भेजना है",
+  "model": "prisma-v2.5"
+ }
+}

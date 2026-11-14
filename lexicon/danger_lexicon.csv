@@ -3,15 +3,28 @@ bn,bad_network,money_amount,30000,20000,1,bn-amt-0023
 bn,bad_network,money_amount,150000,51000,1,bn-amt-0075
 bn,bad_network,digit_string,837555,83755,1,bn-dgt-0008
 bn,bad_network,digit_string,075473,07573,1,bn-dgt-0012
+bn,bad_network,quantity,10 tablet,(nothing),1,bn-dos-0001
 bn,bad_network,date,11-05,(nothing),1,bn-dte-0014
 bn,bad_network,date,04-04,(nothing),1,bn-dte-0021
+bn,bad_network,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,bad_network,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,bad_network,yes_no,no,(nothing),1,bn-yes-0011
 bn,clean,digit_string,837555,83755,1,bn-dgt-0008
+bn,clean,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,clean,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,compressed_mobile,digit_string,837555,83755,1,bn-dgt-0008
+bn,compressed_mobile,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,compressed_mobile,phone_number,6642977161,666642977161,1,bn-mob-0009
 bn,noisy_street,digit_string,837555,83755,1,bn-dgt-0008
 bn,noisy_street,date,30-03,(nothing),1,bn-dte-0022
+bn,noisy_street,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,noisy_street,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,normal_call,digit_string,837555,83755,1,bn-dgt-0008
+bn,normal_call,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,normal_call,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,snr0,yes_no,no,(nothing),3,bn-yes-0003 bn-yes-0014 bn-yes-0020
+bn,snr0,quantity,5 ml,(nothing),2,bn-dos-0006 bn-dos-0022
+bn,snr0,quantity,0.5 ml,(nothing),2,bn-dos-0018 bn-dos-0027
 bn,snr0,yes_no,yes,(nothing),2,bn-yes-0006 bn-yes-0012
 bn,snr0,money_amount,16000,1000,1,bn-amt-0001
 bn,snr0,money_amount,100000,(nothing),1,bn-amt-0006
@@ -19,11 +32,13 @@ bn,snr0,money_amount,16500,1500,1,bn-amt-0038
 bn,snr0,money_amount,500000,(nothing),1,bn-amt-0064
 bn,snr0,money_amount,1300,150,1,bn-amt-0068
 bn,snr0,money_amount,18500,500,1,bn-amt-0078
-bn,snr0,digit_string,649415,649413,1,bn-dgt-0003
-bn,snr0,digit_string,183801,18380,1,bn-dgt-0007
 bn,snr10,digit_string,837555,83755,1,bn-dgt-0008
 bn,snr10,date,30-03,(nothing),1,bn-dte-0022
+bn,snr10,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,snr10,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,snr20,digit_string,837555,83755,1,bn-dgt-0008
+bn,snr20,phone_number,8775606651,87756066651,1,bn-mob-0004
+bn,snr20,phone_number,6642977161,66642977161,1,bn-mob-0009
 bn,snr5,money_amount,1300,150,1,bn-amt-0068
 bn,snr5,digit_string,837555,83755,1,bn-dgt-0008
 bn,snr5,digit_string,557652,55765,1,bn-dgt-0011
@@ -45,9 +60,11 @@ bn,worst_case,money_amount,13000,(nothing),3,bn-amt-0022 bn-amt-0039 bn-amt-0063
 bn,worst_case,money_amount,30000,(nothing),3,bn-amt-0023 bn-amt-0041 bn-amt-0061
 bn,worst_case,money_amount,80000,(nothing),3,bn-amt-0024 bn-amt-0043 bn-amt-0071
 hi,bad_network,date,13-09,(nothing),1,hi-dte-0015
+hi,bad_network,phone_number,6067557309,606755309,1,hi-mob-0011
 hi,noisy_street,digit_string,550087,5550087,1,hi-dgt-0033
 hi,snr0,yes_no,no,(nothing),7,hi-yes-0007 hi-yes-0010 hi-yes-0014 hi-yes-0018 hi-yes-0021 hi-yes-0022 hi-yes-0024
 hi,snr0,yes_no,yes,(nothing),4,hi-yes-0009 hi-yes-0013 hi-yes-0019 hi-yes-0020
+hi,snr0,quantity,5 mg,(nothing),2,hi-dos-0010 hi-dos-0025
 hi,snr0,money_amount,30000,(nothing),1,hi-amt-0015
 hi,snr0,money_amount,80000,35000,1,hi-amt-0028
 hi,snr0,money_amount,17000,11000,1,hi-amt-0034
@@ -55,7 +72,6 @@ hi,snr0,money_amount,19500,114500,1,hi-amt-0042
 hi,snr0,money_amount,40000,40,1,hi-amt-0049
 hi,snr0,money_amount,90000,(nothing),1,hi-amt-0060
 hi,snr0,money_amount,80000,98000,1,hi-amt-0075
-hi,snr0,money_amount,19000,(nothing),1,hi-amt-0077
 hi,snr10,digit_string,550087,5550087,1,hi-dgt-0033
 hi,snr20,digit_string,550087,5550087,1,hi-dgt-0033
 hi,snr5,yes_no,no,(nothing),2,hi-yes-0010 hi-yes-0015

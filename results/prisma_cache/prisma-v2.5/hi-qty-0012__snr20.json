@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0012__snr20",
+ "transcript": "मुझे चालीस किलो चावल चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12611722946166992,
+ "end_to_end_latency": 0.12729597091674805,
+ "_meta": {
+  "clip_id": "hi-qty-0012",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मुझे चालीस किलो चावल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

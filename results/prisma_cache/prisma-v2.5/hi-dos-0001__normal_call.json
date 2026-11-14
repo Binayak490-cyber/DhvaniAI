@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0001__normal_call",
+ "transcript": "डॉक्टर ने सुबह तीन गोलियां लेने को कहा है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09637808799743652,
+ "end_to_end_latency": 0.0975947380065918,
+ "_meta": {
+  "clip_id": "hi-dos-0001",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 3.2,
+  "text": "डॉक्टर ने सुबह तीन गोलियां लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

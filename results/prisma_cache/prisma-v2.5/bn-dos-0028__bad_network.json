@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0028__bad_network",
+ "transcript": "প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12584400177001953,
+ "end_to_end_latency": 0.12743449211120605,
+ "_meta": {
+  "clip_id": "bn-dos-0028",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0001__clean",
+ "transcript": "इस नंबर पर कॉल कीजिए, सात पाँच नौ चार सात नौ नौ नौ पाँच शून्य।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0805063247680664,
+ "end_to_end_latency": 0.08184623718261719,
+ "_meta": {
+  "clip_id": "hi-mob-0001",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 5.84,
+  "text": "इस नंबर पर कॉल कीजिए सात पांच नौ चार सात नौ नौ नौ पांच शून्य",
+  "model": "prisma-v2.5"
+ }
+}

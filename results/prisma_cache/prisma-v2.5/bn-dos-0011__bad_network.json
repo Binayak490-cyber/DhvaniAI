@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0011__bad_network",
+ "transcript": "ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13459324836730957,
+ "end_to_end_latency": 0.13587236404418945,
+ "_meta": {
+  "clip_id": "bn-dos-0011",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 3.52,
+  "text": "ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

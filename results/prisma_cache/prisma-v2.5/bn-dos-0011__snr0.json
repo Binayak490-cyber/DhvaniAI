@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0011__snr0",
+ "transcript": "ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15687870979309082,
+ "end_to_end_latency": 0.15822577476501465,
+ "_meta": {
+  "clip_id": "bn-dos-0011",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 3.52,
+  "text": "ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

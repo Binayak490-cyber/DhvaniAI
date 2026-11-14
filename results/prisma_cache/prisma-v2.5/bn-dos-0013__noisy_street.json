@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0013__noisy_street",
+ "transcript": "প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10348868370056152,
+ "end_to_end_latency": 0.10472369194030762,
+ "_meta": {
+  "clip_id": "bn-dos-0013",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

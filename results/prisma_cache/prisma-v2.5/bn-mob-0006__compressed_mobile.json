@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0006__compressed_mobile",
+ "transcript": "আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1261594295501709,
+ "end_to_end_latency": 0.12769341468811035,
+ "_meta": {
+  "clip_id": "bn-mob-0006",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 4.48,
+  "text": "আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক",
+  "model": "prisma-v2.5"
+ }
+}

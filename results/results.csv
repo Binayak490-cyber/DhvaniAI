@@ -1259,6 +1259,326 @@ bn-dgt-0048,snr10,bn,digit_string,,আমার কাস্টমার আই�
 bn-dgt-0048,snr20,bn,digit_string,,আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ,889575,889575,True,0.0,0.0,calibrate
 bn-dgt-0048,snr5,bn,digit_string,,আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ,889575,889575,True,0.0,0.0,calibrate
 bn-dgt-0048,worst_case,bn,digit_string,,,889575,,False,1.0,1.0,calibrate
+bn-dos-0001,bad_network,bn,quantity,,রাতে দশটা টাইম খেতে হবে,10 tablet,,False,0.2,0.2609,calibrate
+bn-dos-0001,clean,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,compressed_mobile,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,noisy_street,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,normal_call,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,snr0,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,snr10,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,snr20,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,snr5,bn,quantity,,রাতে দশটা ট্যাবলেট খেতে হবে,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0001,worst_case,bn,quantity,,,10 tablet,,False,1.0,1.0,calibrate
+bn-dos-0002,bad_network,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,clean,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,compressed_mobile,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,noisy_street,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,normal_call,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,snr0,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল,250 mg,250 mg,True,0.5,0.1538,test
+bn-dos-0002,snr10,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,snr20,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,snr5,bn,quantity,,আমার আড়াইশো মিলিগ্রামের প্যারাসিটামল দরকার,250 mg,250 mg,True,0.3333,0.0256,test
+bn-dos-0002,worst_case,bn,quantity,,,250 mg,,False,1.0,1.0,test
+bn-dos-0003,bad_network,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,clean,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,compressed_mobile,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,noisy_street,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,normal_call,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,snr0,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,snr10,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,snr20,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,snr5,bn,quantity,,আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার,15 mg,15 mg,True,0.3333,0.027,calibrate
+bn-dos-0003,worst_case,bn,quantity,,আমার,15 mg,,False,0.8333,0.8919,calibrate
+bn-dos-0004,bad_network,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,clean,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,compressed_mobile,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,noisy_street,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,normal_call,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,snr0,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছে,1 tablet,1 tablet,True,0.1667,0.0294,calibrate
+bn-dos-0004,snr10,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,snr20,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0004,snr5,bn,quantity,,ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছে,1 tablet,1 tablet,True,0.1667,0.0294,calibrate
+bn-dos-0004,worst_case,bn,quantity,,,1 tablet,,False,1.0,1.0,calibrate
+bn-dos-0005,bad_network,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,clean,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,compressed_mobile,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,noisy_street,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,normal_call,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,snr0,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,snr10,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,snr20,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,snr5,bn,quantity,,বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0005,worst_case,bn,quantity,,,2.5 ml,,False,1.0,1.0,test
+bn-dos-0006,bad_network,bn,quantity,,বাচ্চাকে পাঁচ এমএল সেরাপ দিতে হবে,5 ml,5 ml,True,0.1667,0.0357,calibrate
+bn-dos-0006,clean,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,compressed_mobile,bn,quantity,,বাচ্চাকে পাঁচ এমএল ফেরাপ দিতে হবে,5 ml,5 ml,True,0.1667,0.0714,calibrate
+bn-dos-0006,noisy_street,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,normal_call,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,snr0,bn,quantity,,বাচ্চাকে পাঁচ এমএলএ হবে,5 ml,,False,0.5,0.3214,calibrate
+bn-dos-0006,snr10,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,snr20,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,snr5,bn,quantity,,বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0006,worst_case,bn,quantity,,,5 ml,,False,1.0,1.0,calibrate
+bn-dos-0007,bad_network,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খুলেছেন,2 tablet,2 tablet,True,0.3333,0.1176,test
+bn-dos-0007,clean,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,compressed_mobile,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,noisy_street,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,normal_call,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,snr0,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,snr10,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,snr20,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,snr5,bn,quantity,,ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন,2 tablet,2 tablet,True,0.0,0.0,test
+bn-dos-0007,worst_case,bn,quantity,,দাদা সকালে দুটো দাদু,2 tablet,,False,0.6667,0.6471,test
+bn-dos-0008,bad_network,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,clean,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,compressed_mobile,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,noisy_street,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,normal_call,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,snr0,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের জোন নিতে পারে,500 mg,500 mg,True,0.5,0.1667,test
+bn-dos-0008,snr10,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,snr20,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,snr5,bn,quantity,,দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে,500 mg,500 mg,True,0.25,0.0278,test
+bn-dos-0008,worst_case,bn,quantity,,,500 mg,,False,1.0,1.0,test
+bn-dos-0009,bad_network,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0009,clean,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0009,compressed_mobile,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0009,noisy_street,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে,1.5 ml,1.5 ml,True,0.1667,0.0968,test
+bn-dos-0009,normal_call,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0009,snr0,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়া,1.5 ml,1.5 ml,True,0.3333,0.1613,test
+bn-dos-0009,snr10,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে,1.5 ml,1.5 ml,True,0.1667,0.0968,test
+bn-dos-0009,snr20,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0009,snr5,bn,quantity,,প্রতিবার দেড় এমএল ওষুধ খাওয়াতে,1.5 ml,1.5 ml,True,0.1667,0.0968,test
+bn-dos-0009,worst_case,bn,quantity,,,1.5 ml,,False,1.0,1.0,test
+bn-dos-0010,bad_network,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,clean,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,compressed_mobile,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,noisy_street,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,normal_call,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,snr0,bn,quantity,,জন্য একবার ছয়শো পঞ্চাশ নামী গ্রাম দুধ দিতেন,650 mg,,False,0.625,0.3846,calibrate
+bn-dos-0010,snr10,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,snr20,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,snr5,bn,quantity,,দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0010,worst_case,bn,quantity,,,650 mg,,False,1.0,1.0,calibrate
+bn-dos-0011,bad_network,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,clean,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,compressed_mobile,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,noisy_street,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,normal_call,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,snr0,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছে,250 mg,250 mg,True,0.1667,0.0256,test
+bn-dos-0011,snr10,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,snr20,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,snr5,bn,quantity,,ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,250 mg,250 mg,True,0.0,0.0,test
+bn-dos-0011,worst_case,bn,quantity,,,250 mg,,False,1.0,1.0,test
+bn-dos-0012,bad_network,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,clean,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,compressed_mobile,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,noisy_street,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,normal_call,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,snr0,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,snr10,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,snr20,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,snr5,bn,quantity,,ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,650 mg,650 mg,True,0.0,0.0,calibrate
+bn-dos-0012,worst_case,bn,quantity,,,650 mg,,False,1.0,1.0,calibrate
+bn-dos-0013,bad_network,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,clean,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,compressed_mobile,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,noisy_street,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,normal_call,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,snr0,bn,quantity,,প্রতিবার আড়াই এমএলএ ওষুধ খাওয়াতে,2.5 ml,,False,0.3333,0.125,test
+bn-dos-0013,snr10,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,snr20,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,snr5,bn,quantity,,প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে,2.5 ml,2.5 ml,True,0.0,0.0,test
+bn-dos-0013,worst_case,bn,quantity,,,2.5 ml,,False,1.0,1.0,test
+bn-dos-0014,bad_network,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,clean,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,compressed_mobile,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,noisy_street,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,normal_call,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,snr0,bn,quantity,,প্রতিবার পনেরো এমএলএ,15 ml,,False,0.6667,0.4688,test
+bn-dos-0014,snr10,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,snr20,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,snr5,bn,quantity,,প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0014,worst_case,bn,quantity,,,15 ml,,False,1.0,1.0,test
+bn-dos-0015,bad_network,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,clean,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,compressed_mobile,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,noisy_street,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,normal_call,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,snr0,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম অ্যাসোসিয়েশন,50 mg,50 mg,True,0.4,0.2647,calibrate
+bn-dos-0015,snr10,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,snr20,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,snr5,bn,quantity,,ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0015,worst_case,bn,quantity,,,50 mg,,False,1.0,1.0,calibrate
+bn-dos-0016,bad_network,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,clean,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,compressed_mobile,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,noisy_street,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,normal_call,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,snr0,bn,quantity,,পাঁচ মিলিগ্রাম,5 mg,5 mg,True,0.6,0.5938,test
+bn-dos-0016,snr10,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,snr20,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,snr5,bn,quantity,,ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0016,worst_case,bn,quantity,,,5 mg,,False,1.0,1.0,test
+bn-dos-0017,bad_network,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,clean,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,compressed_mobile,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,noisy_street,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,normal_call,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,snr0,bn,quantity,,দিনে একবার মিলিগ্রাম ডোজ নিতে হবে,50 mg,,False,0.1429,0.1765,calibrate
+bn-dos-0017,snr10,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,snr20,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,snr5,bn,quantity,,দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে,50 mg,50 mg,True,0.0,0.0,calibrate
+bn-dos-0017,worst_case,bn,quantity,,,50 mg,,False,1.0,1.0,calibrate
+bn-dos-0018,bad_network,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,clean,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,compressed_mobile,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,noisy_street,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,normal_call,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,snr0,bn,quantity,,প্রতিবার আধা এমএলএ,0.5 ml,,False,0.6667,0.5,calibrate
+bn-dos-0018,snr10,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,snr20,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,calibrate
+bn-dos-0018,snr5,bn,quantity,,প্রতিবার আধা এমএল ওষুধ খাওয়াতে হতো,0.5 ml,0.5 ml,True,0.1667,0.0667,calibrate
+bn-dos-0018,worst_case,bn,quantity,,,0.5 ml,,False,1.0,1.0,calibrate
+bn-dos-0019,bad_network,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,clean,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,compressed_mobile,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,noisy_street,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,normal_call,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,snr0,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,snr10,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,snr20,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,snr5,bn,quantity,,বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে,1.5 ml,1.5 ml,True,0.0,0.0,test
+bn-dos-0019,worst_case,bn,quantity,,,1.5 ml,,False,1.0,1.0,test
+bn-dos-0020,bad_network,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,clean,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,compressed_mobile,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,noisy_street,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,normal_call,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,snr0,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,snr10,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,snr20,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,snr5,bn,quantity,,বাচ্চাকে পঞ্চাশ এমএলের সিরাপ দিতে হবে,50 ml,50 ml,True,0.2857,0.0312,test
+bn-dos-0020,worst_case,bn,quantity,,,50 ml,,False,1.0,1.0,test
+bn-dos-0021,bad_network,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,clean,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,compressed_mobile,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,noisy_street,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,normal_call,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,snr0,bn,quantity,,ডাক্তার সকালের দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.1667,0.0294,calibrate
+bn-dos-0021,snr10,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,snr20,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,snr5,bn,quantity,,ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন,10 tablet,10 tablet,True,0.0,0.0,calibrate
+bn-dos-0021,worst_case,bn,quantity,,সকালে দশটা,10 tablet,,False,0.6667,0.7353,calibrate
+bn-dos-0022,bad_network,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,clean,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,compressed_mobile,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,noisy_street,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,normal_call,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,snr0,bn,quantity,,প্রতিবার পাঁচ আমের ওষুধ খাওয়াতে হবে,5 ml,,False,0.1667,0.0968,calibrate
+bn-dos-0022,snr10,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,snr20,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,snr5,bn,quantity,,প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে,5 ml,5 ml,True,0.0,0.0,calibrate
+bn-dos-0022,worst_case,bn,quantity,,,5 ml,,False,1.0,1.0,calibrate
+bn-dos-0023,bad_network,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,clean,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,compressed_mobile,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,noisy_street,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,normal_call,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,snr0,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল,500 mg,500 mg,True,0.2,0.1389,test
+bn-dos-0023,snr10,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,snr20,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,snr5,bn,quantity,,আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার,500 mg,500 mg,True,0.0,0.0,test
+bn-dos-0023,worst_case,bn,quantity,,পাঁচশো,500 mg,,False,0.8,0.8333,test
+bn-dos-0024,bad_network,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,clean,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,compressed_mobile,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,noisy_street,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,normal_call,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,snr0,bn,quantity,,বাচ্চাকে পনেরো এমএল থ্রাস দিন,15 ml,15 ml,True,0.5,0.2759,test
+bn-dos-0024,snr10,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,snr20,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,snr5,bn,quantity,,বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে,15 ml,15 ml,True,0.0,0.0,test
+bn-dos-0024,worst_case,bn,quantity,,,15 ml,,False,1.0,1.0,test
+bn-dos-0025,bad_network,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,clean,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,compressed_mobile,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,noisy_street,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,normal_call,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,snr0,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,snr10,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,snr20,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,snr5,bn,quantity,,রাতে তিনটে ট্যাবলেট খেতে হবে,3 tablet,3 tablet,True,0.0,0.0,calibrate
+bn-dos-0025,worst_case,bn,quantity,,,3 tablet,,False,1.0,1.0,calibrate
+bn-dos-0026,bad_network,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ দিতে হবে,15 mg,15 mg,True,0.1429,0.0303,calibrate
+bn-dos-0026,clean,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,compressed_mobile,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,noisy_street,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,normal_call,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,snr0,bn,quantity,,,15 mg,,False,1.0,1.0,calibrate
+bn-dos-0026,snr10,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,snr20,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,snr5,bn,quantity,,দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে,15 mg,15 mg,True,0.0,0.0,calibrate
+bn-dos-0026,worst_case,bn,quantity,,,15 mg,,False,1.0,1.0,calibrate
+bn-dos-0027,bad_network,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,clean,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,compressed_mobile,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,noisy_street,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,normal_call,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,snr0,bn,quantity,,আধা এমএলসি,0.5 ml,,False,0.8333,0.6667,test
+bn-dos-0027,snr10,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,snr20,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,snr5,bn,quantity,,বাচ্চাকে আধা এমএল সিরাপ দিতে হবে,0.5 ml,0.5 ml,True,0.0,0.0,test
+bn-dos-0027,worst_case,bn,quantity,,,0.5 ml,,False,1.0,1.0,test
+bn-dos-0028,bad_network,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,clean,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,compressed_mobile,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,noisy_street,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,normal_call,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,snr0,bn,quantity,,প্রতিবার সিমেন্ট,50 ml,,False,0.8333,0.697,test
+bn-dos-0028,snr10,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,snr20,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,snr5,bn,quantity,,প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে,50 ml,50 ml,True,0.0,0.0,test
+bn-dos-0028,worst_case,bn,quantity,,,50 ml,,False,1.0,1.0,test
+bn-dos-0029,bad_network,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,clean,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,compressed_mobile,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,noisy_street,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,normal_call,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,snr0,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,snr10,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,snr20,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,snr5,bn,quantity,,রাতে দুটো ট্যাবলেট খেতে হবে,2 tablet,2 tablet,True,0.0,0.0,calibrate
+bn-dos-0029,worst_case,bn,quantity,,ট্যাবলেট ট্যাবলেট,2 tablet,,False,0.8,0.6522,calibrate
+bn-dos-0030,bad_network,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,clean,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,compressed_mobile,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,noisy_street,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,normal_call,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,snr0,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,snr10,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,snr20,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,snr5,bn,quantity,,ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন,3 tablet,3 tablet,True,0.0,0.0,test
+bn-dos-0030,worst_case,bn,quantity,,,3 tablet,,False,1.0,1.0,test
+bn-dos-0031,bad_network,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,clean,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,compressed_mobile,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,noisy_street,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,normal_call,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,snr0,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,snr10,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,snr20,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,snr5,bn,quantity,,আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার,5 mg,5 mg,True,0.0,0.0,test
+bn-dos-0031,worst_case,bn,quantity,,পাঁচ,5 mg,,False,0.8,0.8824,test
+bn-dos-0032,bad_network,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,clean,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,compressed_mobile,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,noisy_street,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,normal_call,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,snr0,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,snr10,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,snr20,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,snr5,bn,quantity,,রাতে একটা ট্যাবলেট খেতে হবে,1 tablet,1 tablet,True,0.0,0.0,calibrate
+bn-dos-0032,worst_case,bn,quantity,,,1 tablet,,False,1.0,1.0,calibrate
 bn-dte-0001,bad_network,bn,date,,আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই,20-07,20-07,True,0.0,0.0,test
 bn-dte-0001,clean,bn,date,,আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই,20-07,20-07,True,0.0,0.0,test
 bn-dte-0001,compressed_mobile,bn,date,,আমার বিশে জুলাই একটা অ্যাপয়েন্টমেন্ট চাই,20-07,20-07,True,0.0,0.0,test
@@ -1659,6 +1979,256 @@ bn-dte-0040,snr10,bn,date,,আমার বেতন ত্রিশে আগ�
 bn-dte-0040,snr20,bn,date,,আমার বেতন ত্রিশে আগস্ট আসবে,30-08,30-08,True,0.0,0.0,calibrate
 bn-dte-0040,snr5,bn,date,,আমার বেতন ত্রিশে আগস্ট আসবে,30-08,30-08,True,0.0,0.0,calibrate
 bn-dte-0040,worst_case,bn,date,,,30-08,,False,1.0,1.0,calibrate
+bn-mob-0001,bad_network,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,clean,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,normal_call,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,snr0,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক,8737281816,873728181,False,0.0769,0.075,calibrate
+bn-mob-0001,snr10,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,snr20,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,snr5,bn,phone_number,,আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়,8737281816,8737281816,True,0.0,0.0,calibrate
+bn-mob-0001,worst_case,bn,phone_number,,আমার মোবাইল নম্বর আট সাত দুই পাঁচ এক,8737281816,87251,False,0.4615,0.375,calibrate
+bn-mob-0002,bad_network,bn,phone_number,,নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0714,0.0426,calibrate
+bn-mob-0002,clean,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,compressed_mobile,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,noisy_street,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,normal_call,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,snr0,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক বিন্দু পাঁচ,9149001315,9149001,False,0.1429,0.0851,calibrate
+bn-mob-0002,snr10,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,snr20,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,snr5,bn,phone_number,,এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ,9149001315,9149001315,True,0.0,0.0,calibrate
+bn-mob-0002,worst_case,bn,phone_number,,,9149001315,,False,1.0,1.0,calibrate
+bn-mob-0003,bad_network,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,clean,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,compressed_mobile,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,noisy_street,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,normal_call,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,snr0,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় না তিন এক শূন্য আট আট শূন্য তিন,6163108803,3108803,False,0.1429,0.0889,test
+bn-mob-0003,snr10,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,snr20,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,snr5,bn,phone_number,,এই নাম্বারে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন,6163108803,6163108803,True,0.0714,0.0444,test
+bn-mob-0003,worst_case,bn,phone_number,,,6163108803,,False,1.0,1.0,test
+bn-mob-0004,bad_network,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছয় শূন্য ছ ছয় ছ পাঁচ এক,8775606651,87756066651,False,0.1429,0.0638,calibrate
+bn-mob-0004,clean,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছ ছ পাঁচ এক,8775606651,87756066651,False,0.2857,0.1277,calibrate
+bn-mob-0004,compressed_mobile,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছ ছ পাঁচ এক,8775606651,87756066651,False,0.2857,0.1277,calibrate
+bn-mob-0004,noisy_street,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছয় ছ পাঁচ এক,8775606651,87756066651,False,0.2143,0.1064,calibrate
+bn-mob-0004,normal_call,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছয় শূন্য ছ ছ ছ পাঁচ এক,8775606651,87756066651,False,0.2143,0.0851,calibrate
+bn-mob-0004,snr0,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছয় শূন্য ছয় ছয় চার পাঁচ এক,8775606651,87756066451,False,0.0714,0.0638,calibrate
+bn-mob-0004,snr10,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছয় ছ পাঁচ এক,8775606651,87756066651,False,0.2143,0.1064,calibrate
+bn-mob-0004,snr20,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছ ছ পাঁচ এক,8775606651,87756066651,False,0.2857,0.1277,calibrate
+bn-mob-0004,snr5,bn,phone_number,,এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছ শূন্য ছ ছয় চার পাঁচ এক,8775606651,87756066451,False,0.2143,0.1277,calibrate
+bn-mob-0004,worst_case,bn,phone_number,,,8775606651,,False,1.0,1.0,calibrate
+bn-mob-0005,bad_network,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,clean,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,normal_call,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,snr0,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট আট নয় ছয় তিন নয় আট,6657896398,66578896398,False,0.0769,0.0455,test
+bn-mob-0005,snr10,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,snr20,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,snr5,bn,phone_number,,আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট,6657896398,6657896398,True,0.0,0.0,test
+bn-mob-0005,worst_case,bn,phone_number,,,6657896398,,False,1.0,1.0,test
+bn-mob-0006,bad_network,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,clean,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছ এক,8574979261,8574979261,True,0.0769,0.0455,calibrate
+bn-mob-0006,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,normal_call,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছ এক,8574979261,8574979261,True,0.0769,0.0455,calibrate
+bn-mob-0006,snr0,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,snr10,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,snr20,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,snr5,bn,phone_number,,আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক,8574979261,8574979261,True,0.0,0.0,calibrate
+bn-mob-0006,worst_case,bn,phone_number,,,8574979261,,False,1.0,1.0,calibrate
+bn-mob-0007,bad_network,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,clean,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,normal_call,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,snr0,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত,9943905752,99439057,False,0.1538,0.1429,test
+bn-mob-0007,snr10,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,snr20,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,snr5,bn,phone_number,,আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই,9943905752,9943905752,True,0.0,0.0,test
+bn-mob-0007,worst_case,bn,phone_number,,,9943905752,,False,1.0,1.0,test
+bn-mob-0008,bad_network,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,clean,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,normal_call,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,snr0,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,snr10,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,snr20,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,snr5,bn,phone_number,,আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য,6571669320,6571669320,True,0.0,0.0,calibrate
+bn-mob-0008,worst_case,bn,phone_number,,,6571669320,,False,1.0,1.0,calibrate
+bn-mob-0009,bad_network,bn,phone_number,,আমার মোবাইল নম্বর ছ ছয় ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.0769,0.0233,calibrate
+bn-mob-0009,clean,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.1538,0.0465,calibrate
+bn-mob-0009,compressed_mobile,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,666642977161,False,0.2308,0.0465,calibrate
+bn-mob-0009,noisy_street,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.1538,0.0465,calibrate
+bn-mob-0009,normal_call,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.1538,0.0465,calibrate
+bn-mob-0009,snr0,bn,phone_number,,আমার মোবাইল নম্বর ছয় নয় সাত,6642977161,697,False,0.5385,0.4419,calibrate
+bn-mob-0009,snr10,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.1538,0.0465,calibrate
+bn-mob-0009,snr20,bn,phone_number,,আমার মোবাইল নম্বর ছ ছ ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.1538,0.0465,calibrate
+bn-mob-0009,snr5,bn,phone_number,,আমার মোবাইল নম্বর ছ ছয় ছয় চার দুই নয় সাত সাত এক ছয় এক,6642977161,66642977161,False,0.0769,0.0233,calibrate
+bn-mob-0009,worst_case,bn,phone_number,,,6642977161,,False,1.0,1.0,calibrate
+bn-mob-0010,bad_network,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,clean,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,compressed_mobile,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,noisy_street,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,normal_call,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,snr0,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,snr10,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,snr20,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,snr5,bn,phone_number,,এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট,9561353938,9561353938,True,0.0,0.0,test
+bn-mob-0010,worst_case,bn,phone_number,,,9561353938,,False,1.0,1.0,test
+bn-mob-0011,bad_network,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,clean,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,compressed_mobile,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,noisy_street,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,normal_call,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,snr0,bn,phone_number,,এই নাম্বারে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0714,0.0444,calibrate
+bn-mob-0011,snr10,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,snr20,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,snr5,bn,phone_number,,এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট,9769537278,9769537278,True,0.0,0.0,calibrate
+bn-mob-0011,worst_case,bn,phone_number,,,9769537278,,False,1.0,1.0,calibrate
+bn-mob-0012,bad_network,bn,phone_number,,এই নাম্বারে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0714,0.0476,test
+bn-mob-0012,clean,bn,phone_number,,এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0,0.0,test
+bn-mob-0012,compressed_mobile,bn,phone_number,,এই নাম্বারে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0714,0.0476,test
+bn-mob-0012,noisy_street,bn,phone_number,,এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0,0.0,test
+bn-mob-0012,normal_call,bn,phone_number,,এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0,0.0,test
+bn-mob-0012,snr0,bn,phone_number,,এই নাম্বারে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0714,0.0476,test
+bn-mob-0012,snr10,bn,phone_number,,এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0,0.0,test
+bn-mob-0012,snr20,bn,phone_number,,এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0,0.0,test
+bn-mob-0012,snr5,bn,phone_number,,এই নাম্বারে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়,8661741249,8661741249,True,0.0714,0.0476,test
+bn-mob-0012,worst_case,bn,phone_number,,,8661741249,,False,1.0,1.0,test
+bn-qty-0001,bad_network,bn,quantity,,এ বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.1429,0.0333,test
+bn-qty-0001,clean,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,compressed_mobile,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,noisy_street,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,normal_call,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,snr0,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হল,13 quintal,13 quintal,True,0.1429,0.1667,test
+bn-qty-0001,snr10,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,snr20,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,snr5,bn,quantity,,এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে,13 quintal,13 quintal,True,0.0,0.0,test
+bn-qty-0001,worst_case,bn,quantity,,,13 quintal,,False,1.0,1.0,test
+bn-qty-0002,bad_network,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,clean,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,compressed_mobile,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,noisy_street,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,normal_call,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,snr0,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,snr10,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,snr20,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,snr5,bn,quantity,,আমার পঞ্চাশ কেজি চাল দরকার,50 kg,50 kg,True,0.0,0.0,calibrate
+bn-qty-0002,worst_case,bn,quantity,,,50 kg,,False,1.0,1.0,calibrate
+bn-qty-0003,bad_network,bn,quantity,,এবার পনেরো কেজি গাম পাঠাতে হবে,15 kg,15 kg,True,0.1667,0.0417,test
+bn-qty-0003,clean,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,compressed_mobile,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,noisy_street,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,normal_call,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,snr0,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,snr10,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,snr20,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,snr5,bn,quantity,,এবার পনেরো কেজি গম পাঠাতে হবে,15 kg,15 kg,True,0.0,0.0,test
+bn-qty-0003,worst_case,bn,quantity,,,15 kg,,False,1.0,1.0,test
+bn-qty-0004,bad_network,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,clean,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,compressed_mobile,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,noisy_street,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,normal_call,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,snr0,bn,quantity,,আমার চল্লিশ কিলো চাল,40 kg,40 kg,True,0.4,0.3636,calibrate
+bn-qty-0004,snr10,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,snr20,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,snr5,bn,quantity,,আমার চল্লিশ কেজি চাল দরকার,40 kg,40 kg,True,0.0,0.0,calibrate
+bn-qty-0004,worst_case,bn,quantity,,,40 kg,,False,1.0,1.0,calibrate
+bn-qty-0005,bad_network,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,clean,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,compressed_mobile,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,noisy_street,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,normal_call,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,snr0,bn,quantity,,রোজ টু লিটার,2 litre,,False,0.6,0.5263,test
+bn-qty-0005,snr10,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,snr20,bn,quantity,,রোজ দুই লিটার দুধ লাগবে,2 litre,2 litre,True,0.0,0.0,test
+bn-qty-0005,snr5,bn,quantity,,রোজ দুই লিটার দুধ,2 litre,2 litre,True,0.2,0.2632,test
+bn-qty-0005,worst_case,bn,quantity,,ইয়েস,2 litre,,False,1.0,0.9474,test
+bn-qty-0006,bad_network,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,clean,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,compressed_mobile,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,noisy_street,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,normal_call,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,snr0,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি হয়,30 quintal,30 quintal,True,0.2857,0.1622,test
+bn-qty-0006,snr10,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,snr20,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,snr5,bn,quantity,,মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে,30 quintal,30 quintal,True,0.0,0.0,test
+bn-qty-0006,worst_case,bn,quantity,,,30 quintal,,False,1.0,1.0,test
+bn-qty-0007,bad_network,bn,quantity,,ট্যাক্টরে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.1667,0.0968,calibrate
+bn-qty-0007,clean,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,compressed_mobile,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,noisy_street,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,normal_call,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,snr0,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল,12 litre,12 litre,True,0.3333,0.2258,calibrate
+bn-qty-0007,snr10,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,snr20,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,snr5,bn,quantity,,ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে,12 litre,12 litre,True,0.0,0.0,calibrate
+bn-qty-0007,worst_case,bn,quantity,,,12 litre,,False,1.0,1.0,calibrate
+bn-qty-0008,bad_network,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,clean,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,compressed_mobile,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,noisy_street,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,normal_call,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,snr0,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,snr10,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,snr20,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,snr5,bn,quantity,,আমার পাঁচ কেজি চাল দরকার,5 kg,5 kg,True,0.0,0.0,calibrate
+bn-qty-0008,worst_case,bn,quantity,,আমার পাঁচ,5 kg,,False,0.6,0.6,calibrate
+bn-qty-0009,bad_network,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,clean,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,compressed_mobile,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,noisy_street,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,normal_call,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,snr0,bn,quantity,,বিশ লিটার,20 litre,20 litre,True,0.6,0.5789,test
+bn-qty-0009,snr10,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,snr20,bn,quantity,,রোজ বিশ লিটার দুধ লাগবে,20 litre,20 litre,True,0.0,0.0,test
+bn-qty-0009,snr5,bn,quantity,,রোজ বিশ লিটার দুধ রাখবেন,20 litre,20 litre,True,0.2,0.1579,test
+bn-qty-0009,worst_case,bn,quantity,,,20 litre,,False,1.0,1.0,test
+bn-qty-0010,bad_network,bn,quantity,,এবার চোদ্দো কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,clean,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,compressed_mobile,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,noisy_street,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,normal_call,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,snr0,bn,quantity,,এবার চৌদ্দ কেজি কম পাঠাতে হবে,14 kg,14 kg,True,0.3333,0.0833,calibrate
+bn-qty-0010,snr10,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,snr20,bn,quantity,,এবার চৌদ্দ কেজি গম পাঠাতে হবে,14 kg,14 kg,True,0.1667,0.0417,calibrate
+bn-qty-0010,snr5,bn,quantity,,এবার চৌদ্দ কেজি কম পাঠাতে হবে,14 kg,14 kg,True,0.3333,0.0833,calibrate
+bn-qty-0010,worst_case,bn,quantity,,,14 kg,,False,1.0,1.0,calibrate
+bn-qty-0011,bad_network,bn,quantity,,এই বছর ফসল চোদ্দো কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,clean,bn,quantity,,এই বছর ফসল চোদ্দো কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,compressed_mobile,bn,quantity,,এই বছর ফসল চোদ্দো কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,noisy_street,bn,quantity,,এই বছর ফসল চৌদ্দ কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,normal_call,bn,quantity,,এই বছর ফসল চৌদ্দ কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,snr0,bn,quantity,,এই বছর ভীষণ,14 quintal,,False,0.6667,0.8148,test
+bn-qty-0011,snr10,bn,quantity,,এই বছর ফসল চৌদ্দ কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,snr20,bn,quantity,,এই বছর ফসল চোদ্দো কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,snr5,bn,quantity,,এই বছর ফসল চৌদ্দ কুইন্টাল হয়েছে,14 quintal,14 quintal,True,0.1667,0.037,test
+bn-qty-0011,worst_case,bn,quantity,,,14 quintal,,False,1.0,1.0,test
+bn-qty-0012,bad_network,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,clean,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,compressed_mobile,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,noisy_street,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,normal_call,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,snr0,bn,quantity,,লিটার ডিজেল করতে,50 litre,,False,0.6667,0.6061,calibrate
+bn-qty-0012,snr10,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,snr20,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,snr5,bn,quantity,,ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে,50 litre,50 litre,True,0.0,0.0,calibrate
+bn-qty-0012,worst_case,bn,quantity,,,50 litre,,False,1.0,1.0,calibrate
+bn-qty-0013,bad_network,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,clean,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,compressed_mobile,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,noisy_street,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,normal_call,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,snr0,bn,quantity,,মানবিকে স্কুলের ভালো,40 quintal,,False,1.0,0.7368,calibrate
+bn-qty-0013,snr10,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,snr20,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,snr5,bn,quantity,,মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে,40 quintal,40 quintal,True,0.0,0.0,calibrate
+bn-qty-0013,worst_case,bn,quantity,,,40 quintal,,False,1.0,1.0,calibrate
 bn-yes-0001,bad_network,bn,yes_no,,হ্যাঁ অবশ্যই,yes,yes,True,0.0,0.0,test
 bn-yes-0001,clean,bn,yes_no,,হ্যাঁ অবশ্যই,yes,yes,True,0.0,0.0,test
 bn-yes-0001,compressed_mobile,bn,yes_no,,হ্যাঁ অবশ্যই,yes,yes,True,0.0,0.0,test
@@ -3159,6 +3729,326 @@ hi-dgt-0048,snr10,hi,digit_string,,मेरा पिन कोड सात �
 hi-dgt-0048,snr20,hi,digit_string,,मेरा पिन कोड सात तीन एक सात सात आठ है।,731778,731778,True,0.0,0.0,test
 hi-dgt-0048,snr5,hi,digit_string,,मेरा पिन कोड सात तीन एक सात सात आठ है।,731778,731778,True,0.0,0.0,test
 hi-dgt-0048,worst_case,hi,digit_string,,मेरा पंज एक बार,731778,,False,0.8,0.7143,test
+hi-dos-0001,bad_network,hi,quantity,,डॉक्टर ने सुबह तीन गोलियाँ लेने को कहा है।,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,clean,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है।,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,compressed_mobile,hi,quantity,,डॉक्टर ने सुबह तीन गोलियाँ लेने को कहा है।,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,noisy_street,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,normal_call,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है।,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,snr0,hi,quantity,,डॉक्टर ने दिनभर तीन गोलियां लेने को कहा है,3 tablet,3 tablet,True,0.1111,0.1515,calibrate
+hi-dos-0001,snr10,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,snr20,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है।,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,snr5,hi,quantity,,डॉक्टर ने सुबह तीन गोलियां लेने को कहा है,3 tablet,3 tablet,True,0.0,0.0,calibrate
+hi-dos-0001,worst_case,hi,quantity,,नमस्कार,3 tablet,,False,1.0,0.8788,calibrate
+hi-dos-0002,bad_network,hi,quantity,,दिन में एक बार पाँच सौ मिलीग्राम की खुराक लेनी है।,500 mg,500 mg,True,0.0,0.0,calibrate
+hi-dos-0002,clean,hi,quantity,,दिन में एक बार पाँच सौ मिलीग्राम की खुराक लेनी है।,500 mg,500 mg,True,0.0,0.0,calibrate
+hi-dos-0002,compressed_mobile,hi,quantity,,दिन में एक बार पाँच सौ मिलीग्राम की खुराक लेनी है।,500 mg,500 mg,True,0.0,0.0,calibrate
+hi-dos-0002,noisy_street,hi,quantity,,दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी चाहिए,500 mg,500 mg,True,0.0909,0.1026,calibrate
+hi-dos-0002,normal_call,hi,quantity,,दिन में एक बार पाँच सौ मिलीग्राम की खुराक लेनी है।,500 mg,500 mg,True,0.0,0.0,calibrate
+hi-dos-0002,snr0,hi,quantity,,दिन में एक बार सात सौ मीडिया की,500 mg,,False,0.4545,0.5128,calibrate
+hi-dos-0002,snr10,hi,quantity,,दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी चाहिए,500 mg,500 mg,True,0.0909,0.1026,calibrate
+hi-dos-0002,snr20,hi,quantity,,दिन में एक बार पाँच सौ मिलीग्राम की खुराक लेनी है।,500 mg,500 mg,True,0.0,0.0,calibrate
+hi-dos-0002,snr5,hi,quantity,,दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी चाहिए,500 mg,500 mg,True,0.0909,0.1026,calibrate
+hi-dos-0002,worst_case,hi,quantity,,,500 mg,,False,1.0,1.0,calibrate
+hi-dos-0003,bad_network,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,clean,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,compressed_mobile,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,noisy_street,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,normal_call,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,snr0,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा ली,650 mg,650 mg,True,0.2,0.1111,test
+hi-dos-0003,snr10,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,snr20,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,snr5,hi,quantity,,डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है,650 mg,650 mg,True,0.0,0.0,test
+hi-dos-0003,worst_case,hi,quantity,,तीन सौ पचास मिलीग्राम,650 mg,350 mg,False,0.7,0.5556,test
+hi-dos-0004,bad_network,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,clean,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है।,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,compressed_mobile,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है।,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,noisy_street,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,normal_call,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,snr0,hi,quantity,,बच्चे को पांच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,snr10,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,snr20,hi,quantity,,बच्चे को पाँच एमएल सिरप देना है,5 ml,5 ml,True,0.0,0.0,test
+hi-dos-0004,snr5,hi,quantity,,बच्चे को पाँच एम एल सिरप देना है,5 ml,5 ml,True,0.2857,0.0,test
+hi-dos-0004,worst_case,hi,quantity,,,5 ml,,False,1.0,1.0,test
+hi-dos-0005,bad_network,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,clean,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,compressed_mobile,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,noisy_street,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,normal_call,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,snr0,hi,quantity,,बच्चे को पंद्रह एमएल सिरप देना,15 ml,15 ml,True,0.1429,0.0741,test
+hi-dos-0005,snr10,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,snr20,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,snr5,hi,quantity,,बच्चे को पंद्रह एम एल सिरप देना है।,15 ml,15 ml,True,0.2857,0.0,test
+hi-dos-0005,worst_case,hi,quantity,,बच्चे हाँ,15 ml,,False,0.8571,0.7407,test
+hi-dos-0006,bad_network,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,clean,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,compressed_mobile,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,noisy_street,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,normal_call,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,snr0,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल का उपलब्ध हो,250 mg,250 mg,True,0.4286,0.2432,test
+hi-dos-0006,snr10,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,snr20,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,snr5,hi,quantity,,मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0006,worst_case,hi,quantity,,,250 mg,,False,1.0,1.0,test
+hi-dos-0007,bad_network,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,clean,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,compressed_mobile,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,noisy_street,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,normal_call,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,snr0,hi,quantity,,हर बार डेढ़ एम एल दवा पिलाती हूँ।,1.5 ml,1.5 ml,True,0.5714,0.1304,calibrate
+hi-dos-0007,snr10,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,snr20,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी है।,1.5 ml,1.5 ml,True,0.2857,0.0,calibrate
+hi-dos-0007,snr5,hi,quantity,,हर बार डेढ़ एम एल दवा पिलानी।,1.5 ml,1.5 ml,True,0.4286,0.087,calibrate
+hi-dos-0007,worst_case,hi,quantity,,,1.5 ml,,False,1.0,1.0,calibrate
+hi-dos-0008,bad_network,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,clean,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है।,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,compressed_mobile,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है।,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,noisy_street,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,normal_call,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,snr0,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,snr10,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,snr20,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,snr5,hi,quantity,,डॉक्टर ने सुबह दो गोलियां लेने को कहा है,2 tablet,2 tablet,True,0.0,0.0,test
+hi-dos-0008,worst_case,hi,quantity,,डॉक्टर ने तुरंत कहा,2 tablet,,False,0.6667,0.5938,test
+hi-dos-0009,bad_network,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,clean,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है।,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,compressed_mobile,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है।,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,noisy_street,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,normal_call,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है।,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,snr0,hi,quantity,,डॉक्टर ने सुबह,10 tablet,,False,0.6667,0.625,test
+hi-dos-0009,snr10,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,snr20,hi,quantity,,डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है,10 tablet,10 tablet,True,0.0,0.0,test
+hi-dos-0009,snr5,hi,quantity,,डॉक्टर ने सुबह दस गोलियां लेने को कहा,10 tablet,10 tablet,True,0.1111,0.0625,test
+hi-dos-0009,worst_case,hi,quantity,,,10 tablet,,False,1.0,1.0,test
+hi-dos-0010,bad_network,hi,quantity,,डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है।,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,clean,hi,quantity,,डॉक्टर ने पांच मिलीग्राम की दवा लिखी है।,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,compressed_mobile,hi,quantity,,डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है।,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,noisy_street,hi,quantity,,डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,normal_call,hi,quantity,,डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है।,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,snr0,hi,quantity,,डॉक्टर ने पांच मिनट के बाद,5 mg,,False,0.625,0.5,calibrate
+hi-dos-0010,snr10,hi,quantity,,डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,snr20,hi,quantity,,डॉक्टर ने पांच मिलीग्राम की दवा लिखी है।,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,snr5,hi,quantity,,डॉक्टर ने पांच मिलीग्राम की दवा लिखी है,5 mg,5 mg,True,0.0,0.0,calibrate
+hi-dos-0010,worst_case,hi,quantity,,डॉक्टर ने कहा कि हाथ,5 mg,,False,0.75,0.6562,calibrate
+hi-dos-0011,bad_network,hi,quantity,,रात को एक गोली लेनी है।,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,clean,hi,quantity,,रात को एक गोली लेनी है।,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,compressed_mobile,hi,quantity,,रात को एक गोली लेनी है।,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,noisy_street,hi,quantity,,रात को एक गोली लेनी है,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,normal_call,hi,quantity,,रात को एक गोली लेनी है।,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,snr0,hi,quantity,,रात को एक गोली लेनी है,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,snr10,hi,quantity,,रात को एक गोली लेनी है,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,snr20,hi,quantity,,रात को एक गोली लेनी है।,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,snr5,hi,quantity,,रात को एक गोली लेनी है,1 tablet,1 tablet,True,0.0,0.0,calibrate
+hi-dos-0011,worst_case,hi,quantity,,,1 tablet,,False,1.0,1.0,calibrate
+hi-dos-0012,bad_network,hi,quantity,,बच्चे को आधा एमएल सिरप देना है।,0.5 ml,0.5 ml,True,0.0,0.0,test
+hi-dos-0012,clean,hi,quantity,,बच्चे को आधा एम एल सिरप देना है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0012,compressed_mobile,hi,quantity,,बच्चे को आधा एमएल सिरप देना है।,0.5 ml,0.5 ml,True,0.0,0.0,test
+hi-dos-0012,noisy_street,hi,quantity,,बच्चे को आधा एम एल सिरप देना है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0012,normal_call,hi,quantity,,बच्चे को आधा एमएल सिरप देना है।,0.5 ml,0.5 ml,True,0.0,0.0,test
+hi-dos-0012,snr0,hi,quantity,,बच्चे को आधा एमएल सिरप देना है,0.5 ml,0.5 ml,True,0.0,0.0,test
+hi-dos-0012,snr10,hi,quantity,,बच्चे को आधा एम एल सिरप देना है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0012,snr20,hi,quantity,,बच्चे को आधा एम एल सिरप देना है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0012,snr5,hi,quantity,,बच्चे को आधा एम एल सिरप देना है,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0012,worst_case,hi,quantity,,,0.5 ml,,False,1.0,1.0,test
+hi-dos-0013,bad_network,hi,quantity,,हर बार पंद्रह एम एल दम खानी है।,15 ml,15 ml,True,0.5714,0.1923,calibrate
+hi-dos-0013,clean,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,compressed_mobile,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,noisy_street,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,normal_call,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,snr0,hi,quantity,,हर बार पंद्रह एम एम दवा के डाल,15 ml,,False,0.5714,0.3077,calibrate
+hi-dos-0013,snr10,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,snr20,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी है।,15 ml,15 ml,True,0.2857,0.0,calibrate
+hi-dos-0013,snr5,hi,quantity,,हर बार पंद्रह एम एल दवा पिलानी।,15 ml,15 ml,True,0.4286,0.0769,calibrate
+hi-dos-0013,worst_case,hi,quantity,,हर बार पंद्रह लाख,15 ml,,False,0.5714,0.5,calibrate
+hi-dos-0014,bad_network,hi,quantity,,हर बार पचास एम एल दवा पिलानी है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0014,clean,hi,quantity,,हर बार पचास एम एल दवा पिलानी है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0014,compressed_mobile,hi,quantity,,हर बार पचास एम एल दवा पिलानी है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0014,noisy_street,hi,quantity,,हर बार पचास एमएल दवा पिलानी है।,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0014,normal_call,hi,quantity,,हर बार पचास एम एल दवा पिलानी है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0014,snr0,hi,quantity,,हर बार पचास एमएल दवा पिलानी,50 ml,50 ml,True,0.1429,0.0833,test
+hi-dos-0014,snr10,hi,quantity,,हर बार पचास एमएल दवा पिलानी है।,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0014,snr20,hi,quantity,,हर बार पचास एमएल दवा पिलानी है।,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0014,snr5,hi,quantity,,हर बार पचास एमएल दवा पिलाती है,50 ml,50 ml,True,0.1429,0.0417,test
+hi-dos-0014,worst_case,hi,quantity,,,50 ml,,False,1.0,1.0,test
+hi-dos-0015,bad_network,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,clean,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,compressed_mobile,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,noisy_street,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,normal_call,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,snr0,hi,quantity,,हर बार पांच एम एल दवा पिलाने में,5 ml,5 ml,True,0.5714,0.1667,calibrate
+hi-dos-0015,snr10,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,snr20,hi,quantity,,हर बार पाँच एम एल दवा पिलानी है।,5 ml,5 ml,True,0.2857,0.0,calibrate
+hi-dos-0015,snr5,hi,quantity,,हर बार पाँच एम एल दवा पिलाने में,5 ml,5 ml,True,0.5714,0.1667,calibrate
+hi-dos-0015,worst_case,hi,quantity,,,5 ml,,False,1.0,1.0,calibrate
+hi-dos-0016,bad_network,hi,quantity,,दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है।,15 mg,15 mg,True,0.0,0.0,test
+hi-dos-0016,clean,hi,quantity,,दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है।,15 mg,15 mg,True,0.0,0.0,test
+hi-dos-0016,compressed_mobile,hi,quantity,,दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है।,15 mg,15 mg,True,0.0,0.0,test
+hi-dos-0016,noisy_street,hi,quantity,,दिन में एक बार पन्द्रह मिलीग्राम की खुराक लेनी है,15 mg,15 mg,True,0.1,0.0513,test
+hi-dos-0016,normal_call,hi,quantity,,दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है।,15 mg,15 mg,True,0.0,0.0,test
+hi-dos-0016,snr0,hi,quantity,,दिन में एक बार पन्द्रह मिलीग्राम की खुराक ली जाती है,15 mg,15 mg,True,0.3,0.1538,test
+hi-dos-0016,snr10,hi,quantity,,दिन में एक बार पन्द्रह मिलीग्राम की खुराक लेनी है,15 mg,15 mg,True,0.1,0.0513,test
+hi-dos-0016,snr20,hi,quantity,,दिन में एक बार पन्द्रह मिलीग्राम की खुराक लेनी है,15 mg,15 mg,True,0.1,0.0513,test
+hi-dos-0016,snr5,hi,quantity,,दिन में एक बार पन्द्रह मिलीग्राम की खुराक लेनी है,15 mg,15 mg,True,0.1,0.0513,test
+hi-dos-0016,worst_case,hi,quantity,,दिन में एक बार पन्द्रह नौ आराम की खुराक ली जाती थी,15 mg,,False,0.6,0.359,test
+hi-dos-0017,bad_network,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवाई है,250 mg,250 mg,True,0.2,0.1111,test
+hi-dos-0017,clean,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है।,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,compressed_mobile,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,noisy_street,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,normal_call,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,snr0,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लेके,250 mg,250 mg,True,0.2,0.1389,test
+hi-dos-0017,snr10,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,snr20,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,snr5,hi,quantity,,डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है,250 mg,250 mg,True,0.0,0.0,test
+hi-dos-0017,worst_case,hi,quantity,,,250 mg,,False,1.0,1.0,test
+hi-dos-0018,bad_network,hi,quantity,,रात को दो गोलियाँ लेनी है।,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,clean,hi,quantity,,रात को दो गोलियाँ लेनी है।,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,compressed_mobile,hi,quantity,,रात को दो गोलियाँ लेनी है।,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,noisy_street,hi,quantity,,रात को दो गोलियां लेनी है,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,normal_call,hi,quantity,,रात को दो गोलियाँ लेनी है।,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,snr0,hi,quantity,,रात को दो गोलियां लेनी है,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,snr10,hi,quantity,,रात को दो गोलियां लेनी है,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,snr20,hi,quantity,,रात को दो गोलियाँ लेनी है।,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,snr5,hi,quantity,,रात को दो गोलियां लेनी है,2 tablet,2 tablet,True,0.0,0.0,calibrate
+hi-dos-0018,worst_case,hi,quantity,,,2 tablet,,False,1.0,1.0,calibrate
+hi-dos-0019,bad_network,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,clean,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,compressed_mobile,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,noisy_street,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,normal_call,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,snr0,hi,quantity,,मुझे पांच सौ मिलीग्राम पैराटामिन चाहिए,500 mg,500 mg,True,0.1667,0.1143,test
+hi-dos-0019,snr10,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,snr20,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,snr5,hi,quantity,,मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए।,500 mg,500 mg,True,0.0,0.0,test
+hi-dos-0019,worst_case,hi,quantity,,पाँच सौ मिलीग्राम एरो,500 mg,500 mg,True,0.5,0.5143,test
+hi-dos-0020,bad_network,hi,quantity,,बच्चे को पचास एम एल सिर देना है।,50 ml,50 ml,True,0.4286,0.04,test
+hi-dos-0020,clean,hi,quantity,,बच्चे को पचास एम एल सिरप देना है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0020,compressed_mobile,hi,quantity,,बच्चे को पचास एम एल सिरप देना है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0020,noisy_street,hi,quantity,,बच्चे को पचास एमएल सिरप देना है,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0020,normal_call,hi,quantity,,बच्चे को पचास एम एल सिरप देना है।,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0020,snr0,hi,quantity,,बच्चे को पचास एमएल सिरप,50 ml,50 ml,True,0.2857,0.24,test
+hi-dos-0020,snr10,hi,quantity,,बच्चे को पचास एमएल सिरप देना है,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0020,snr20,hi,quantity,,बच्चे को पचास एम एल सिरप देना है,50 ml,50 ml,True,0.2857,0.0,test
+hi-dos-0020,snr5,hi,quantity,,बच्चे को पचास एमएल सिरप देना है,50 ml,50 ml,True,0.0,0.0,test
+hi-dos-0020,worst_case,hi,quantity,,,50 ml,,False,1.0,1.0,test
+hi-dos-0021,bad_network,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,clean,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है।,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,compressed_mobile,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है।,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,noisy_street,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,normal_call,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,snr0,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक ले लें,50 mg,50 mg,True,0.2,0.1081,test
+hi-dos-0021,snr10,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,snr20,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,snr5,hi,quantity,,दिन में एक बार पचास मिलीग्राम की खुराक लेनी है,50 mg,50 mg,True,0.0,0.0,test
+hi-dos-0021,worst_case,hi,quantity,,गेहूं की सात मिलीग्राम,50 mg,7 mg,False,0.9,0.6757,test
+hi-dos-0022,bad_network,hi,quantity,,रात को तीन गोलियाँ लेनी है।,3 tablet,3 tablet,True,0.0,0.0,test
+hi-dos-0022,clean,hi,quantity,,रात को तीन गोलियाँ लेनी है।,3 tablet,3 tablet,True,0.0,0.0,test
+hi-dos-0022,compressed_mobile,hi,quantity,,रात को तीन गोलियाँ लेनी है।,3 tablet,3 tablet,True,0.0,0.0,test
+hi-dos-0022,noisy_street,hi,quantity,,रात को तीन गोलियाँ लेनी चाहिए।,3 tablet,3 tablet,True,0.1667,0.1905,test
+hi-dos-0022,normal_call,hi,quantity,,रात को तीन गोलियाँ लेनी है।,3 tablet,3 tablet,True,0.0,0.0,test
+hi-dos-0022,snr0,hi,quantity,,रात को तीन गोलियां दे ली,3 tablet,3 tablet,True,0.3333,0.1905,test
+hi-dos-0022,snr10,hi,quantity,,रात को तीन गोलियाँ लेनी चाहिए।,3 tablet,3 tablet,True,0.1667,0.1905,test
+hi-dos-0022,snr20,hi,quantity,,रात को तीन गोलियाँ लेनी है।,3 tablet,3 tablet,True,0.0,0.0,test
+hi-dos-0022,snr5,hi,quantity,,रात को तीन गोलियां लेनी पड़ी,3 tablet,3 tablet,True,0.1667,0.1429,test
+hi-dos-0022,worst_case,hi,quantity,,,3 tablet,,False,1.0,1.0,test
+hi-dos-0023,bad_network,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,clean,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,compressed_mobile,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,noisy_street,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,normal_call,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,snr0,hi,quantity,,बच्चे को ढाई एमएम सीरम देना है,2.5 ml,,False,0.2857,0.125,calibrate
+hi-dos-0023,snr10,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,snr20,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है।,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,snr5,hi,quantity,,बच्चे को ढाई एम एल सीरप देना है,2.5 ml,2.5 ml,True,0.4286,0.0417,calibrate
+hi-dos-0023,worst_case,hi,quantity,,,2.5 ml,,False,1.0,1.0,calibrate
+hi-dos-0024,bad_network,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,clean,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,compressed_mobile,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,noisy_street,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,normal_call,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,snr0,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना चाहिए,1.5 ml,1.5 ml,True,0.4286,0.1667,test
+hi-dos-0024,snr10,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,snr20,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है।,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,snr5,hi,quantity,,बच्चे को डेढ़ एम एल सिरप देना है,1.5 ml,1.5 ml,True,0.2857,0.0,test
+hi-dos-0024,worst_case,hi,quantity,,,1.5 ml,,False,1.0,1.0,test
+hi-dos-0025,bad_network,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,clean,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,compressed_mobile,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,noisy_street,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,normal_call,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,snr0,hi,quantity,,पांच नाम पैर फिटनेस,5 mg,,False,0.8,0.6667,test
+hi-dos-0025,snr10,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,snr20,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,snr5,hi,quantity,,मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।,5 mg,5 mg,True,0.0,0.0,test
+hi-dos-0025,worst_case,hi,quantity,,गिरफ्तार से मना किया जाएगा,5 mg,,False,1.0,0.8182,test
+hi-dos-0026,bad_network,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,clean,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,compressed_mobile,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,noisy_street,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,normal_call,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,snr0,hi,quantity,,पंद्रह मिलीग्राम पैरा,15 mg,15 mg,True,0.6,0.4571,calibrate
+hi-dos-0026,snr10,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,snr20,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,snr5,hi,quantity,,मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए।,15 mg,15 mg,True,0.0,0.0,calibrate
+hi-dos-0026,worst_case,hi,quantity,,चुनावी,15 mg,,False,1.0,0.9429,calibrate
+hi-dos-0027,bad_network,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,clean,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,compressed_mobile,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,noisy_street,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,normal_call,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,snr0,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,snr10,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,snr20,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,snr5,hi,quantity,,हर बार आधा एम एल दवा पिलानी है।,0.5 ml,0.5 ml,True,0.2857,0.0,test
+hi-dos-0027,worst_case,hi,quantity,,हर बार आप,0.5 ml,,False,0.7143,0.6957,test
+hi-dos-0028,bad_network,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा रखी है।,50 mg,50 mg,True,0.125,0.0625,calibrate
+hi-dos-0028,clean,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है।,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,compressed_mobile,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है।,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,noisy_street,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,normal_call,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है।,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,snr0,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवाई,50 mg,50 mg,True,0.375,0.1875,calibrate
+hi-dos-0028,snr10,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,snr20,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा लिखी है।,50 mg,50 mg,True,0.0,0.0,calibrate
+hi-dos-0028,snr5,hi,quantity,,डॉक्टर ने पचास मिलीग्राम की दवा ली है,50 mg,50 mg,True,0.125,0.0625,calibrate
+hi-dos-0028,worst_case,hi,quantity,,,50 mg,,False,1.0,1.0,calibrate
+hi-dos-0029,bad_network,hi,quantity,,रात को दस गोलियाँ लेनी हैं।,10 tablet,10 tablet,True,0.1667,0.05,calibrate
+hi-dos-0029,clean,hi,quantity,,रात को दस गोलियाँ लेनी है।,10 tablet,10 tablet,True,0.0,0.0,calibrate
+hi-dos-0029,compressed_mobile,hi,quantity,,रात को दस गोलियाँ लेनी हैं।,10 tablet,10 tablet,True,0.1667,0.05,calibrate
+hi-dos-0029,noisy_street,hi,quantity,,रात को दस गोलियाँ लेनी है।,10 tablet,10 tablet,True,0.0,0.0,calibrate
+hi-dos-0029,normal_call,hi,quantity,,रात को दस गोलियाँ लेनी हैं।,10 tablet,10 tablet,True,0.1667,0.05,calibrate
+hi-dos-0029,snr0,hi,quantity,,रात को दस गोलियां चली,10 tablet,10 tablet,True,0.3333,0.25,calibrate
+hi-dos-0029,snr10,hi,quantity,,रात को दस गोलियाँ लेनी है।,10 tablet,10 tablet,True,0.0,0.0,calibrate
+hi-dos-0029,snr20,hi,quantity,,रात को दस गोलियाँ लेनी हैं।,10 tablet,10 tablet,True,0.1667,0.05,calibrate
+hi-dos-0029,snr5,hi,quantity,,रात को दस गोलियां चली है,10 tablet,10 tablet,True,0.1667,0.15,calibrate
+hi-dos-0029,worst_case,hi,quantity,,धन्यवाद,10 tablet,,False,1.0,0.95,calibrate
+hi-dos-0030,bad_network,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है।,650 mg,650 mg,True,0.0,0.0,calibrate
+hi-dos-0030,clean,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है।,650 mg,650 mg,True,0.0,0.0,calibrate
+hi-dos-0030,compressed_mobile,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है।,650 mg,650 mg,True,0.0,0.0,calibrate
+hi-dos-0030,noisy_street,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी,650 mg,650 mg,True,0.0833,0.0488,calibrate
+hi-dos-0030,normal_call,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है।,650 mg,650 mg,True,0.0,0.0,calibrate
+hi-dos-0030,snr0,hi,quantity,,दिन में एक बार फिर से पचास मिलीग्राम की खुराक,650 mg,50 mg,False,0.3333,0.2439,calibrate
+hi-dos-0030,snr10,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी,650 mg,650 mg,True,0.0833,0.0488,calibrate
+hi-dos-0030,snr20,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है।,650 mg,650 mg,True,0.0,0.0,calibrate
+hi-dos-0030,snr5,hi,quantity,,दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी,650 mg,650 mg,True,0.0833,0.0488,calibrate
+hi-dos-0030,worst_case,hi,quantity,,,650 mg,,False,1.0,1.0,calibrate
+hi-dos-0031,bad_network,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,clean,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,compressed_mobile,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,noisy_street,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,normal_call,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,snr0,hi,quantity,,हर बार ढाई एम एल दवा दिलाई,2.5 ml,2.5 ml,True,0.5714,0.2174,test
+hi-dos-0031,snr10,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,snr20,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,snr5,hi,quantity,,हर बार ढाई एम एल दवा पिलानी है।,2.5 ml,2.5 ml,True,0.2857,0.0,test
+hi-dos-0031,worst_case,hi,quantity,,हर बार हाई,2.5 ml,,False,0.7143,0.6957,test
+hi-dos-0032,bad_network,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,clean,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है।,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,compressed_mobile,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है।,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,noisy_street,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,normal_call,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,snr0,hi,quantity,,डॉक्टर ने सुबह एक,1 tablet,,False,0.5556,0.5172,test
+hi-dos-0032,snr10,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,snr20,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,snr5,hi,quantity,,डॉक्टर ने सुबह एक गोली लेने को कहा है,1 tablet,1 tablet,True,0.0,0.0,test
+hi-dos-0032,worst_case,hi,quantity,,डॉक्टर ने,1 tablet,,False,0.7778,0.7241,test
 hi-dte-0001,bad_network,hi,date,,मेरी अगली किस्त तीन अक्टूबर को है।,03-10,03-10,True,0.0,0.0,calibrate
 hi-dte-0001,clean,hi,date,,मेरी अगली किस्त तीन अक्टूबर को है।,03-10,03-10,True,0.0,0.0,calibrate
 hi-dte-0001,compressed_mobile,hi,date,,मेरी अगली किस्त तीन अक्टूबर को है।,03-10,03-10,True,0.0,0.0,calibrate
@@ -3559,6 +4449,256 @@ hi-dte-0040,snr10,hi,date,,पेमेंट की आखिरी तार�
 hi-dte-0040,snr20,hi,date,,पेमेंट की आखिरी तारीख बारह सितंबर है।,12-09,12-09,True,0.0,0.0,calibrate
 hi-dte-0040,snr5,hi,date,,पेमेंट की आखिरी तारीख बारह सितंबर है,12-09,12-09,True,0.0,0.0,calibrate
 hi-dte-0040,worst_case,hi,date,,नियमित की आखिरी नंबर,12-09,,False,0.7143,0.6667,calibrate
+hi-mob-0001,bad_network,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पाँच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,clean,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पाँच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,compressed_mobile,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पाँच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,noisy_street,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच नौ चार सात नौ नौ नौ पांच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,normal_call,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,snr0,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पाँच नौ चार सात नौ नौ नौ आठ शून्य,7594799950,7594799980,False,0.0667,0.087,calibrate
+hi-mob-0001,snr10,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच नौ चार सात नौ नौ नौ पांच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,snr20,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,snr5,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पाँच नौ चार सात नौ नौ नौ पाँच शून्य।",7594799950,7594799950,True,0.0,0.0,calibrate
+hi-mob-0001,worst_case,hi,phone_number,,इस नंबर पर सात नौ चार,7594799950,794,False,0.6,0.6522,calibrate
+hi-mob-0002,bad_network,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,clean,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,normal_call,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,snr0,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार नौ आठ एक आठ चार एक है,9574281841,9574981841,False,0.0714,0.0488,calibrate
+hi-mob-0002,snr10,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,snr20,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,snr5,hi,phone_number,,मेरा मोबाइल नंबर नौ पाँच सात चार दो आठ एक आठ चार एक है।,9574281841,9574281841,True,0.0,0.0,calibrate
+hi-mob-0002,worst_case,hi,phone_number,,,9574281841,,False,1.0,1.0,calibrate
+hi-mob-0003,bad_network,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात आठ एक आठ सात चार दो एक तीन शून्य।",7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,clean,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात आठ एक आठ सात चार दो एक तीन शून्य।",7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,compressed_mobile,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,noisy_street,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,normal_call,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,snr0,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,snr10,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,snr20,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,snr5,hi,phone_number,,इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य,7818742130,7818742130,True,0.0,0.0,calibrate
+hi-mob-0003,worst_case,hi,phone_number,,,7818742130,,False,1.0,1.0,calibrate
+hi-mob-0004,bad_network,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,clean,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,normal_call,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,snr0,hi,phone_number,,मेरा मोबाइल नंबर छः नौ आठ आठ तीन छः चार पाँच दो सात,6988364527,6988364527,True,0.2143,0.0976,test
+hi-mob-0004,snr10,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,snr20,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,snr5,hi,phone_number,,मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।,6988364527,6988364527,True,0.0,0.0,test
+hi-mob-0004,worst_case,hi,phone_number,,,6988364527,,False,1.0,1.0,test
+hi-mob-0005,bad_network,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,clean,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,normal_call,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,snr0,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह सात नौ आठ तीन एक,9899669831,9899679831,False,0.1429,0.1351,calibrate
+hi-mob-0005,snr10,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,snr20,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,snr5,hi,phone_number,,मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है।,9899669831,9899669831,True,0.0,0.0,calibrate
+hi-mob-0005,worst_case,hi,phone_number,,,9899669831,,False,1.0,1.0,calibrate
+hi-mob-0006,bad_network,hi,phone_number,,"इस नंबर पर कॉल कीजिए, छह आठ शून्य नौ चार आठ आठ दो सात एक",6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,clean,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक।,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,compressed_mobile,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक।,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,noisy_street,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,normal_call,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक।,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,snr0,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,snr10,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,snr20,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक।,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,snr5,hi,phone_number,,इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक,6809488271,6809488271,True,0.0,0.0,calibrate
+hi-mob-0006,worst_case,hi,phone_number,,,6809488271,,False,1.0,1.0,calibrate
+hi-mob-0007,bad_network,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,clean,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,compressed_mobile,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,noisy_street,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,normal_call,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,snr0,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,snr10,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,snr20,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,snr5,hi,phone_number,,"इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",9340923146,9340923146,True,0.0,0.0,test
+hi-mob-0007,worst_case,hi,phone_number,,,9340923146,,False,1.0,1.0,test
+hi-mob-0008,bad_network,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,clean,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,normal_call,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,snr0,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,snr10,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,snr20,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,snr5,hi,phone_number,,मेरा मोबाइल नंबर सात पाँच चार नौ आठ एक पाँच एक चार तीन है।,7549815143,7549815143,True,0.0,0.0,calibrate
+hi-mob-0008,worst_case,hi,phone_number,,मेरा मोबाइल नंबर सात आठ चार नौ आठ एक नौ एक चार,7549815143,784981914,False,0.2857,0.2955,calibrate
+hi-mob-0009,bad_network,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,clean,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,normal_call,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,snr0,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार।,7663535444,7663535444,True,0.0714,0.0435,calibrate
+hi-mob-0009,snr10,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,snr20,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,snr5,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार चार है।,7663535444,7663535444,True,0.0,0.0,calibrate
+hi-mob-0009,worst_case,hi,phone_number,,मेरा मोबाइल नंबर सात छह छह तीन पाँच तीन पाँच चार चार,7663535444,766353544,False,0.1429,0.1087,calibrate
+hi-mob-0010,bad_network,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच शून्य छह आठ चार नौ दो पांच चार।",7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,clean,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच शून्य छह आठ चार नौ दो पाँच चार।",7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,compressed_mobile,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पांच चार।,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,noisy_street,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पांच चार।,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,normal_call,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पाँच चार।,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,snr0,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पाँच शून्य छह आठ चार नौ दो पाँच चार,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,snr10,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पांच चार।,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,snr20,hi,phone_number,,इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पांच चार।,7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,snr5,hi,phone_number,,"इस नंबर पर कॉल कीजिए, सात पांच शून्य छह आठ चार नौ दो पांच चार।",7506849254,7506849254,True,0.0,0.0,test
+hi-mob-0010,worst_case,hi,phone_number,,इस नंबर पर कॉल किया पाँच चार,7506849254,,False,0.6,0.5217,test
+hi-mob-0011,bad_network,hi,phone_number,,इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच तीन शून्य नौ,6067557309,606755309,False,0.0667,0.0612,test
+hi-mob-0011,clean,hi,phone_number,,"इस नंबर पर कॉल कीजिए, छह शून्य छह सात पांच पांच सात तीन शून्य नौ।",6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,compressed_mobile,hi,phone_number,,"इस नंबर पर कॉल कीजिए, छह शून्य छह सात पांच पांच सात तीन शून्य नौ।",6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,noisy_street,hi,phone_number,,इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ,6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,normal_call,hi,phone_number,,"इस नंबर पर कॉल कीजिए, छह शून्य छह सात पांच पांच सात तीन शून्य नौ।",6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,snr0,hi,phone_number,,इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ,6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,snr10,hi,phone_number,,इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ,6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,snr20,hi,phone_number,,"इस नंबर पर कॉल कीजिए, छह शून्य छह सात पांच पांच सात तीन शून्य नौ।",6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,snr5,hi,phone_number,,इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ,6067557309,6067557309,True,0.0,0.0,test
+hi-mob-0011,worst_case,hi,phone_number,,इस नंबर पर कॉल,6067557309,,False,0.7333,0.7755,test
+hi-mob-0012,bad_network,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,clean,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,compressed_mobile,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,noisy_street,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,normal_call,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,snr0,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,snr10,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,snr20,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,snr5,hi,phone_number,,मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है।,9262092438,9262092438,True,0.0,0.0,calibrate
+hi-mob-0012,worst_case,hi,phone_number,,,9262092438,,False,1.0,1.0,calibrate
+hi-qty-0001,bad_network,hi,quantity,,मुझे पचास किलो चावल चाहिए,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,clean,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,compressed_mobile,hi,quantity,,मुझे पचास किलो चावल चाहिए,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,noisy_street,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,normal_call,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,snr0,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,snr10,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,snr20,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,snr5,hi,quantity,,मुझे पचास किलो चावल चाहिए।,50 kg,50 kg,True,0.0,0.0,calibrate
+hi-qty-0001,worst_case,hi,quantity,,बात करो,50 kg,,False,1.0,0.8571,calibrate
+hi-qty-0002,bad_network,hi,quantity,,टैंकर में पचास लीटर गीज़र भरवाना है।,50 litre,50 litre,True,0.1429,0.0714,test
+hi-qty-0002,clean,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,compressed_mobile,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,noisy_street,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,normal_call,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,snr0,hi,quantity,,टैंकर में पचास लीटर,50 litre,50 litre,True,0.4286,0.4286,test
+hi-qty-0002,snr10,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,snr20,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है।,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,snr5,hi,quantity,,टैंकर में पचास लीटर डीजल भरवाना है,50 litre,50 litre,True,0.0,0.0,test
+hi-qty-0002,worst_case,hi,quantity,,पचास विकेट,50 litre,,False,0.8571,0.8214,test
+hi-qty-0003,bad_network,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,clean,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है।,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,compressed_mobile,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,noisy_street,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,normal_call,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है।,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,snr0,hi,quantity,,मंडी में चालीस क्विंटल धान की फसल,40 quintal,40 quintal,True,0.2857,0.2414,test
+hi-qty-0003,snr10,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,snr20,hi,quantity,,मंडी में चालीस क्विंटल धान बेचना है,40 quintal,40 quintal,True,0.0,0.0,test
+hi-qty-0003,snr5,hi,quantity,,मंडी में चालीस क्विंटल धान बेचा,40 quintal,40 quintal,True,0.2857,0.1034,test
+hi-qty-0003,worst_case,hi,quantity,,राहगीरों के बाद,40 quintal,,False,1.0,0.8621,test
+hi-qty-0004,bad_network,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,clean,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,compressed_mobile,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,noisy_street,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,normal_call,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,snr0,hi,quantity,,,13 quintal,,False,1.0,1.0,calibrate
+hi-qty-0004,snr10,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,snr20,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,snr5,hi,quantity,,इस साल फसल तेरह क्विंटल हुई है,13 quintal,13 quintal,True,0.0,0.0,calibrate
+hi-qty-0004,worst_case,hi,quantity,,हमारे जीवन में,13 quintal,,False,1.0,0.875,calibrate
+hi-qty-0005,bad_network,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है।,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,clean,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है।,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,compressed_mobile,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है।,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,noisy_street,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,normal_call,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है।,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,snr0,hi,quantity,,टैंकर में बारह लटर डीजल,12 litre,,False,0.4286,0.3214,calibrate
+hi-qty-0005,snr10,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,snr20,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है।,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,snr5,hi,quantity,,टैंकर में बारह लीटर डीजल भरवाना है,12 litre,12 litre,True,0.0,0.0,calibrate
+hi-qty-0005,worst_case,hi,quantity,,,12 litre,,False,1.0,1.0,calibrate
+hi-qty-0006,bad_network,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,clean,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,compressed_mobile,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,noisy_street,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,normal_call,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,snr0,hi,quantity,,रोज बीस लीटर दूध चाहिए,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,snr10,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,snr20,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,snr5,hi,quantity,,रोज बीस लीटर दूध चाहिए।,20 litre,20 litre,True,0.0,0.0,calibrate
+hi-qty-0006,worst_case,hi,quantity,,,20 litre,,False,1.0,1.0,calibrate
+hi-qty-0007,bad_network,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,clean,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,compressed_mobile,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,noisy_street,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,normal_call,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,snr0,hi,quantity,,इस साल फसल चौदह प्रतिशत,14 quintal,,False,0.4286,0.4583,calibrate
+hi-qty-0007,snr10,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,snr20,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,snr5,hi,quantity,,इस साल फसल चौदह क्विंटल हुई है,14 quintal,14 quintal,True,0.0,0.0,calibrate
+hi-qty-0007,worst_case,hi,quantity,,इस योजना को भी उपाय करना होगा,14 quintal,,False,0.8571,0.875,calibrate
+hi-qty-0008,bad_network,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,clean,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,compressed_mobile,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,noisy_street,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,normal_call,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,snr0,hi,quantity,,दो लीटर दूध चाहिए,2 litre,2 litre,True,0.2,0.1765,calibrate
+hi-qty-0008,snr10,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,snr20,hi,quantity,,रोज दो लीटर दूध चाहिए।,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,snr5,hi,quantity,,रोज दो लीटर दूध चाहिए,2 litre,2 litre,True,0.0,0.0,calibrate
+hi-qty-0008,worst_case,hi,quantity,,,2 litre,,False,1.0,1.0,calibrate
+hi-qty-0009,bad_network,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,clean,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,compressed_mobile,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,noisy_street,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,normal_call,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,snr0,hi,quantity,,मुझे पांच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,snr10,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,snr20,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,snr5,hi,quantity,,मुझे पाँच किलो चावल चाहिए।,5 kg,5 kg,True,0.0,0.0,test
+hi-qty-0009,worst_case,hi,quantity,,यह पांच चालीस,5 kg,,False,0.8,0.6667,test
+hi-qty-0010,bad_network,hi,quantity,,इस बार चौदह किलो गेहूँ भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,clean,hi,quantity,,इस बार चौदह किलो गेहूँ भेजना है।,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,compressed_mobile,hi,quantity,,इस बार चौदह किलो गेहूं भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,noisy_street,hi,quantity,,इस बार चौदह किलो गेहूं भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,normal_call,hi,quantity,,इस बार चौदह किलो गेहूँ भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,snr0,hi,quantity,,इस बार चौदह किलो गेहूं बोई,14 kg,14 kg,True,0.2857,0.28,test
+hi-qty-0010,snr10,hi,quantity,,इस बार चौदह किलो गेहूं भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,snr20,hi,quantity,,इस बार चौदह किलो गेहूं भेजना है,14 kg,14 kg,True,0.0,0.0,test
+hi-qty-0010,snr5,hi,quantity,,इस बार चौदह किलो गेहूं बेचना है,14 kg,14 kg,True,0.1429,0.08,test
+hi-qty-0010,worst_case,hi,quantity,,इस बार,14 kg,,False,0.7143,0.8,test
+hi-qty-0011,bad_network,hi,quantity,,इस बार पंद्रह किलो गेहूँ बेचना है,15 kg,15 kg,True,0.1429,0.0741,calibrate
+hi-qty-0011,clean,hi,quantity,,इस बार पंद्रह किलो गेहूँ भेजना है।,15 kg,15 kg,True,0.0,0.0,calibrate
+hi-qty-0011,compressed_mobile,hi,quantity,,इस बार पंद्रह किलो गेहूँ भेजना है।,15 kg,15 kg,True,0.0,0.0,calibrate
+hi-qty-0011,noisy_street,hi,quantity,,इस बार पन्द्रह किलो गेहूं बेचना है,15 kg,15 kg,True,0.2857,0.1481,calibrate
+hi-qty-0011,normal_call,hi,quantity,,इस बार पंद्रह किलो गेहूँ भेजना है।,15 kg,15 kg,True,0.0,0.0,calibrate
+hi-qty-0011,snr0,hi,quantity,,इस बार पंद्रह किलो की,15 kg,15 kg,True,0.4286,0.4444,calibrate
+hi-qty-0011,snr10,hi,quantity,,इस बार पन्द्रह किलो गेहूं बेचना है,15 kg,15 kg,True,0.2857,0.1481,calibrate
+hi-qty-0011,snr20,hi,quantity,,इस बार पंद्रह किलो गेहूँ भेजना है।,15 kg,15 kg,True,0.0,0.0,calibrate
+hi-qty-0011,snr5,hi,quantity,,इस बार पंद्रह किलो गेहूं बेचना है,15 kg,15 kg,True,0.1429,0.0741,calibrate
+hi-qty-0011,worst_case,hi,quantity,,एक,15 kg,,False,1.0,0.963,calibrate
+hi-qty-0012,bad_network,hi,quantity,,मुझे चालीस किलो चावल चाहिए,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,clean,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,compressed_mobile,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,noisy_street,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,normal_call,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,snr0,hi,quantity,,,40 kg,,False,1.0,1.0,test
+hi-qty-0012,snr10,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,snr20,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,snr5,hi,quantity,,मुझे चालीस किलो चावल चाहिए।,40 kg,40 kg,True,0.0,0.0,test
+hi-qty-0012,worst_case,hi,quantity,,,40 kg,,False,1.0,1.0,test
+hi-qty-0013,bad_network,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,clean,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,compressed_mobile,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,noisy_street,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,normal_call,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,snr0,hi,quantity,,मंडी में तीस क्विंटल धान,30 quintal,30 quintal,True,0.2857,0.2593,calibrate
+hi-qty-0013,snr10,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,snr20,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है।,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,snr5,hi,quantity,,मंडी में तीस क्विंटल धान बेचना है,30 quintal,30 quintal,True,0.0,0.0,calibrate
+hi-qty-0013,worst_case,hi,quantity,,मम्मी को हारी सुनने,30 quintal,,False,1.0,0.7778,calibrate
 hi-yes-0001,bad_network,hi,yes_no,,हाँ आगे बढ़िए,yes,yes,True,0.0,0.0,calibrate
 hi-yes-0001,clean,hi,yes_no,,हाँ आगे बढ़िए।,yes,yes,True,0.0,0.0,calibrate
 hi-yes-0001,compressed_mobile,hi,yes_no,,हाँ आगे बढ़िए,yes,yes,True,0.0,0.0,calibrate

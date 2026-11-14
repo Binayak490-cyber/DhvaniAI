@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0004__snr0",
+ "transcript": "मेरा मोबाइल नंबर छः नौ आठ आठ तीन छः चार पाँच दो सात",
+ "model": "prisma-v2.5",
+ "processing_time": 0.16689014434814453,
+ "end_to_end_latency": 0.16874265670776367,
+ "_meta": {
+  "clip_id": "hi-mob-0004",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 8.16,
+  "text": "मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पांच दो सात है",
+  "model": "prisma-v2.5"
+ }
+}

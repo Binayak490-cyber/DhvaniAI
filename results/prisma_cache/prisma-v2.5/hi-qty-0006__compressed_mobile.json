@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0006__compressed_mobile",
+ "transcript": "रोज बीस लीटर दूध चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07152247428894043,
+ "end_to_end_latency": 0.07291293144226074,
+ "_meta": {
+  "clip_id": "hi-qty-0006",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.0,
+  "text": "रोज़ बीस लीटर दूध चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

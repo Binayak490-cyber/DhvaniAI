@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0002__snr0",
+ "transcript": "এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক বিন্দু পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09706330299377441,
+ "end_to_end_latency": 0.09845542907714844,
+ "_meta": {
+  "clip_id": "bn-mob-0002",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 6.64,
+  "text": "এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

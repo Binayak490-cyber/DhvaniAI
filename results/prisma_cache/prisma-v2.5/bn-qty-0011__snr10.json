@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0011__snr10",
+ "transcript": "এই বছর ফসল চৌদ্দ কুইন্টাল হয়েছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1426403522491455,
+ "end_to_end_latency": 0.14403915405273438,
+ "_meta": {
+  "clip_id": "bn-qty-0011",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "এই বছর ফসল চোদ্দ কুইন্টাল হয়েছে",
+  "model": "prisma-v2.5"
+ }
+}

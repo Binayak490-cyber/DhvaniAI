@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0009__snr5",
+ "transcript": "রোজ বিশ লিটার দুধ রাখবেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12486910820007324,
+ "end_to_end_latency": 0.12608051300048828,
+ "_meta": {
+  "clip_id": "bn-qty-0009",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "রোজ বিশ লিটার দুধ লাগবে",
+  "model": "prisma-v2.5"
+ }
+}

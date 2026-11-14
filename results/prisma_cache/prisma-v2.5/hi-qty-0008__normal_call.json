@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0008__normal_call",
+ "transcript": "रोज दो लीटर दूध चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10396361351013184,
+ "end_to_end_latency": 0.10513591766357422,
+ "_meta": {
+  "clip_id": "hi-qty-0008",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 1.52,
+  "text": "रोज़ दो लीटर दूध चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

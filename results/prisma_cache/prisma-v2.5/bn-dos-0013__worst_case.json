@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0013__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10121297836303711,
+ "end_to_end_latency": 0.10238862037658691,
+ "_meta": {
+  "clip_id": "bn-dos-0013",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.64,
+  "text": "প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

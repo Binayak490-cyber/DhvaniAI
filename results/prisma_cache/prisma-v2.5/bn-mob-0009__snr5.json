@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0009__snr5",
+ "transcript": "আমার মোবাইল নম্বর ছ ছয় ছয় চার দুই নয় সাত সাত এক ছয় এক",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1621396541595459,
+ "end_to_end_latency": 0.1636209487915039,
+ "_meta": {
+  "clip_id": "bn-mob-0009",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.76,
+  "text": "আমার মোবাইল নম্বর ছয় ছয় চার দুই নয় সাত সাত এক ছয় এক",
+  "model": "prisma-v2.5"
+ }
+}

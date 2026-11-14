@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0028__compressed_mobile",
+ "transcript": "डॉक्टर ने पचास मिलीग्राम की दवा लिखी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06268024444580078,
+ "end_to_end_latency": 0.06371116638183594,
+ "_meta": {
+  "clip_id": "hi-dos-0028",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.0,
+  "text": "डॉक्टर ने पचास मिलीग्राम की दवा लिखी है",
+  "model": "prisma-v2.5"
+ }
+}

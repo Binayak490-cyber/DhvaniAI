@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0002__snr0",
+ "transcript": "दिन में एक बार सात सौ मीडिया की",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13758325576782227,
+ "end_to_end_latency": 0.1391439437866211,
+ "_meta": {
+  "clip_id": "hi-dos-0002",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

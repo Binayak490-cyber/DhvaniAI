@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0018__compressed_mobile",
+ "transcript": "প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.3027064800262451,
+ "end_to_end_latency": 0.3039968013763428,
+ "_meta": {
+  "clip_id": "bn-dos-0018",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.96,
+  "text": "প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

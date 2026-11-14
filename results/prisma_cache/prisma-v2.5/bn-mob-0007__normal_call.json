@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0007__normal_call",
+ "transcript": "আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই",
+ "model": "prisma-v2.5",
+ "processing_time": 0.17376255989074707,
+ "end_to_end_latency": 0.1750192642211914,
+ "_meta": {
+  "clip_id": "bn-mob-0007",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 3.84,
+  "text": "আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই",
+  "model": "prisma-v2.5"
+ }
+}

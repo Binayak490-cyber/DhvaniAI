@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0019__snr0",
+ "transcript": "मुझे पांच सौ मिलीग्राम पैराटामिन चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05793333053588867,
+ "end_to_end_latency": 0.059201717376708984,
+ "_meta": {
+  "clip_id": "hi-dos-0019",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.96,
+  "text": "मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

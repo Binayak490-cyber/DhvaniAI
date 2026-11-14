@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0003__normal_call",
+ "transcript": "আমার পনেরো মিলিগ্রামের প্যারাসিটামল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14734196662902832,
+ "end_to_end_latency": 0.14873719215393066,
+ "_meta": {
+  "clip_id": "bn-dos-0003",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 3.12,
+  "text": "আমার পনেরো মিলিগ্রাম এর প্যারাসিটামল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

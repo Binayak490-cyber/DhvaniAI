@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0013__worst_case",
+ "transcript": "मम्मी को हारी सुनने",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11629438400268555,
+ "end_to_end_latency": 0.11745452880859375,
+ "_meta": {
+  "clip_id": "hi-qty-0013",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मंडी में तीस क्विंटल धान बेचना है",
+  "model": "prisma-v2.5"
+ }
+}

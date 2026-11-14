@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0012__noisy_street",
+ "transcript": "बच्चे को आधा एम एल सिरप देना है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0769186019897461,
+ "end_to_end_latency": 0.0780324935913086,
+ "_meta": {
+  "clip_id": "hi-dos-0012",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.0,
+  "text": "बच्चे को आधा एमएल सिरप देना है",
+  "model": "prisma-v2.5"
+ }
+}

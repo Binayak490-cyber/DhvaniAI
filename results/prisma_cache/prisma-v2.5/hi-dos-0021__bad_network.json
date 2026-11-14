@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0021__bad_network",
+ "transcript": "दिन में एक बार पचास मिलीग्राम की खुराक लेनी है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08143496513366699,
+ "end_to_end_latency": 0.08292055130004883,
+ "_meta": {
+  "clip_id": "hi-dos-0021",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.56,
+  "text": "दिन में एक बार पचास मिलीग्राम की खुराक लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0010__snr0",
+ "transcript": "জন্য একবার ছয়শো পঞ্চাশ নামী গ্রাম দুধ দিতেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12336897850036621,
+ "end_to_end_latency": 0.1245272159576416,
+ "_meta": {
+  "clip_id": "bn-dos-0010",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 3.84,
+  "text": "দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0012__noisy_street",
+ "transcript": "এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15887022018432617,
+ "end_to_end_latency": 0.16080284118652344,
+ "_meta": {
+  "clip_id": "bn-mob-0012",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 6.8,
+  "text": "এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়",
+  "model": "prisma-v2.5"
+ }
+}

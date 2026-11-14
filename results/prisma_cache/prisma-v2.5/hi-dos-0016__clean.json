@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0016__clean",
+ "transcript": "दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07671689987182617,
+ "end_to_end_latency": 0.07817625999450684,
+ "_meta": {
+  "clip_id": "hi-dos-0016",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 4.0,
+  "text": "दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

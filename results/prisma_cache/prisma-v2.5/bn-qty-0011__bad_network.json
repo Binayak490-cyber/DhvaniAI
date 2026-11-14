@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0011__bad_network",
+ "transcript": "এই বছর ফসল চোদ্দো কুইন্টাল হয়েছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11079978942871094,
+ "end_to_end_latency": 0.11187100410461426,
+ "_meta": {
+  "clip_id": "bn-qty-0011",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "এই বছর ফসল চোদ্দ কুইন্টাল হয়েছে",
+  "model": "prisma-v2.5"
+ }
+}

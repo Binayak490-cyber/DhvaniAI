@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0007__snr20",
+ "transcript": "ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12257170677185059,
+ "end_to_end_latency": 0.12386822700500488,
+ "_meta": {
+  "clip_id": "bn-dos-0007",
+  "condition": "snr20",
+  "language": "bn",
+  "seconds": 2.88,
+  "text": "ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন",
+  "model": "prisma-v2.5"
+ }
+}

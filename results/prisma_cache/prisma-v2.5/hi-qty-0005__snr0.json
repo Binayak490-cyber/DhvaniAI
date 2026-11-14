@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0005__snr0",
+ "transcript": "टैंकर में बारह लटर डीजल",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10174560546875,
+ "end_to_end_latency": 0.10286283493041992,
+ "_meta": {
+  "clip_id": "hi-qty-0005",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.92,
+  "text": "टैंकर में बारह लीटर डीज़ल भरवाना है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0002__noisy_street",
+ "transcript": "এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.18222641944885254,
+ "end_to_end_latency": 0.1839759349822998,
+ "_meta": {
+  "clip_id": "bn-mob-0002",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 6.64,
+  "text": "এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ",
+  "model": "prisma-v2.5"
+ }
+}

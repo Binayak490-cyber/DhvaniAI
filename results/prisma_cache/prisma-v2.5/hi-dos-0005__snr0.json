@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0005__snr0",
+ "transcript": "बच्चे को पंद्रह एमएल सिरप देना",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12059187889099121,
+ "end_to_end_latency": 0.12180829048156738,
+ "_meta": {
+  "clip_id": "hi-dos-0005",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.32,
+  "text": "बच्चे को पंद्रह एमएल सिरप देना है",
+  "model": "prisma-v2.5"
+ }
+}

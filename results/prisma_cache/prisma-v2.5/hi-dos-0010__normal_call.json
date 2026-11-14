@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0010__normal_call",
+ "transcript": "डॉक्टर ने पाँच मिलीग्राम की दवा लिखी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11386609077453613,
+ "end_to_end_latency": 0.11499953269958496,
+ "_meta": {
+  "clip_id": "hi-dos-0010",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "डॉक्टर ने पांच मिलीग्राम की दवा लिखी है",
+  "model": "prisma-v2.5"
+ }
+}

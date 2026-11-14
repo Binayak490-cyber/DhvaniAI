@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0006__snr10",
+ "transcript": "इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05890250205993652,
+ "end_to_end_latency": 0.06010293960571289,
+ "_meta": {
+  "clip_id": "hi-mob-0006",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 6.0,
+  "text": "इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक",
+  "model": "prisma-v2.5"
+ }
+}

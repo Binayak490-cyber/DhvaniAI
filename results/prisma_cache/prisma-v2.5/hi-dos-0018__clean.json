@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0018__clean",
+ "transcript": "रात को दो गोलियाँ लेनी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05497574806213379,
+ "end_to_end_latency": 0.05651998519897461,
+ "_meta": {
+  "clip_id": "hi-dos-0018",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 1.76,
+  "text": "रात को दो गोलियां लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

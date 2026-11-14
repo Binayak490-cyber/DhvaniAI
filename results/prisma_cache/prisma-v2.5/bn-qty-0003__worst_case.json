@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0003__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1463167667388916,
+ "end_to_end_latency": 0.14755940437316895,
+ "_meta": {
+  "clip_id": "bn-qty-0003",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.4,
+  "text": "এবার পনেরো কেজি গম পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

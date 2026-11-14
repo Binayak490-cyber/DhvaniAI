@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0011__snr0",
+ "transcript": "रात को एक गोली लेनी है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07538914680480957,
+ "end_to_end_latency": 0.07685303688049316,
+ "_meta": {
+  "clip_id": "hi-dos-0011",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 1.6,
+  "text": "रात को एक गोली लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

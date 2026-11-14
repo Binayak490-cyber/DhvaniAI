@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0010__normal_call",
+ "transcript": "এবার চৌদ্দ কেজি গম পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11992430686950684,
+ "end_to_end_latency": 0.12112903594970703,
+ "_meta": {
+  "clip_id": "bn-qty-0010",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "এবার চোদ্দ কেজি গম পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0004__bad_network",
+ "transcript": "मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पाँच दो सात है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1303696632385254,
+ "end_to_end_latency": 0.13178801536560059,
+ "_meta": {
+  "clip_id": "hi-mob-0004",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 8.16,
+  "text": "मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पांच दो सात है",
+  "model": "prisma-v2.5"
+ }
+}

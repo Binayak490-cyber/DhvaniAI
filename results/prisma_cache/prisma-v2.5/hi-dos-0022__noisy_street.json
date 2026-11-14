@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0022__noisy_street",
+ "transcript": "रात को तीन गोलियाँ लेनी चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13158369064331055,
+ "end_to_end_latency": 0.13265013694763184,
+ "_meta": {
+  "clip_id": "hi-dos-0022",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "रात को तीन गोलियां लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

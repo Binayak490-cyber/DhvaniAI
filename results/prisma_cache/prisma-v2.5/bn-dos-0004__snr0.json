@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0004__snr0",
+ "transcript": "ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13500237464904785,
+ "end_to_end_latency": 0.1362307071685791,
+ "_meta": {
+  "clip_id": "bn-dos-0004",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 3.44,
+  "text": "ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন",
+  "model": "prisma-v2.5"
+ }
+}

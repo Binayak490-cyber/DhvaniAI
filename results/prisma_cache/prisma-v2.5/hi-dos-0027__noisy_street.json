@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0027__noisy_street",
+ "transcript": "हर बार आधा एम एल दवा पिलानी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12434554100036621,
+ "end_to_end_latency": 0.1255958080291748,
+ "_meta": {
+  "clip_id": "hi-dos-0027",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "हर बार आधा एमएल दवा पिलानी है",
+  "model": "prisma-v2.5"
+ }
+}

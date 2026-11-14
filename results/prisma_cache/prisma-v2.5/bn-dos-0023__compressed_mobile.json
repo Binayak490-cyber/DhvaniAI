@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0023__compressed_mobile",
+ "transcript": "আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11873817443847656,
+ "end_to_end_latency": 0.1200566291809082,
+ "_meta": {
+  "clip_id": "bn-dos-0023",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0009__noisy_street",
+ "transcript": "डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05816459655761719,
+ "end_to_end_latency": 0.059388160705566406,
+ "_meta": {
+  "clip_id": "hi-dos-0009",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "डॉक्टर ने सुबह दस गोलियां लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

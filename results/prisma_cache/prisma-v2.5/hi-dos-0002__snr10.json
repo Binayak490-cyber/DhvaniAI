@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0002__snr10",
+ "transcript": "दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी चाहिए",
+ "model": "prisma-v2.5",
+ "processing_time": 0.13317251205444336,
+ "end_to_end_latency": 0.13437771797180176,
+ "_meta": {
+  "clip_id": "hi-dos-0002",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 3.36,
+  "text": "दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

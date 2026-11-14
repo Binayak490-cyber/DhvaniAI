@@ -140,7 +140,15 @@ def main() -> None:
             top_conf[x["language"]].append(x)
     for k in top_conf:  # most frequent first, milder conditions first (more surprising)
         top_conf[k].sort(key=lambda x: (-int(x["count"]), SLIDER.index(x["condition"]) if x["condition"] in SLIDER else 99))
-    data = {"clips": clips, "slider": [{"key": c, "label": LABELS[c]} for c in SLIDER],
+    # error rate by value type x condition (both languages), for the "any number that matters" table
+    by_type = defaultdict(lambda: [0, 0])
+    for r in rows:
+        k = (r["entity_type"], r["language"], r["condition"])
+        by_type[k][0] += 1
+        by_type[k][1] += r["entity_correct"] != "True"
+    type_table = [{"type": et, "language": lang, "condition": c, "n": v[0], "eer": v[1] / v[0]}
+                  for (et, lang, c), v in by_type.items()]
+    data = {"clips": clips, "slider": [{"key": c, "label": LABELS[c]} for c in SLIDER], "by_type": type_table,
             "summary": summary, "gate": gate_summary, "gate_by_lang": per_lang_gate,
             "confusions": {k: v[:8] for k, v in top_conf.items()}}
     DEMO.mkdir(exist_ok=True)

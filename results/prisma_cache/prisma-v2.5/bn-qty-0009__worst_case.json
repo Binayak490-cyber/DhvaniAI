@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0009__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.08706808090209961,
+ "end_to_end_latency": 0.08820700645446777,
+ "_meta": {
+  "clip_id": "bn-qty-0009",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "রোজ বিশ লিটার দুধ লাগবে",
+  "model": "prisma-v2.5"
+ }
+}

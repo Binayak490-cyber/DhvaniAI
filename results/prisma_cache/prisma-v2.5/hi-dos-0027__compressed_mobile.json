@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0027__compressed_mobile",
+ "transcript": "हर बार आधा एम एल दवा पिलानी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10118865966796875,
+ "end_to_end_latency": 0.10256814956665039,
+ "_meta": {
+  "clip_id": "hi-dos-0027",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "हर बार आधा एमएल दवा पिलानी है",
+  "model": "prisma-v2.5"
+ }
+}

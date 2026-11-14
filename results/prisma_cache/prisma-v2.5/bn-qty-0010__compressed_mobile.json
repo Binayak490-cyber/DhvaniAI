@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0010__compressed_mobile",
+ "transcript": "এবার চৌদ্দ কেজি গম পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10069680213928223,
+ "end_to_end_latency": 0.10194945335388184,
+ "_meta": {
+  "clip_id": "bn-qty-0010",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "এবার চোদ্দ কেজি গম পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

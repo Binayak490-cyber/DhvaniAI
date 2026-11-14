@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0014__snr10",
+ "transcript": "हर बार पचास एमएल दवा पिलानी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12377214431762695,
+ "end_to_end_latency": 0.12501168251037598,
+ "_meta": {
+  "clip_id": "hi-dos-0014",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "हर बार पचास एमएल दवा पिलानी है",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0007__noisy_street",
+ "transcript": "इस नंबर पर कॉल कीजिए, नौ तीन चार शून्य नौ दो तीन एक चार छह।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07689523696899414,
+ "end_to_end_latency": 0.07808470726013184,
+ "_meta": {
+  "clip_id": "hi-mob-0007",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 4.24,
+  "text": "इस नंबर पर कॉल कीजिए नौ तीन चार शून्य नौ दो तीन एक चार छह",
+  "model": "prisma-v2.5"
+ }
+}

@@ -6,7 +6,7 @@ from pathlib import Path
 
 ID_PATTERN = re.compile(r"^[a-z]+-[a-z]+-\d{4}$")
 ALLOWED_LANGUAGES = {"hi", "en", "bn", "ta", "te", "mr", "gu", "kn", "ml", "pa", "or", "as"}
-ALLOWED_ENTITY_TYPES = {"money_amount", "digit_string", "date", "phone_number", "account_number", "yes_no"}
+ALLOWED_ENTITY_TYPES = {"money_amount", "digit_string", "date", "phone_number", "account_number", "yes_no", "quantity"}
 ALLOWED_SPLITS = {"calibrate", "test"}
 REQUIRED_KEYS = {"id", "language", "text", "entity_type", "entity_value", "voice", "speed", "split"}
 

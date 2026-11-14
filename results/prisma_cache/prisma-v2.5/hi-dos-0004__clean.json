@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0004__clean",
+ "transcript": "बच्चे को पाँच एम एल सिरप देना है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11488986015319824,
+ "end_to_end_latency": 0.11652112007141113,
+ "_meta": {
+  "clip_id": "hi-dos-0004",
+  "condition": "clean",
+  "language": "hi",
+  "seconds": 2.8,
+  "text": "बच्चे को पांच एमएल सिरप देना है",
+  "model": "prisma-v2.5"
+ }
+}

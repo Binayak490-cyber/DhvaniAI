@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0022__snr20",
+ "transcript": "रात को तीन गोलियाँ लेनी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11574268341064453,
+ "end_to_end_latency": 0.11681723594665527,
+ "_meta": {
+  "clip_id": "hi-dos-0022",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.24,
+  "text": "रात को तीन गोलियां लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

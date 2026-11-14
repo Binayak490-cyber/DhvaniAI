@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0012__bad_network",
+ "transcript": "बच्चे को आधा एमएल सिरप देना है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10596585273742676,
+ "end_to_end_latency": 0.107177734375,
+ "_meta": {
+  "clip_id": "hi-dos-0012",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.0,
+  "text": "बच्चे को आधा एमएल सिरप देना है",
+  "model": "prisma-v2.5"
+ }
+}

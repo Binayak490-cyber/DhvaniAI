@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0012__snr5",
+ "transcript": "ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14649510383605957,
+ "end_to_end_latency": 0.14805316925048828,
+ "_meta": {
+  "clip_id": "bn-dos-0012",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 3.28,
+  "text": "ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

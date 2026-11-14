@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0010__snr0",
+ "transcript": "इस बार चौदह किलो गेहूं बोई",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0810232162475586,
+ "end_to_end_latency": 0.08218193054199219,
+ "_meta": {
+  "clip_id": "hi-qty-0010",
+  "condition": "snr0",
+  "language": "hi",
+  "seconds": 2.72,
+  "text": "इस बार चौदह किलो गेहूं भेजना है",
+  "model": "prisma-v2.5"
+ }
+}

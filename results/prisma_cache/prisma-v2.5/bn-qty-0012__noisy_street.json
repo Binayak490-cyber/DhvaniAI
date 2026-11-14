@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0012__noisy_street",
+ "transcript": "ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12203812599182129,
+ "end_to_end_latency": 0.12304377555847168,
+ "_meta": {
+  "clip_id": "bn-qty-0012",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 3.68,
+  "text": "ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

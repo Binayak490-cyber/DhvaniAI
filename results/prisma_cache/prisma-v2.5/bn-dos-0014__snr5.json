@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0014__snr5",
+ "transcript": "প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1131901741027832,
+ "end_to_end_latency": 0.11450314521789551,
+ "_meta": {
+  "clip_id": "bn-dos-0014",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.8,
+  "text": "প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

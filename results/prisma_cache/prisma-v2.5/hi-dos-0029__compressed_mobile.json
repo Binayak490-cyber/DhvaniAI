@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0029__compressed_mobile",
+ "transcript": "रात को दस गोलियाँ लेनी हैं।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1280815601348877,
+ "end_to_end_latency": 0.12928366661071777,
+ "_meta": {
+  "clip_id": "hi-dos-0029",
+  "condition": "compressed_mobile",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "रात को दस गोलियां लेनी है",
+  "model": "prisma-v2.5"
+ }
+}

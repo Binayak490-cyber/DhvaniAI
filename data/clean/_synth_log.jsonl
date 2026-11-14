@@ -380,3 +380,122 @@
 {"id": "bn-dte-0039", "text": "পেমেন্টের শেষ তারিখ বারোই এপ্রিল", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.4}
 {"id": "bn-dgt-0048", "text": "আমার কাস্টমার আইডির শেষ সংখ্যাগুলো আট আট নয় পাঁচ সাত পাঁচ", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
 {"id": "bn-dte-0040", "text": "আমার বেতন ত্রিশে আগস্ট আসবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-dos-0001", "text": "डॉक्टर ने सुबह तीन गोलियां लेने को कहा है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.2}
+{"id": "hi-dos-0002", "text": "दिन में एक बार पांच सौ मिलीग्राम की खुराक लेनी है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.36}
+{"id": "hi-dos-0003", "text": "डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.08}
+{"id": "hi-dos-0004", "text": "बच्चे को पांच एमएल सिरप देना है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "hi-qty-0001", "text": "मुझे पचास किलो चावल चाहिए", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-mob-0001", "text": "इस नंबर पर कॉल कीजिए सात पांच नौ चार सात नौ नौ नौ पांच शून्य", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.84}
+{"id": "hi-dos-0005", "text": "बच्चे को पंद्रह एमएल सिरप देना है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dos-0006", "text": "मुझे दो सौ पचास मिलीग्राम पैरासिटामोल चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "hi-mob-0002", "text": "मेरा मोबाइल नंबर नौ पांच सात चार दो आठ एक आठ चार एक है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 4.8}
+{"id": "hi-dos-0007", "text": "हर बार डेढ़ एमएल दवा पिलानी है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-dos-0008", "text": "डॉक्टर ने सुबह दो गोलियां लेने को कहा है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "hi-dos-0009", "text": "डॉक्टर ने सुबह दस गोलियां लेने को कहा है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-dos-0010", "text": "डॉक्टर ने पांच मिलीग्राम की दवा लिखी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-mob-0003", "text": "इस नंबर पर कॉल कीजिए सात आठ एक आठ सात चार दो एक तीन शून्य", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 7.04}
+{"id": "hi-qty-0002", "text": "टैंकर में पचास लीटर डीज़ल भरवाना है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "hi-mob-0004", "text": "मेरा मोबाइल नंबर छह नौ आठ आठ तीन छह चार पांच दो सात है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 8.16}
+{"id": "hi-dos-0011", "text": "रात को एक गोली लेनी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.6}
+{"id": "hi-mob-0005", "text": "मेरा मोबाइल नंबर नौ आठ नौ नौ छह छह नौ आठ तीन एक है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.04}
+{"id": "hi-dos-0012", "text": "बच्चे को आधा एमएल सिरप देना है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "hi-qty-0003", "text": "मंडी में चालीस क्विंटल धान बेचना है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-dos-0013", "text": "हर बार पंद्रह एमएल दवा पिलानी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-mob-0006", "text": "इस नंबर पर कॉल कीजिए छह आठ शून्य नौ चार आठ आठ दो सात एक", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 6.0}
+{"id": "hi-dos-0014", "text": "हर बार पचास एमएल दवा पिलानी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "hi-mob-0007", "text": "इस नंबर पर कॉल कीजिए नौ तीन चार शून्य नौ दो तीन एक चार छह", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 4.24}
+{"id": "hi-dos-0015", "text": "हर बार पांच एमएल दवा पिलानी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "hi-qty-0004", "text": "इस साल फसल तेरह क्विंटल हुई है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-dos-0016", "text": "दिन में एक बार पंद्रह मिलीग्राम की खुराक लेनी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.0}
+{"id": "hi-dos-0017", "text": "डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "hi-dos-0018", "text": "रात को दो गोलियां लेनी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.76}
+{"id": "hi-mob-0008", "text": "मेरा मोबाइल नंबर सात पांच चार नौ आठ एक पांच एक चार तीन है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.88}
+{"id": "hi-dos-0019", "text": "मुझे पांच सौ मिलीग्राम पैरासिटामोल चाहिए", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "hi-dos-0020", "text": "बच्चे को पचास एमएल सिरप देना है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "hi-mob-0009", "text": "मेरा मोबाइल नंबर सात छह छह तीन पांच तीन पांच चार चार चार है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.92}
+{"id": "hi-qty-0005", "text": "टैंकर में बारह लीटर डीज़ल भरवाना है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "hi-dos-0021", "text": "दिन में एक बार पचास मिलीग्राम की खुराक लेनी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dos-0022", "text": "रात को तीन गोलियां लेनी है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "hi-dos-0023", "text": "बच्चे को ढाई एमएल सिरप देना है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "hi-qty-0006", "text": "रोज़ बीस लीटर दूध चाहिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "hi-dos-0024", "text": "बच्चे को डेढ़ एमएल सिरप देना है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dos-0025", "text": "मुझे पांच मिलीग्राम पैरासिटामोल चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-qty-0007", "text": "इस साल फसल चौदह क्विंटल हुई है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dos-0026", "text": "मुझे पंद्रह मिलीग्राम पैरासिटामोल चाहिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "hi-dos-0027", "text": "हर बार आधा एमएल दवा पिलानी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-mob-0010", "text": "इस नंबर पर कॉल कीजिए सात पांच शून्य छह आठ चार नौ दो पांच चार", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 5.2}
+{"id": "hi-dos-0028", "text": "डॉक्टर ने पचास मिलीग्राम की दवा लिखी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "hi-qty-0008", "text": "रोज़ दो लीटर दूध चाहिए", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "hi-mob-0011", "text": "इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 4.0}
+{"id": "hi-qty-0009", "text": "मुझे पांच किलो चावल चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.44}
+{"id": "hi-dos-0029", "text": "रात को दस गोलियां लेनी है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-dos-0030", "text": "दिन में एक बार छह सौ पचास मिलीग्राम की खुराक लेनी है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.0}
+{"id": "hi-dos-0031", "text": "हर बार ढाई एमएल दवा पिलानी है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "hi-qty-0010", "text": "इस बार चौदह किलो गेहूं भेजना है", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "hi-qty-0011", "text": "इस बार पंद्रह किलो गेहूं भेजना है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "hi-mob-0012", "text": "मेरा मोबाइल नंबर नौ दो छह दो शून्य नौ दो चार तीन आठ है", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 5.36}
+{"id": "hi-dos-0032", "text": "डॉक्टर ने सुबह एक गोली लेने को कहा है", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "hi-qty-0012", "text": "मुझे चालीस किलो चावल चाहिए", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "hi-qty-0013", "text": "मंडी में तीस क्विंटल धान बेचना है", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-mob-0001", "text": "আমার মোবাইল নম্বর আট সাত তিন সাত দুই আট এক আট এক ছয়", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 7.92}
+{"id": "bn-mob-0002", "text": "এই নম্বরে ফোন করুন নয় এক চার নয় শূন্য শূন্য এক তিন এক পাঁচ", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 6.64}
+{"id": "bn-mob-0003", "text": "এই নম্বরে ফোন করুন ছয় এক ছয় তিন এক শূন্য আট আট শূন্য তিন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 8.72}
+{"id": "bn-qty-0001", "text": "এই বছর ফসল তেরো কুইন্টাল হয়েছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dos-0001", "text": "রাতে দশটা ট্যাবলেট খেতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-qty-0002", "text": "আমার পঞ্চাশ কেজি চাল দরকার", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.32}
+{"id": "bn-qty-0003", "text": "এবার পনেরো কেজি গম পাঠাতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-dos-0002", "text": "আমার দুইশো পঞ্চাশ মিলিগ্রাম প্যারাসিটামল দরকার", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "bn-mob-0004", "text": "এই নম্বরে ফোন করুন আট সাত সাত পাঁচ ছয় শূন্য ছয় ছয় পাঁচ এক", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 6.64}
+{"id": "bn-qty-0004", "text": "আমার চল্লিশ কেজি চাল দরকার", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-qty-0005", "text": "রোজ দুই লিটার দুধ লাগবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 1.36}
+{"id": "bn-mob-0005", "text": "আমার মোবাইল নম্বর ছয় ছয় পাঁচ সাত আট নয় ছয় তিন নয় আট", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 5.2}
+{"id": "bn-dos-0003", "text": "আমার পনেরো মিলিগ্রাম প্যারাসিটামল দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "bn-dos-0004", "text": "ডাক্তার সকালে একটা ট্যাবলেট খেতে বলেছেন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.44}
+{"id": "bn-dos-0005", "text": "বাচ্চাকে আড়াই এমএল সিরাপ দিতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "bn-qty-0006", "text": "মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.6}
+{"id": "bn-dos-0006", "text": "বাচ্চাকে পাঁচ এমএল সিরাপ দিতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-qty-0007", "text": "ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dos-0007", "text": "ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-dos-0008", "text": "দিনে একবার পাঁচশো মিলিগ্রাম ডোজ নিতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-qty-0008", "text": "আমার পাঁচ কেজি চাল দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.84}
+{"id": "bn-mob-0006", "text": "আমার মোবাইল নম্বর আট পাঁচ সাত চার নয় সাত নয় দুই ছয় এক", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 4.48}
+{"id": "bn-mob-0007", "text": "আমার মোবাইল নম্বর নয় নয় চার তিন নয় শূন্য পাঁচ সাত পাঁচ দুই", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "bn-dos-0009", "text": "প্রতিবার দেড় এমএল ওষুধ খাওয়াতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-mob-0008", "text": "আমার মোবাইল নম্বর ছয় পাঁচ সাত এক ছয় ছয় নয় তিন দুই শূন্য", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 5.52}
+{"id": "bn-dos-0010", "text": "দিনে একবার ছয়শো পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "bn-qty-0009", "text": "রোজ বিশ লিটার দুধ লাগবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dos-0011", "text": "ডাক্তার দুইশো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "bn-qty-0010", "text": "এবার চোদ্দ কেজি গম পাঠাতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.24}
+{"id": "bn-dos-0012", "text": "ডাক্তার ছয়শো পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 3.28}
+{"id": "bn-dos-0013", "text": "প্রতিবার আড়াই এমএল ওষুধ খাওয়াতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.64}
+{"id": "bn-dos-0014", "text": "প্রতিবার পনেরো এমএল ওষুধ খাওয়াতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-mob-0009", "text": "আমার মোবাইল নম্বর ছয় ছয় চার দুই নয় সাত সাত এক ছয় এক", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.76}
+{"id": "bn-dos-0015", "text": "ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.48}
+{"id": "bn-dos-0016", "text": "ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.08}
+{"id": "bn-qty-0011", "text": "এই বছর ফসল চোদ্দ কুইন্টাল হয়েছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.0}
+{"id": "bn-dos-0017", "text": "দিনে একবার পঞ্চাশ মিলিগ্রাম ডোজ নিতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.84}
+{"id": "bn-dos-0018", "text": "প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.96}
+{"id": "bn-dos-0019", "text": "বাচ্চাকে দেড় এমএল সিরাপ দিতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.88}
+{"id": "bn-dos-0020", "text": "বাচ্চাকে পঞ্চাশ এমএল সিরাপ দিতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-dos-0021", "text": "ডাক্তার সকালে দশটা ট্যাবলেট খেতে বলেছেন", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-dos-0022", "text": "প্রতিবার পাঁচ এমএল ওষুধ খাওয়াতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-dos-0023", "text": "আমার পাঁচশো মিলিগ্রাম প্যারাসিটামল দরকার", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-dos-0024", "text": "বাচ্চাকে পনেরো এমএল সিরাপ দিতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-dos-0025", "text": "রাতে তিনটে ট্যাবলেট খেতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.92}
+{"id": "bn-dos-0026", "text": "দিনে একবার পনেরো মিলিগ্রাম ডোজ নিতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-dos-0027", "text": "বাচ্চাকে আধা এমএল সিরাপ দিতে হবে", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.4}
+{"id": "bn-mob-0010", "text": "এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 5.52}
+{"id": "bn-qty-0012", "text": "ট্যাঙ্কারে পঞ্চাশ লিটার ডিজেল ভরতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.68}
+{"id": "bn-mob-0011", "text": "এই নম্বরে ফোন করুন নয় সাত ছয় নয় পাঁচ তিন সাত দুই সাত আট", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 10.08}
+{"id": "bn-mob-0012", "text": "এই নম্বরে ফোন করুন আট ছয় ছয় এক সাত চার এক দুই চার নয়", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 6.8}
+{"id": "bn-dos-0028", "text": "প্রতিবার পঞ্চাশ এমএল ওষুধ খাওয়াতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dos-0029", "text": "রাতে দুটো ট্যাবলেট খেতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 2.16}
+{"id": "bn-qty-0013", "text": "মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে", "voice": "Avinash", "model": "timbre-v3.0", "seconds": 2.72}
+{"id": "bn-dos-0030", "text": "ডাক্তার সকালে তিনটে ট্যাবলেট খেতে বলেছেন", "voice": "Lakshmi", "model": "timbre-v3.0", "seconds": 2.8}
+{"id": "bn-dos-0031", "text": "আমার পাঁচ মিলিগ্রাম প্যারাসিটামল দরকার", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 2.56}
+{"id": "bn-dos-0032", "text": "রাতে একটা ট্যাবলেট খেতে হবে", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 1.52}
+{"id": "bn-qty-0001", "text": "এই বছরে মোট ফসল তেরো কুইন্টাল হয়েছে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.52}
+{"id": "bn-dos-0002", "text": "আমার আড়াইশো মিলিগ্রাম এর প্যারাসিটামল দরকার", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dos-0003", "text": "আমার পনেরো মিলিগ্রাম এর প্যারাসিটামল দরকার", "voice": "Shivani", "model": "timbre-v3.0", "seconds": 3.12}
+{"id": "bn-dos-0008", "text": "দিনে একবার পাঁচশো মিলিগ্রাম এর ডোজ নিতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.04}
+{"id": "bn-dos-0020", "text": "বাচ্চাকে পঞ্চাশ এমএল এর সিরাপ দিতে হবে", "voice": "Prakash", "model": "timbre-v3.0", "seconds": 3.84}

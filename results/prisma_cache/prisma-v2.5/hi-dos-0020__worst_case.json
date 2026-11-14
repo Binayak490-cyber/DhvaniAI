@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0020__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09785985946655273,
+ "end_to_end_latency": 0.09934115409851074,
+ "_meta": {
+  "clip_id": "hi-dos-0020",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "बच्चे को पचास एमएल सिरप देना है",
+  "model": "prisma-v2.5"
+ }
+}

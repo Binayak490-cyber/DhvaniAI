@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0006__snr0",
+ "transcript": "মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি হয়",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15488862991333008,
+ "end_to_end_latency": 0.15609025955200195,
+ "_meta": {
+  "clip_id": "bn-qty-0006",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 3.6,
+  "text": "মান্ডিতে ত্রিশ কুইন্টাল ধান বিক্রি করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

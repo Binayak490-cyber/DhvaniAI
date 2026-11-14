@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0016__noisy_street",
+ "transcript": "ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07816839218139648,
+ "end_to_end_latency": 0.07927060127258301,
+ "_meta": {
+  "clip_id": "bn-dos-0016",
+  "condition": "noisy_street",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0016__bad_network",
+ "transcript": "ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11702156066894531,
+ "end_to_end_latency": 0.11824274063110352,
+ "_meta": {
+  "clip_id": "bn-dos-0016",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.08,
+  "text": "ডাক্তার পাঁচ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0015__snr0",
+ "transcript": "ডাক্তার পঞ্চাশ মিলিগ্রাম অ্যাসোসিয়েশন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05579495429992676,
+ "end_to_end_latency": 0.05687856674194336,
+ "_meta": {
+  "clip_id": "bn-dos-0015",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.48,
+  "text": "ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0004__bad_network",
+ "transcript": "इस साल फसल तेरह क्विंटल हुई है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05174136161804199,
+ "end_to_end_latency": 0.05278420448303223,
+ "_meta": {
+  "clip_id": "hi-qty-0004",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 2.48,
+  "text": "इस साल फसल तेरह क्विंटल हुई है",
+  "model": "prisma-v2.5"
+ }
+}

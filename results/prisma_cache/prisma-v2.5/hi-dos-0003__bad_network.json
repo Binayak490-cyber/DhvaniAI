@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0003__bad_network",
+ "transcript": "डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0700829029083252,
+ "end_to_end_latency": 0.07131004333496094,
+ "_meta": {
+  "clip_id": "hi-dos-0003",
+  "condition": "bad_network",
+  "language": "hi",
+  "seconds": 4.08,
+  "text": "डॉक्टर ने छह सौ पचास मिलीग्राम की दवा लिखी है",
+  "model": "prisma-v2.5"
+ }
+}

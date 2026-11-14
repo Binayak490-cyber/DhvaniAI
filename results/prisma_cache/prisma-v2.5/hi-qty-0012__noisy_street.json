@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0012__noisy_street",
+ "transcript": "मुझे चालीस किलो चावल चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10841560363769531,
+ "end_to_end_latency": 0.10967159271240234,
+ "_meta": {
+  "clip_id": "hi-qty-0012",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मुझे चालीस किलो चावल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

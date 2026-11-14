@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0013__clean",
+ "transcript": "মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11289238929748535,
+ "end_to_end_latency": 0.1143195629119873,
+ "_meta": {
+  "clip_id": "bn-qty-0013",
+  "condition": "clean",
+  "language": "bn",
+  "seconds": 2.72,
+  "text": "মান্ডিতে চল্লিশ কুইন্টাল ধান বিক্রি করতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

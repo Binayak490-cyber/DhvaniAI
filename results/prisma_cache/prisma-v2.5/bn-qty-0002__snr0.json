@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0002__snr0",
+ "transcript": "আমার পঞ্চাশ কেজি চাল দরকার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1489887237548828,
+ "end_to_end_latency": 0.15034198760986328,
+ "_meta": {
+  "clip_id": "bn-qty-0002",
+  "condition": "snr0",
+  "language": "bn",
+  "seconds": 2.32,
+  "text": "আমার পঞ্চাশ কেজি চাল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

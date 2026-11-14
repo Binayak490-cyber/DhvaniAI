@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0025__snr5",
+ "transcript": "मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11174964904785156,
+ "end_to_end_latency": 0.11308741569519043,
+ "_meta": {
+  "clip_id": "hi-dos-0025",
+  "condition": "snr5",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "मुझे पांच मिलीग्राम पैरासिटामोल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-mob-0011__worst_case",
+ "transcript": "इस नंबर पर कॉल",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1190786361694336,
+ "end_to_end_latency": 0.12033963203430176,
+ "_meta": {
+  "clip_id": "hi-mob-0011",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 4.0,
+  "text": "इस नंबर पर कॉल कीजिए छह शून्य छह सात पांच पांच सात तीन शून्य नौ",
+  "model": "prisma-v2.5"
+ }
+}

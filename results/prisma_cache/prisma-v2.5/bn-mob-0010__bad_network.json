@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-mob-0010__bad_network",
+ "transcript": "এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট",
+ "model": "prisma-v2.5",
+ "processing_time": 0.15728187561035156,
+ "end_to_end_latency": 0.15869426727294922,
+ "_meta": {
+  "clip_id": "bn-mob-0010",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 5.52,
+  "text": "এই নম্বরে ফোন করুন নয় পাঁচ ছয় এক তিন পাঁচ তিন নয় তিন আট",
+  "model": "prisma-v2.5"
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0001__bad_network",
+ "transcript": "রাতে দশটা টাইম খেতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.21515321731567383,
+ "end_to_end_latency": 0.21669888496398926,
+ "_meta": {
+  "clip_id": "bn-dos-0001",
+  "condition": "bad_network",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "রাতে দশটা ট্যাবলেট খেতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

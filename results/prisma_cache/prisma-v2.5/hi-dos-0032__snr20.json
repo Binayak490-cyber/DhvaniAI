@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0032__snr20",
+ "transcript": "डॉक्टर ने सुबह एक गोली लेने को कहा है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07681035995483398,
+ "end_to_end_latency": 0.07802772521972656,
+ "_meta": {
+  "clip_id": "hi-dos-0032",
+  "condition": "snr20",
+  "language": "hi",
+  "seconds": 2.16,
+  "text": "डॉक्टर ने सुबह एक गोली लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

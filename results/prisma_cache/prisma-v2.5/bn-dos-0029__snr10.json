@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0029__snr10",
+ "transcript": "রাতে দুটো ট্যাবলেট খেতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.07539892196655273,
+ "end_to_end_latency": 0.0764007568359375,
+ "_meta": {
+  "clip_id": "bn-dos-0029",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.16,
+  "text": "রাতে দুটো ট্যাবলেট খেতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

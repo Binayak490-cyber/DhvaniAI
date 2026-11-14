@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0005__snr5",
+ "transcript": "রোজ দুই লিটার দুধ",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09143424034118652,
+ "end_to_end_latency": 0.09262490272521973,
+ "_meta": {
+  "clip_id": "bn-qty-0005",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 1.36,
+  "text": "রোজ দুই লিটার দুধ লাগবে",
+  "model": "prisma-v2.5"
+ }
+}

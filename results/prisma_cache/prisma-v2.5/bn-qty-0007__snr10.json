@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0007__snr10",
+ "transcript": "ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11515378952026367,
+ "end_to_end_latency": 0.11628174781799316,
+ "_meta": {
+  "clip_id": "bn-qty-0007",
+  "condition": "snr10",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "ট্যাঙ্কারে বারো লিটার ডিজেল ভরতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

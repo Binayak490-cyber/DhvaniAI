@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0017__noisy_street",
+ "transcript": "डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12191414833068848,
+ "end_to_end_latency": 0.12322473526000977,
+ "_meta": {
+  "clip_id": "hi-dos-0017",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 3.52,
+  "text": "डॉक्टर ने दो सौ पचास मिलीग्राम की दवा लिखी है",
+  "model": "prisma-v2.5"
+ }
+}

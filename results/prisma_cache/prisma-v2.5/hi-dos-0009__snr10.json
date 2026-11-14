@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0009__snr10",
+ "transcript": "डॉक्टर ने सुबह दस गोलियाँ लेने को कहा है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10573434829711914,
+ "end_to_end_latency": 0.10718560218811035,
+ "_meta": {
+  "clip_id": "hi-dos-0009",
+  "condition": "snr10",
+  "language": "hi",
+  "seconds": 1.84,
+  "text": "डॉक्टर ने सुबह दस गोलियां लेने को कहा है",
+  "model": "prisma-v2.5"
+ }
+}

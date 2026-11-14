@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0015__compressed_mobile",
+ "transcript": "ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+ "model": "prisma-v2.5",
+ "processing_time": 0.10025668144226074,
+ "end_to_end_latency": 0.10126566886901855,
+ "_meta": {
+  "clip_id": "bn-dos-0015",
+  "condition": "compressed_mobile",
+  "language": "bn",
+  "seconds": 2.48,
+  "text": "ডাক্তার পঞ্চাশ মিলিগ্রাম ওষুধ দিয়েছেন",
+  "model": "prisma-v2.5"
+ }
+}

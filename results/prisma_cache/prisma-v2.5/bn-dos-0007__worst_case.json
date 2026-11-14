@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0007__worst_case",
+ "transcript": "দাদা সকালে দুটো দাদু",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11717009544372559,
+ "end_to_end_latency": 0.11844468116760254,
+ "_meta": {
+  "clip_id": "bn-dos-0007",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.88,
+  "text": "ডাক্তার সকালে দুটো ট্যাবলেট খেতে বলেছেন",
+  "model": "prisma-v2.5"
+ }
+}

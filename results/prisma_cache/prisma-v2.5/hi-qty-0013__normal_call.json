@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0013__normal_call",
+ "transcript": "मंडी में तीस क्विंटल धान बेचना है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.0838320255279541,
+ "end_to_end_latency": 0.0850820541381836,
+ "_meta": {
+  "clip_id": "hi-qty-0013",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.08,
+  "text": "मंडी में तीस क्विंटल धान बेचना है",
+  "model": "prisma-v2.5"
+ }
+}

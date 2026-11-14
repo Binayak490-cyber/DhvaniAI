@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0003__worst_case",
+ "transcript": "আমার",
+ "model": "prisma-v2.5",
+ "processing_time": 0.12743878364562988,
+ "end_to_end_latency": 0.1289503574371338,
+ "_meta": {
+  "clip_id": "bn-dos-0003",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 3.12,
+  "text": "আমার পনেরো মিলিগ্রাম এর প্যারাসিটামল দরকার",
+  "model": "prisma-v2.5"
+ }
+}

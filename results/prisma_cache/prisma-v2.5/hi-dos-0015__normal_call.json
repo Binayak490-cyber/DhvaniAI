@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0015__normal_call",
+ "transcript": "हर बार पाँच एम एल दवा पिलानी है।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.06527423858642578,
+ "end_to_end_latency": 0.06830501556396484,
+ "_meta": {
+  "clip_id": "hi-dos-0015",
+  "condition": "normal_call",
+  "language": "hi",
+  "seconds": 2.64,
+  "text": "हर बार पांच एमएल दवा पिलानी है",
+  "model": "prisma-v2.5"
+ }
+}

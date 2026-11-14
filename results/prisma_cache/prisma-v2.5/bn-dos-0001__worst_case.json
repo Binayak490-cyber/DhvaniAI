@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0001__worst_case",
+ "transcript": "",
+ "model": "prisma-v2.5",
+ "processing_time": 0.053053855895996094,
+ "end_to_end_latency": 0.05424952507019043,
+ "_meta": {
+  "clip_id": "bn-dos-0001",
+  "condition": "worst_case",
+  "language": "bn",
+  "seconds": 2.0,
+  "text": "রাতে দশটা ট্যাবলেট খেতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

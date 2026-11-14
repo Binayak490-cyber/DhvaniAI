@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0018__snr5",
+ "transcript": "প্রতিবার আধা এমএল ওষুধ খাওয়াতে হতো",
+ "model": "prisma-v2.5",
+ "processing_time": 0.14997005462646484,
+ "end_to_end_latency": 0.1515507698059082,
+ "_meta": {
+  "clip_id": "bn-dos-0018",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.96,
+  "text": "প্রতিবার আধা এমএল ওষুধ খাওয়াতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

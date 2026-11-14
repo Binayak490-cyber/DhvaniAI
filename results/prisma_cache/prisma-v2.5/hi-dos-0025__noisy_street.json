@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0025__noisy_street",
+ "transcript": "मुझे पाँच मिलीग्राम पैरासिटामोल चाहिए।",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09211397171020508,
+ "end_to_end_latency": 0.0933690071105957,
+ "_meta": {
+  "clip_id": "hi-dos-0025",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "मुझे पांच मिलीग्राम पैरासिटामोल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

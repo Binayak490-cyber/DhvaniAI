@@ -75,7 +75,7 @@
   <header>
     <h1>DHVANI · PRISMA LINE STRESS TEST</h1>
     <p class="hook">On a bad phone line, <span id="hookFrom">₹15,000</span> can become <span id="hookTo">₹50,000</span>.</p>
-    <p class="sub">We break synthetic Hindi and Bengali calls on purpose, find where Gnani Prisma stops hearing money amounts correctly, and add a lightweight gate that asks the caller again — only when it matters.</p>
+    <p class="sub">We break synthetic Hindi and Bengali calls on purpose, find where Gnani Prisma stops hearing the numbers that matter — money, medicine doses, account and mobile numbers, dates, yes/no — and add a lightweight gate that asks the caller again — only when it matters.</p>
   </header>
 
   <section class="card" aria-labelledby="demoTitle">
@@ -114,6 +114,12 @@
     <p class="callout" id="gateCallout"></p>
     <div class="big3" id="big3"></div>
     <div class="scroll" style="margin-top:14px"><table id="gateTable"></table></div>
+  </section>
+
+  <section class="card" aria-labelledby="typeTitle">
+    <h2 id="typeTitle">Any number that matters — which ones break first?</h2>
+    <p class="callout">Share of calls where Prisma got the value wrong, Hindi / Bengali.</p>
+    <div class="scroll"><table id="typeTable"></table></div>
   </section>
 
   <section class="card" aria-labelledby="rcTitle">
@@ -238,7 +244,7 @@
   // ---- report card
   const order = D.slider.map(s => s.key);
   const label = Object.fromEntries(D.slider.map(s => [s.key, s.label]));
-  const rcLangs = [...new Set(D.summary.map(s => s.language))];
+  const rcLangs = [...new Set(D.summary.map(s => s.language))].sort((a, b) => (a === "hi" ? -1 : b === "hi" ? 1 : 0));
   function pickRc(l) {
     chips($("rcLangs"), rcLangs.map(x => [x, LANG[x] || x]), l, pickRc);
     const rows = D.summary.filter(s => s.language === l).sort((a, b) => order.indexOf(a.condition) - order.indexOf(b.condition));
@@ -247,7 +253,7 @@
     const brk = sweep.find(r => +r.eer > Math.max(2 * clean, 0.05));
     const prev = brk ? sweep[sweep.indexOf(brk) - 1] : null;
     $("breakPoint").innerHTML = brk
-      ? `<b>Breaking point (${LANG[l]}):</b> amount errors stay at ${pct(clean)} on a clean line and jump to <b>${pct(+brk.eer)}</b> once street noise reaches ${label[brk.condition].match(/\((.*)\)/)[1]}` +
+      ? `<b>Breaking point (${LANG[l]}):</b> wrong values stay at ${pct(clean)} on a clean line and jump to <b>${pct(+brk.eer)}</b> once street noise reaches ${label[brk.condition].match(/\((.*)\)/)[1]}` +
         (prev ? ` (still ${pct(+prev.eer)} at ${label[prev.condition].match(/\((.*)\)/)[1]})` : "") + "."
       : `<b>${LANG[l]}:</b> no breaking point inside the noise sweep.`;
     const max = Math.max(...rows.map(r => +r.eer), 0.01);
@@ -256,6 +262,18 @@
         <td class="barcell"><div class="bar"><i style="width:${(+r.eer / max) * 100}%"></i></div></td>
         <td class="num">${pct(+r.eer_ci_low)}–${pct(+r.eer_ci_high)}</td><td class="num">${pct(+r.wer)}</td><td class="num">${r.n}</td></tr>`).join("");
   }
+
+  // ---- by value type
+  const TYPES = [["money_amount", "💰 Money (banking)"], ["quantity", "💊🌾 Doses & quantities (health, farming)"],
+                 ["digit_string", "🔢 Account no. / OTP / PIN"], ["phone_number", "📞 Mobile numbers"],
+                 ["date", "📅 Dates"], ["yes_no", "✅ Yes / No (consent)"]];
+  const TCOND = [["clean", "Clean"], ["bad_network", "Bad network"], ["snr5", "Loud noise 5 dB"], ["snr0", "Noise = voice"]];
+  const cell = (t, l, c) => { const x = (D.by_type || []).find(r => r.type === t && r.language === l && r.condition === c); return x ? x.eer : null; };
+  const shade = (v) => v == null ? "" : `background: color-mix(in srgb, var(--bad) ${Math.min(v * 160, 70)}%, transparent)`;
+  $("typeTable").innerHTML = `<tr><th>Value type</th>${TCOND.map(c => `<th>${c[1]}</th>`).join("")}</tr>` +
+    TYPES.filter(([t]) => (D.by_type || []).some(r => r.type === t)).map(([t, name]) =>
+      `<tr><td>${name}</td>${TCOND.map(([c]) => { const h = cell(t, "hi", c), b = cell(t, "bn", c);
+        return `<td class="num" style="${shade(Math.max(h || 0, b || 0))}">${h == null ? "–" : pct(h)} / ${b == null ? "–" : pct(b)}</td>`; }).join("")}</tr>`).join("");
 
   // ---- lexicon
   const lex = Object.entries(D.confusions).flatMap(([l, xs]) => xs.map(x => ({ ...x, l })));

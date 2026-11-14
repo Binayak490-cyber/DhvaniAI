@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0009__worst_case",
+ "transcript": "यह पांच चालीस",
+ "model": "prisma-v2.5",
+ "processing_time": 0.05861234664916992,
+ "end_to_end_latency": 0.059732675552368164,
+ "_meta": {
+  "clip_id": "hi-qty-0009",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 1.44,
+  "text": "मुझे पांच किलो चावल चाहिए",
+  "model": "prisma-v2.5"
+ }
+}

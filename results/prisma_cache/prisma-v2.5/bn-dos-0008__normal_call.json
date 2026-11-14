@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-dos-0008__normal_call",
+ "transcript": "দিনে একবার পাঁচশো মিলিগ্রামের ডোজ নিতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.1356184482574463,
+ "end_to_end_latency": 0.13697242736816406,
+ "_meta": {
+  "clip_id": "bn-dos-0008",
+  "condition": "normal_call",
+  "language": "bn",
+  "seconds": 3.04,
+  "text": "দিনে একবার পাঁচশো মিলিগ্রাম এর ডোজ নিতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

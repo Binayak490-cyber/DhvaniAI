@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-dos-0031__worst_case",
+ "transcript": "हर बार हाई",
+ "model": "prisma-v2.5",
+ "processing_time": 0.09868907928466797,
+ "end_to_end_latency": 0.10036444664001465,
+ "_meta": {
+  "clip_id": "hi-dos-0031",
+  "condition": "worst_case",
+  "language": "hi",
+  "seconds": 2.88,
+  "text": "हर बार ढाई एमएल दवा पिलानी है",
+  "model": "prisma-v2.5"
+ }
+}

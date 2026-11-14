@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "bn-qty-0010__snr5",
+ "transcript": "এবার চৌদ্দ কেজি কম পাঠাতে হবে",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11774611473083496,
+ "end_to_end_latency": 0.11910247802734375,
+ "_meta": {
+  "clip_id": "bn-qty-0010",
+  "condition": "snr5",
+  "language": "bn",
+  "seconds": 2.24,
+  "text": "এবার চোদ্দ কেজি গম পাঠাতে হবে",
+  "model": "prisma-v2.5"
+ }
+}

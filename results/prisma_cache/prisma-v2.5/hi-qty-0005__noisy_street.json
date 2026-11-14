@@ -1,0 +1,16 @@
+{
+ "success": true,
+ "request_id": "hi-qty-0005__noisy_street",
+ "transcript": "टैंकर में बारह लीटर डीजल भरवाना है",
+ "model": "prisma-v2.5",
+ "processing_time": 0.11889863014221191,
+ "end_to_end_latency": 0.12013459205627441,
+ "_meta": {
+  "clip_id": "hi-qty-0005",
+  "condition": "noisy_street",
+  "language": "hi",
+  "seconds": 1.92,
+  "text": "टैंकर में बारह लीटर डीज़ल भरवाना है",
+  "model": "prisma-v2.5"
+ }
+}
